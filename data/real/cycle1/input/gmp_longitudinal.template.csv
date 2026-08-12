@@ -1,0 +1,1 @@
+donor_id,sample_id,experiment_id,cohort_id,lab_id,time_h,condition,expansion_fold,lineage_fidelity,differentiated_function,mpo_activity,ros,redox_balance,ire1a,xbp1s,perk,atf4,chop,atf6,nrf2,ampk,mtor,mitochondrial_state,lipid_stress,viability,colony_capacity

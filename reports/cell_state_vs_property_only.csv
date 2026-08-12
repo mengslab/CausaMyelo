@@ -1,0 +1,2 @@
+whole_cell_mean_therapeutic_state_gain,property_only_mean_therapeutic_state_gain,whole_cell_advantage,whole_cell_mean_aggregate_property_score,property_only_mean_aggregate_property_score,interpretation
+0.016345652309948618,-0.007091168025033354,0.02343682033498197,0.7281769619361692,0.8628364137957227,A higher molecular/property score does not guarantee a better Virtual GMP therapeutic state in this synthetic benchmark.

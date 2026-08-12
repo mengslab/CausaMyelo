@@ -1,0 +1,14 @@
+{
+  "release": "1.1.0",
+  "passed": true,
+  "engine": "system-chromium",
+  "render_mode": "actual stable frontend bundle with current API snapshots injected locally",
+  "screenshots": [
+    "screenshots/stable_home.png",
+    "screenshots/stable_platform_atlas.png",
+    "screenshots/stable_production_dashboard.png",
+    "screenshots/stable_validation_evidence.png"
+  ],
+  "networked_http_browser_e2e": "RC browser proof retained separately",
+  "truthfulness": "Screenshots render the production frontend with current machine-readable API snapshots; they do not constitute biological validation."
+}

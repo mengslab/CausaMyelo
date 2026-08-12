@@ -1,0 +1,1136 @@
+{
+  "release": "0.8.0",
+  "dataset_id": "causamyelo_demo_v0.8.0",
+  "surrogate_artifact": "models/artifacts/v080_therapeutics_surrogate.joblib",
+  "prospective_donors": [
+    "D18",
+    "D08",
+    "D25",
+    "D01",
+    "D02",
+    "D20"
+  ],
+  "whole_cell_objective_note": "Efficacy ranking uses predicted Virtual GMP cell-state outcomes. Molecular/property scores are filters/diagnostics, not efficacy rewards.",
+  "selected_whole_cell_candidates": [
+    {
+      "design": {
+        "therapy_id": "THER-GEN-00392",
+        "parent_car_fc_id": "CARFC-GEN-00607",
+        "metabolic_program_id": "CLOCK-GEN-00491",
+        "components": [
+          {
+            "component_id": "TC-00121-0",
+            "modality": "regulatory_element",
+            "variant_id": "REG-stress-responsive",
+            "target_axis": "NRF2",
+            "direction": "inhibit",
+            "strength": 0.4957682668321838,
+            "start_h": 24.0,
+            "duration_h": 24.0,
+            "schedule_type": "pulsed",
+            "period_h": 24.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0
+          },
+          {
+            "component_id": "TC-00121-1",
+            "modality": "protein",
+            "variant_id": "PROT-domain",
+            "target_axis": "IRE1A_XBP1",
+            "direction": "activate",
+            "strength": 0.8590413197192075,
+            "start_h": 36.0,
+            "duration_h": 18.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 9.0,
+            "phase_h": 3.0
+          }
+        ],
+        "origin": "generated",
+        "generation": 3,
+        "parent_id": "THER-GEN-00354"
+      },
+      "predicted": {
+        "expansion": 0.7448686529600467,
+        "lineage_fidelity": 0.769319734735526,
+        "differentiated_function": 0.8675959770597474,
+        "antigen_routing_score": 0.696970912891132,
+        "resilience": 0.8210307520574686,
+        "manufacturing_fitness": 0.7011901176506617,
+        "inflammatory_liability": 0.3289429082791027,
+        "off_target_liability": 0.19073609674633338,
+        "therapeutic_state_score": 0.7675986579856692
+      },
+      "quality": {
+        "molecular_property_score": 0.7,
+        "synthesizability_score": 1.0,
+        "protein_interface_score": 0.8690813390426815,
+        "protein_manufacturability_score": 0.67,
+        "regulatory_specificity_score": 0.8178731139057553,
+        "regulatory_manufacturability_score": 0.77,
+        "schedule_feasibility_score": 0.871,
+        "combination_complexity_score": 0.8400000000000001,
+        "aggregate_manufacturability": 0.67,
+        "aggregate_property_score": 0.7956514843161456,
+        "max_component_liability": 0.18,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "score": 1.3218774478900075
+    },
+    {
+      "design": {
+        "therapy_id": "THER-GEN-00627",
+        "parent_car_fc_id": "CARFC-GEN-00607",
+        "metabolic_program_id": "CLOCK-GEN-00467",
+        "components": [
+          {
+            "component_id": "TC-00086-0",
+            "modality": "regulatory_element",
+            "variant_id": "REG-clock-gated",
+            "target_axis": "IRE1A_XBP1",
+            "direction": "activate",
+            "strength": 0.7063059182766845,
+            "start_h": 36.0,
+            "duration_h": 60.0,
+            "schedule_type": "continuous",
+            "period_h": null,
+            "pulse_width_h": null,
+            "phase_h": null
+          },
+          {
+            "component_id": "TC-00086-1",
+            "modality": "small_molecule",
+            "variant_id": "SM-B",
+            "target_axis": "SAFETY_GATE",
+            "direction": "inhibit",
+            "strength": 0.6062882515808605,
+            "start_h": 24.0,
+            "duration_h": 36.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 12.0,
+            "pulse_width_h": null,
+            "phase_h": 3.0
+          }
+        ],
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "THER-GEN-00502"
+      },
+      "predicted": {
+        "expansion": 0.7324979972157913,
+        "lineage_fidelity": 0.7715213669758506,
+        "differentiated_function": 0.874647225061015,
+        "antigen_routing_score": 0.701690214189346,
+        "resilience": 0.8194109912795176,
+        "manufacturing_fitness": 0.6977329117796436,
+        "inflammatory_liability": 0.336397854503153,
+        "off_target_liability": 0.19513737186964553,
+        "therapeutic_state_score": 0.7661837656381678
+      },
+      "quality": {
+        "molecular_property_score": 0.7762340243926157,
+        "synthesizability_score": 0.88,
+        "protein_interface_score": 0.7,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_specificity_score": 0.8634822467358683,
+        "regulatory_manufacturability_score": 0.66,
+        "schedule_feasibility_score": 0.8959999999999999,
+        "combination_complexity_score": 0.87,
+        "aggregate_manufacturability": 0.66,
+        "aggregate_property_score": 0.7799054237094948,
+        "max_component_liability": 0.16,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "score": 1.3190398883685945
+    },
+    {
+      "design": {
+        "therapy_id": "THER-GEN-00450",
+        "parent_car_fc_id": "CARFC-GEN-00607",
+        "metabolic_program_id": "CLOCK-GEN-00491",
+        "components": [
+          {
+            "component_id": "TC-00450-41",
+            "modality": "protein",
+            "variant_id": "PEP-cyclic",
+            "target_axis": "PERK_ATF4_CHOP",
+            "direction": "inhibit",
+            "strength": 0.5718394050007771,
+            "start_h": 24.0,
+            "duration_h": 18.0,
+            "schedule_type": "pulsed",
+            "period_h": 24.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 9.0
+          },
+          {
+            "component_id": "TC-00121-1",
+            "modality": "protein",
+            "variant_id": "PROT-domain",
+            "target_axis": "IRE1A_XBP1",
+            "direction": "activate",
+            "strength": 0.794620605817689,
+            "start_h": 36.0,
+            "duration_h": 18.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 9.0,
+            "phase_h": 3.0
+          }
+        ],
+        "origin": "generated",
+        "generation": 3,
+        "parent_id": "THER-GEN-00327"
+      },
+      "predicted": {
+        "expansion": 0.7444387416572175,
+        "lineage_fidelity": 0.7685860906012459,
+        "differentiated_function": 0.8659197199469313,
+        "antigen_routing_score": 0.6956820452360857,
+        "resilience": 0.8204310549895948,
+        "manufacturing_fitness": 0.700800179306914,
+        "inflammatory_liability": 0.32619202203197756,
+        "off_target_liability": 0.18733046022367672,
+        "therapeutic_state_score": 0.7671807104639295
+      },
+      "quality": {
+        "molecular_property_score": 0.7,
+        "synthesizability_score": 1.0,
+        "protein_interface_score": 0.8309614397247927,
+        "protein_manufacturability_score": 0.67,
+        "regulatory_specificity_score": 0.7,
+        "regulatory_manufacturability_score": 1.0,
+        "schedule_feasibility_score": 0.871,
+        "combination_complexity_score": 0.8400000000000001,
+        "aggregate_manufacturability": 0.67,
+        "aggregate_property_score": 0.7436538132415974,
+        "max_component_liability": 0.18,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "score": 1.3204034458148852
+    },
+    {
+      "design": {
+        "therapy_id": "THER-GEN-00500",
+        "parent_car_fc_id": "CARFC-GEN-00607",
+        "metabolic_program_id": "CLOCK-GEN-00491",
+        "components": [
+          {
+            "component_id": "TC-00030-0",
+            "modality": "regulatory_element",
+            "variant_id": "REG-clock-gated",
+            "target_axis": "IRE1A_XBP1",
+            "direction": "activate",
+            "strength": 0.9693746895947839,
+            "start_h": 36.0,
+            "duration_h": 36.0,
+            "schedule_type": "pulsed",
+            "period_h": 24.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0
+          }
+        ],
+        "origin": "generated",
+        "generation": 3,
+        "parent_id": "THER-GEN-00349"
+      },
+      "predicted": {
+        "expansion": 0.7309345895249497,
+        "lineage_fidelity": 0.7745917253804985,
+        "differentiated_function": 0.881108806811644,
+        "antigen_routing_score": 0.7044913741079736,
+        "resilience": 0.8187323468714433,
+        "manufacturing_fitness": 0.6979273253028647,
+        "inflammatory_liability": 0.3287781732544128,
+        "off_target_liability": 0.19179570431239357,
+        "therapeutic_state_score": 0.769747260061199
+      },
+      "quality": {
+        "molecular_property_score": 0.7,
+        "synthesizability_score": 1.0,
+        "protein_interface_score": 0.7,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_specificity_score": 0.8634822467358683,
+        "regulatory_manufacturability_score": 0.66,
+        "schedule_feasibility_score": 0.88,
+        "combination_complexity_score": 0.97,
+        "aggregate_manufacturability": 0.66,
+        "aggregate_property_score": 0.7544940822452894,
+        "max_component_liability": 0.16,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "score": 1.321756999931487
+    },
+    {
+      "design": {
+        "therapy_id": "THER-GEN-00520",
+        "parent_car_fc_id": "CARFC-GEN-00607",
+        "metabolic_program_id": "CLOCK-GEN-00467",
+        "components": [
+          {
+            "component_id": "TC-00030-0",
+            "modality": "regulatory_element",
+            "variant_id": "REG-clock-gated",
+            "target_axis": "IRE1A_XBP1",
+            "direction": "activate",
+            "strength": 1.08,
+            "start_h": 12.0,
+            "duration_h": 36.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 24.0,
+            "pulse_width_h": null,
+            "phase_h": 6.0
+          },
+          {
+            "component_id": "TC-00030-1",
+            "modality": "regulatory_element",
+            "variant_id": "REG-GMP-state",
+            "target_axis": "MITO_QC",
+            "direction": "inhibit",
+            "strength": 0.7589084682001905,
+            "start_h": 36.0,
+            "duration_h": 72.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 12.0,
+            "pulse_width_h": null,
+            "phase_h": 3.0
+          }
+        ],
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "THER-GEN-00406"
+      },
+      "predicted": {
+        "expansion": 0.733998243063044,
+        "lineage_fidelity": 0.7725568478358023,
+        "differentiated_function": 0.8753850847204449,
+        "antigen_routing_score": 0.7020652162688971,
+        "resilience": 0.8177917385605148,
+        "manufacturing_fitness": 0.6999450081724596,
+        "inflammatory_liability": 0.3286045676271097,
+        "off_target_liability": 0.19159620384076462,
+        "therapeutic_state_score": 0.7683870594470892
+      },
+      "quality": {
+        "molecular_property_score": 0.7,
+        "synthesizability_score": 1.0,
+        "protein_interface_score": 0.7,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_specificity_score": 0.8615171433682022,
+        "regulatory_manufacturability_score": 0.66,
+        "schedule_feasibility_score": 0.862,
+        "combination_complexity_score": 0.8400000000000001,
+        "aggregate_manufacturability": 0.66,
+        "aggregate_property_score": 0.7538390477894007,
+        "max_component_liability": 0.16,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "score": 1.3202985168080625
+    },
+    {
+      "design": {
+        "therapy_id": "THER-GEN-00428",
+        "parent_car_fc_id": "CARFC-GEN-00607",
+        "metabolic_program_id": "CLOCK-GEN-00467",
+        "components": [
+          {
+            "component_id": "TC-00053-0",
+            "modality": "regulatory_element",
+            "variant_id": "REG-constitutive",
+            "target_axis": "MTOR",
+            "direction": "inhibit",
+            "strength": 0.8840333324116441,
+            "start_h": 24.0,
+            "duration_h": 18.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 24.0,
+            "pulse_width_h": null,
+            "phase_h": 12.0
+          }
+        ],
+        "origin": "generated",
+        "generation": 3,
+        "parent_id": "THER-GEN-00248"
+      },
+      "predicted": {
+        "expansion": 0.7329503142730859,
+        "lineage_fidelity": 0.772144095016024,
+        "differentiated_function": 0.8756328023617291,
+        "antigen_routing_score": 0.7019794385024002,
+        "resilience": 0.8181614726721135,
+        "manufacturing_fitness": 0.6995084480486601,
+        "inflammatory_liability": 0.3274571447215886,
+        "off_target_liability": 0.19125143808234088,
+        "therapeutic_state_score": 0.7684245715946654
+      },
+      "quality": {
+        "molecular_property_score": 0.7,
+        "synthesizability_score": 1.0,
+        "protein_interface_score": 0.7,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_specificity_score": 0.5978718441874259,
+        "regulatory_manufacturability_score": 0.9,
+        "schedule_feasibility_score": 0.88,
+        "combination_complexity_score": 0.97,
+        "aggregate_manufacturability": 0.88,
+        "aggregate_property_score": 0.6659572813958086,
+        "max_component_liability": 0.3,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "score": 1.3197826715543048
+    },
+    {
+      "design": {
+        "therapy_id": "THER-GEN-00623",
+        "parent_car_fc_id": "CARFC-GEN-00607",
+        "metabolic_program_id": "CLOCK-GEN-00467",
+        "components": [
+          {
+            "component_id": "TC-00053-0",
+            "modality": "regulatory_element",
+            "variant_id": "REG-constitutive",
+            "target_axis": "MTOR",
+            "direction": "inhibit",
+            "strength": 0.9605189612748666,
+            "start_h": 24.0,
+            "duration_h": 18.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 24.0,
+            "pulse_width_h": null,
+            "phase_h": 12.0
+          }
+        ],
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "THER-GEN-00299"
+      },
+      "predicted": {
+        "expansion": 0.7329503142730859,
+        "lineage_fidelity": 0.772144095016024,
+        "differentiated_function": 0.8756328023617291,
+        "antigen_routing_score": 0.7019794385024002,
+        "resilience": 0.8181614726721135,
+        "manufacturing_fitness": 0.6995084480486601,
+        "inflammatory_liability": 0.3274571447215886,
+        "off_target_liability": 0.19125143808234088,
+        "therapeutic_state_score": 0.7684245715946654
+      },
+      "quality": {
+        "molecular_property_score": 0.7,
+        "synthesizability_score": 1.0,
+        "protein_interface_score": 0.7,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_specificity_score": 0.5978718441874259,
+        "regulatory_manufacturability_score": 0.9,
+        "schedule_feasibility_score": 0.88,
+        "combination_complexity_score": 0.97,
+        "aggregate_manufacturability": 0.88,
+        "aggregate_property_score": 0.6659572813958086,
+        "max_component_liability": 0.3,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "score": 1.3197826715543048
+    },
+    {
+      "design": {
+        "therapy_id": "THER-GEN-00535",
+        "parent_car_fc_id": "CARFC-GEN-00607",
+        "metabolic_program_id": "CLOCK-GEN-00467",
+        "components": [
+          {
+            "component_id": "TC-00053-0",
+            "modality": "regulatory_element",
+            "variant_id": "REG-constitutive",
+            "target_axis": "MTOR",
+            "direction": "inhibit",
+            "strength": 0.9655442553608735,
+            "start_h": 24.0,
+            "duration_h": 18.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 24.0,
+            "pulse_width_h": null,
+            "phase_h": 12.0
+          }
+        ],
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "THER-GEN-00451"
+      },
+      "predicted": {
+        "expansion": 0.7329503142730859,
+        "lineage_fidelity": 0.772144095016024,
+        "differentiated_function": 0.8756328023617291,
+        "antigen_routing_score": 0.7019794385024002,
+        "resilience": 0.8181614726721135,
+        "manufacturing_fitness": 0.6995084480486601,
+        "inflammatory_liability": 0.3274571447215886,
+        "off_target_liability": 0.19125143808234088,
+        "therapeutic_state_score": 0.7684245715946654
+      },
+      "quality": {
+        "molecular_property_score": 0.7,
+        "synthesizability_score": 1.0,
+        "protein_interface_score": 0.7,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_specificity_score": 0.5978718441874259,
+        "regulatory_manufacturability_score": 0.9,
+        "schedule_feasibility_score": 0.88,
+        "combination_complexity_score": 0.97,
+        "aggregate_manufacturability": 0.88,
+        "aggregate_property_score": 0.6659572813958086,
+        "max_component_liability": 0.3,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "score": 1.3197826715543048
+    }
+  ],
+  "property_only_comparator_note": "Independent property-only generator; no whole-cell surrogate or beneficial-direction prior used for candidate generation/selection.",
+  "selected_property_only_candidates": [
+    {
+      "design": {
+        "therapy_id": "THER-PROP-00454",
+        "parent_car_fc_id": "CARFC-GEN-00666",
+        "metabolic_program_id": "CLOCK-GEN-00491",
+        "components": [
+          {
+            "component_id": "TPC-00454-0",
+            "modality": "protein",
+            "variant_id": "PROT-domain",
+            "target_axis": "NRF2",
+            "direction": "activate",
+            "strength": 0.6368481821602272,
+            "start_h": 6.0,
+            "duration_h": 72.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 6.0
+          },
+          {
+            "component_id": "TPC-00454-1",
+            "modality": "small_molecule",
+            "variant_id": "SM-C",
+            "target_axis": "SAFETY_GATE",
+            "direction": "inhibit",
+            "strength": 0.596326295922092,
+            "start_h": 18.0,
+            "duration_h": 72.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 9.0,
+            "phase_h": 9.0
+          },
+          {
+            "component_id": "TPC-00454-2",
+            "modality": "regulatory_element",
+            "variant_id": "REG-myeloid-late",
+            "target_axis": "IRE1A_XBP1",
+            "direction": "inhibit",
+            "strength": 0.4831698709513345,
+            "start_h": 36.0,
+            "duration_h": 60.0,
+            "schedule_type": "continuous",
+            "period_h": null,
+            "pulse_width_h": null,
+            "phase_h": null
+          }
+        ],
+        "origin": "property_only",
+        "generation": 0,
+        "parent_id": null
+      },
+      "predicted": {
+        "expansion": 0.7558493600852069,
+        "lineage_fidelity": 0.7670832351346036,
+        "differentiated_function": 0.7430368541284981,
+        "antigen_routing_score": 0.6829632573139096,
+        "resilience": 0.8347344695241485,
+        "manufacturing_fitness": 0.6970957578827713,
+        "inflammatory_liability": 0.3100096066665449,
+        "off_target_liability": 0.17675838137722266,
+        "therapeutic_state_score": 0.7444804487939979
+      },
+      "quality": {
+        "molecular_property_score": 0.8934542615807499,
+        "synthesizability_score": 0.59,
+        "protein_interface_score": 0.8914977705018988,
+        "protein_manufacturability_score": 0.67,
+        "regulatory_specificity_score": 0.9069184282592477,
+        "regulatory_manufacturability_score": 0.74,
+        "schedule_feasibility_score": 0.8781734246577597,
+        "combination_complexity_score": 0.74,
+        "aggregate_manufacturability": 0.59,
+        "aggregate_property_score": 0.8972901534472988,
+        "max_component_liability": 0.27,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "property_only_score": 0.8972901534472988
+    },
+    {
+      "design": {
+        "therapy_id": "THER-PROP-00221",
+        "parent_car_fc_id": "CARFC-GEN-00607",
+        "metabolic_program_id": "CLOCK-GEN-00467",
+        "components": [
+          {
+            "component_id": "TPC-00221-0",
+            "modality": "protein",
+            "variant_id": "PROT-domain",
+            "target_axis": "MYELOID_DIFFERENTIATION",
+            "direction": "inhibit",
+            "strength": 0.9241722574243031,
+            "start_h": 18.0,
+            "duration_h": 12.0,
+            "schedule_type": "continuous",
+            "period_h": null,
+            "pulse_width_h": null,
+            "phase_h": null
+          },
+          {
+            "component_id": "TPC-00221-1",
+            "modality": "regulatory_element",
+            "variant_id": "REG-GMP-state",
+            "target_axis": "AMPK",
+            "direction": "activate",
+            "strength": 0.4306083414929602,
+            "start_h": 0.0,
+            "duration_h": 72.0,
+            "schedule_type": "continuous",
+            "period_h": null,
+            "pulse_width_h": null,
+            "phase_h": null
+          },
+          {
+            "component_id": "TPC-00221-2",
+            "modality": "small_molecule",
+            "variant_id": "SM-C",
+            "target_axis": "MTOR",
+            "direction": "activate",
+            "strength": 0.8579141112840448,
+            "start_h": 24.0,
+            "duration_h": 24.0,
+            "schedule_type": "pulsed",
+            "period_h": 24.0,
+            "pulse_width_h": 9.0,
+            "phase_h": 3.0
+          }
+        ],
+        "origin": "property_only",
+        "generation": 0,
+        "parent_id": null
+      },
+      "predicted": {
+        "expansion": 0.7273055178441048,
+        "lineage_fidelity": 0.7610155985330412,
+        "differentiated_function": 0.8460627688798802,
+        "antigen_routing_score": 0.6908738565518595,
+        "resilience": 0.7955178831552309,
+        "manufacturing_fitness": 0.6888750259545299,
+        "inflammatory_liability": 0.3328363220110913,
+        "off_target_liability": 0.1926267263561032,
+        "therapeutic_state_score": 0.751275000374123
+      },
+      "quality": {
+        "molecular_property_score": 0.9085615192374966,
+        "synthesizability_score": 0.59,
+        "protein_interface_score": 0.8936281999100871,
+        "protein_manufacturability_score": 0.67,
+        "regulatory_specificity_score": 0.8855348875490273,
+        "regulatory_manufacturability_score": 0.82,
+        "schedule_feasibility_score": 0.898036274792555,
+        "combination_complexity_score": 0.77,
+        "aggregate_manufacturability": 0.59,
+        "aggregate_property_score": 0.8959082022322037,
+        "max_component_liability": 0.27,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "property_only_score": 0.8959082022322037
+    },
+    {
+      "design": {
+        "therapy_id": "THER-PROP-00564",
+        "parent_car_fc_id": "CARFC-GEN-00547",
+        "metabolic_program_id": "CLOCK-GEN-00496",
+        "components": [
+          {
+            "component_id": "TPC-00564-0",
+            "modality": "protein",
+            "variant_id": "PROT-domain",
+            "target_axis": "SAFETY_GATE",
+            "direction": "activate",
+            "strength": 0.6193798710425626,
+            "start_h": 6.0,
+            "duration_h": 60.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 24.0,
+            "pulse_width_h": null,
+            "phase_h": 12.0
+          },
+          {
+            "component_id": "TPC-00564-1",
+            "modality": "small_molecule",
+            "variant_id": "SM-A",
+            "target_axis": "PERK_ATF4_CHOP",
+            "direction": "activate",
+            "strength": 0.7383020723840883,
+            "start_h": 36.0,
+            "duration_h": 48.0,
+            "schedule_type": "continuous",
+            "period_h": null,
+            "pulse_width_h": null,
+            "phase_h": null
+          },
+          {
+            "component_id": "TPC-00564-2",
+            "modality": "regulatory_element",
+            "variant_id": "REG-clock-gated",
+            "target_axis": "AMPK",
+            "direction": "activate",
+            "strength": 0.4545680839909924,
+            "start_h": 0.0,
+            "duration_h": 72.0,
+            "schedule_type": "pulsed",
+            "period_h": 24.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 6.0
+          }
+        ],
+        "origin": "property_only",
+        "generation": 0,
+        "parent_id": null
+      },
+      "predicted": {
+        "expansion": 0.7220350729699604,
+        "lineage_fidelity": 0.7614939958673094,
+        "differentiated_function": 0.7238500208891517,
+        "antigen_routing_score": 0.6794043738628092,
+        "resilience": 0.7917338845404877,
+        "manufacturing_fitness": 0.6908720828918787,
+        "inflammatory_liability": 0.3145655592540856,
+        "off_target_liability": 0.16744452163495782,
+        "therapeutic_state_score": 0.7243296308173856
+      },
+      "quality": {
+        "molecular_property_score": 0.863037895256257,
+        "synthesizability_score": 0.74,
+        "protein_interface_score": 0.8917354230454564,
+        "protein_manufacturability_score": 0.67,
+        "regulatory_specificity_score": 0.8652650146595353,
+        "regulatory_manufacturability_score": 0.66,
+        "schedule_feasibility_score": 0.8730446430446311,
+        "combination_complexity_score": 0.74,
+        "aggregate_manufacturability": 0.66,
+        "aggregate_property_score": 0.8733461109870829,
+        "max_component_liability": 0.18,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "property_only_score": 0.8733461109870829
+    },
+    {
+      "design": {
+        "therapy_id": "THER-PROP-00381",
+        "parent_car_fc_id": "CARFC-GEN-00561",
+        "metabolic_program_id": "CLOCK-BASELINE",
+        "components": [
+          {
+            "component_id": "TPC-00381-0",
+            "modality": "protein",
+            "variant_id": "PROT-domain",
+            "target_axis": "PERK_ATF4_CHOP",
+            "direction": "activate",
+            "strength": 0.8472611743483975,
+            "start_h": 18.0,
+            "duration_h": 72.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 12.0,
+            "pulse_width_h": null,
+            "phase_h": 9.0
+          },
+          {
+            "component_id": "TPC-00381-1",
+            "modality": "regulatory_element",
+            "variant_id": "REG-clock-gated",
+            "target_axis": "MPO_REDOX",
+            "direction": "inhibit",
+            "strength": 0.5605003006890166,
+            "start_h": 18.0,
+            "duration_h": 24.0,
+            "schedule_type": "continuous",
+            "period_h": null,
+            "pulse_width_h": null,
+            "phase_h": null
+          },
+          {
+            "component_id": "TPC-00381-2",
+            "modality": "small_molecule",
+            "variant_id": "SM-A",
+            "target_axis": "LIPID_HOMEOSTASIS",
+            "direction": "inhibit",
+            "strength": 0.9109160902594257,
+            "start_h": 12.0,
+            "duration_h": 18.0,
+            "schedule_type": "pulsed",
+            "period_h": 24.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 12.0
+          }
+        ],
+        "origin": "property_only",
+        "generation": 0,
+        "parent_id": null
+      },
+      "predicted": {
+        "expansion": 0.706930960458689,
+        "lineage_fidelity": 0.747778673483792,
+        "differentiated_function": 0.7145791579547004,
+        "antigen_routing_score": 0.6652646933592096,
+        "resilience": 0.758089053054073,
+        "manufacturing_fitness": 0.6640611388974168,
+        "inflammatory_liability": 0.33305624393132144,
+        "off_target_liability": 0.19090553768924104,
+        "therapeutic_state_score": 0.7021825789259629
+      },
+      "quality": {
+        "molecular_property_score": 0.850712892645445,
+        "synthesizability_score": 0.74,
+        "protein_interface_score": 0.875020442050991,
+        "protein_manufacturability_score": 0.67,
+        "regulatory_specificity_score": 0.8668534324258803,
+        "regulatory_manufacturability_score": 0.66,
+        "schedule_feasibility_score": 0.8924240259795473,
+        "combination_complexity_score": 0.74,
+        "aggregate_manufacturability": 0.66,
+        "aggregate_property_score": 0.8641955890407722,
+        "max_component_liability": 0.18,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "property_only_score": 0.8641955890407722
+    },
+    {
+      "design": {
+        "therapy_id": "THER-PROP-00588",
+        "parent_car_fc_id": "CARFC-GEN-00410",
+        "metabolic_program_id": "CLOCK-GEN-00385",
+        "components": [
+          {
+            "component_id": "TPC-00588-0",
+            "modality": "protein",
+            "variant_id": "PROT-domain",
+            "target_axis": "NRF2",
+            "direction": "activate",
+            "strength": 0.7285435972798426,
+            "start_h": 6.0,
+            "duration_h": 48.0,
+            "schedule_type": "continuous",
+            "period_h": null,
+            "pulse_width_h": null,
+            "phase_h": null
+          },
+          {
+            "component_id": "TPC-00588-1",
+            "modality": "small_molecule",
+            "variant_id": "SM-C",
+            "target_axis": "IRE1A_XBP1",
+            "direction": "activate",
+            "strength": 0.8904096066115014,
+            "start_h": 24.0,
+            "duration_h": 18.0,
+            "schedule_type": "continuous",
+            "period_h": null,
+            "pulse_width_h": null,
+            "phase_h": null
+          }
+        ],
+        "origin": "property_only",
+        "generation": 0,
+        "parent_id": null
+      },
+      "predicted": {
+        "expansion": 0.7204161593947237,
+        "lineage_fidelity": 0.7563814025278884,
+        "differentiated_function": 0.7704316064743019,
+        "antigen_routing_score": 0.657136736587004,
+        "resilience": 0.7757725402516269,
+        "manufacturing_fitness": 0.7027812578985019,
+        "inflammatory_liability": 0.373317550628983,
+        "off_target_liability": 0.248480480373965,
+        "therapeutic_state_score": 0.7102049016401244
+      },
+      "quality": {
+        "molecular_property_score": 0.936129516371958,
+        "synthesizability_score": 0.59,
+        "protein_interface_score": 0.8951655871066835,
+        "protein_manufacturability_score": 0.67,
+        "regulatory_specificity_score": 0.7,
+        "regulatory_manufacturability_score": 1.0,
+        "schedule_feasibility_score": 0.9165,
+        "combination_complexity_score": 0.9,
+        "aggregate_manufacturability": 0.59,
+        "aggregate_property_score": 0.8437650344928805,
+        "max_component_liability": 0.27,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "property_only_score": 0.8437650344928805
+    },
+    {
+      "design": {
+        "therapy_id": "THER-PROP-00251",
+        "parent_car_fc_id": "CARFC-GEN-00473",
+        "metabolic_program_id": "CLOCK-GEN-00467",
+        "components": [
+          {
+            "component_id": "TPC-00251-0",
+            "modality": "protein",
+            "variant_id": "PEP-cyclic",
+            "target_axis": "MTOR",
+            "direction": "activate",
+            "strength": 0.4391023666987017,
+            "start_h": 24.0,
+            "duration_h": 18.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 9.0,
+            "phase_h": 6.0
+          },
+          {
+            "component_id": "TPC-00251-1",
+            "modality": "small_molecule",
+            "variant_id": "SM-C",
+            "target_axis": "IRE1A_XBP1",
+            "direction": "inhibit",
+            "strength": 0.6774551881110515,
+            "start_h": 0.0,
+            "duration_h": 24.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 12.0
+          },
+          {
+            "component_id": "TPC-00251-2",
+            "modality": "regulatory_element",
+            "variant_id": "REG-stress-responsive",
+            "target_axis": "LIPID_HOMEOSTASIS",
+            "direction": "inhibit",
+            "strength": 0.4214829876757096,
+            "start_h": 36.0,
+            "duration_h": 18.0,
+            "schedule_type": "continuous",
+            "period_h": null,
+            "pulse_width_h": null,
+            "phase_h": null
+          }
+        ],
+        "origin": "property_only",
+        "generation": 0,
+        "parent_id": null
+      },
+      "predicted": {
+        "expansion": 0.7457378002867178,
+        "lineage_fidelity": 0.7722395533889679,
+        "differentiated_function": 0.793053596274075,
+        "antigen_routing_score": 0.6874746647283333,
+        "resilience": 0.8203767157169811,
+        "manufacturing_fitness": 0.7298705184319506,
+        "inflammatory_liability": 0.288592226248285,
+        "off_target_liability": 0.1490755618327507,
+        "therapeutic_state_score": 0.7585338429663411
+      },
+      "quality": {
+        "molecular_property_score": 0.9254817954469354,
+        "synthesizability_score": 0.59,
+        "protein_interface_score": 0.7988569378691447,
+        "protein_manufacturability_score": 0.79,
+        "regulatory_specificity_score": 0.8066400577963504,
+        "regulatory_manufacturability_score": 0.77,
+        "schedule_feasibility_score": 0.874216722346023,
+        "combination_complexity_score": 0.74,
+        "aggregate_manufacturability": 0.59,
+        "aggregate_property_score": 0.843659597037477,
+        "max_component_liability": 0.27,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "property_only_score": 0.843659597037477
+    },
+    {
+      "design": {
+        "therapy_id": "THER-PROP-00490",
+        "parent_car_fc_id": "CARFC-GEN-00410",
+        "metabolic_program_id": "CLOCK-GEN-00491",
+        "components": [
+          {
+            "component_id": "TPC-00490-0",
+            "modality": "regulatory_element",
+            "variant_id": "REG-myeloid-late",
+            "target_axis": "MTOR",
+            "direction": "inhibit",
+            "strength": 0.5374276772648269,
+            "start_h": 24.0,
+            "duration_h": 36.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 12.0,
+            "pulse_width_h": null,
+            "phase_h": 9.0
+          },
+          {
+            "component_id": "TPC-00490-1",
+            "modality": "small_molecule",
+            "variant_id": "SM-C",
+            "target_axis": "MITO_QC",
+            "direction": "inhibit",
+            "strength": 0.8098517489807897,
+            "start_h": 0.0,
+            "duration_h": 24.0,
+            "schedule_type": "continuous",
+            "period_h": null,
+            "pulse_width_h": null,
+            "phase_h": null
+          }
+        ],
+        "origin": "property_only",
+        "generation": 0,
+        "parent_id": null
+      },
+      "predicted": {
+        "expansion": 0.706036273489676,
+        "lineage_fidelity": 0.749129792416395,
+        "differentiated_function": 0.747297440781511,
+        "antigen_routing_score": 0.651942082573033,
+        "resilience": 0.751903483717227,
+        "manufacturing_fitness": 0.6958306539274988,
+        "inflammatory_liability": 0.3791807581620756,
+        "off_target_liability": 0.25202587082289324,
+        "therapeutic_state_score": 0.6940102075230788
+      },
+      "quality": {
+        "molecular_property_score": 0.9291141662838541,
+        "synthesizability_score": 0.59,
+        "protein_interface_score": 0.7,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_specificity_score": 0.9016946506835483,
+        "regulatory_manufacturability_score": 0.74,
+        "schedule_feasibility_score": 0.8869999999999999,
+        "combination_complexity_score": 0.87,
+        "aggregate_manufacturability": 0.59,
+        "aggregate_property_score": 0.8436029389891342,
+        "max_component_liability": 0.27,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "property_only_score": 0.8436029389891342
+    },
+    {
+      "design": {
+        "therapy_id": "THER-PROP-00446",
+        "parent_car_fc_id": "CARFC-GEN-00666",
+        "metabolic_program_id": "CLOCK-GEN-00496",
+        "components": [
+          {
+            "component_id": "TPC-00446-0",
+            "modality": "regulatory_element",
+            "variant_id": "REG-myeloid-late",
+            "target_axis": "IRE1A_XBP1",
+            "direction": "inhibit",
+            "strength": 0.7661876747022867,
+            "start_h": 36.0,
+            "duration_h": 72.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 24.0,
+            "pulse_width_h": null,
+            "phase_h": 0.0
+          },
+          {
+            "component_id": "TPC-00446-1",
+            "modality": "small_molecule",
+            "variant_id": "SM-A",
+            "target_axis": "AMPK",
+            "direction": "activate",
+            "strength": 0.603523037910206,
+            "start_h": 36.0,
+            "duration_h": 48.0,
+            "schedule_type": "pulsed",
+            "period_h": 24.0,
+            "pulse_width_h": 9.0,
+            "phase_h": 6.0
+          },
+          {
+            "component_id": "TPC-00446-2",
+            "modality": "protein",
+            "variant_id": "PROT-mini",
+            "target_axis": "SAFETY_GATE",
+            "direction": "inhibit",
+            "strength": 0.8102561277838263,
+            "start_h": 24.0,
+            "duration_h": 12.0,
+            "schedule_type": "continuous",
+            "period_h": null,
+            "pulse_width_h": null,
+            "phase_h": null
+          }
+        ],
+        "origin": "property_only",
+        "generation": 0,
+        "parent_id": null
+      },
+      "predicted": {
+        "expansion": 0.7264873408024858,
+        "lineage_fidelity": 0.7579199557875187,
+        "differentiated_function": 0.7169563412337295,
+        "antigen_routing_score": 0.6770486267054552,
+        "resilience": 0.7860550138178665,
+        "manufacturing_fitness": 0.6901615801159692,
+        "inflammatory_liability": 0.3224096764533679,
+        "off_target_liability": 0.178828855693938,
+        "therapeutic_state_score": 0.7203049607243798
+      },
+      "quality": {
+        "molecular_property_score": 0.8547478751591975,
+        "synthesizability_score": 0.74,
+        "protein_interface_score": 0.7611047489983529,
+        "protein_manufacturability_score": 0.86,
+        "regulatory_specificity_score": 0.9069184282592477,
+        "regulatory_manufacturability_score": 0.74,
+        "schedule_feasibility_score": 0.8881813852924281,
+        "combination_complexity_score": 0.74,
+        "aggregate_manufacturability": 0.74,
+        "aggregate_property_score": 0.8409236841389327,
+        "max_component_liability": 0.18,
+        "filter_passed": true,
+        "filter_reasons": [],
+        "biological_molecular_prediction": false
+      },
+      "property_only_score": 0.8409236841389327
+    }
+  ],
+  "freeze_sha256": "fe7b57d98daeb8f673d422f011702c2ad953194de939fb4d4339e54f2121f4bf"
+}

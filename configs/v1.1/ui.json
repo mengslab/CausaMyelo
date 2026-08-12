@@ -1,0 +1,25 @@
+{
+  "application_status": "BETA",
+  "default_host": "127.0.0.1",
+  "default_page": "home",
+  "default_port": 8765,
+  "default_project": "gse150344-reference",
+  "publication_default": {
+    "bundle_provenance": true,
+    "bundle_source_data": true,
+    "dpi": 600,
+    "formats": [
+      "svg",
+      "pdf",
+      "png"
+    ]
+  },
+  "release": "1.1.0-rc",
+  "studio": "Baker GenAI Studio",
+  "theme": "balanced-scientific",
+  "truthfulness": {
+    "no_synthetic_embedding_as_real_gse150344": true,
+    "platform_validation_status": "NOT_VALIDATED",
+    "real_and_synthetic_visually_separated": true
+  }
+}

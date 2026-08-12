@@ -1,0 +1,8 @@
+.venv
+.git
+__pycache__
+.pytest_cache
+workspace/genai/sources
+workspace/genai/runs
+workspace/jobs
+*.zip

@@ -1,0 +1,237 @@
+{
+  "release": "0.2.0",
+  "dataset_id": "causamyelo_demo_v0.2.0",
+  "synthetic_demo": true,
+  "prediction_task": "Use state/history available at time t to predict the next 6h change in GMP expansion/differentiation and reconstruct the t+6h future endpoint.",
+  "split_provenance": {
+    "group": "donor_id",
+    "seed": 23,
+    "test_fraction": 0.28,
+    "train_donors": [
+      "D00",
+      "D02",
+      "D04",
+      "D05",
+      "D06",
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D12",
+      "D15",
+      "D16",
+      "D17"
+    ],
+    "test_donors": [
+      "D01",
+      "D03",
+      "D11",
+      "D13",
+      "D14"
+    ]
+  },
+  "feature_contract": {
+    "static_endpoint_features": [
+      "feature_time_h_actual",
+      "expansion_fold",
+      "differentiation_score",
+      "lineage_fidelity",
+      "colony_capacity",
+      "source_type",
+      "condition"
+    ],
+    "dynamic_clock_feature_count": 115,
+    "dynamic_clock_features": [
+      "feature_time_h_actual",
+      "expansion_fold",
+      "differentiation_score",
+      "lineage_fidelity",
+      "colony_capacity",
+      "mpo_activity",
+      "ros",
+      "redox_balance",
+      "ire1a",
+      "xbp1s",
+      "perk",
+      "atf4",
+      "chop",
+      "atf6",
+      "nrf2",
+      "ampk",
+      "mtor",
+      "mito_potential",
+      "ocr_reserve",
+      "lipid_stress",
+      "phospholipid_balance",
+      "adaptive_upr",
+      "terminal_upr",
+      "mitochondrial_state",
+      "clock_coherence",
+      "resilience_index",
+      "schedule_mpo_input",
+      "schedule_xbp1_input",
+      "MPO_redox_reporter",
+      "XBP1s_reporter",
+      "CHOP_reporter",
+      "ATF6_reporter",
+      "NRF2_reporter",
+      "AMPK_reporter",
+      "mTOR_reporter",
+      "Mito_reporter",
+      "LipidStress_reporter",
+      "lag1__mpo_activity",
+      "delta1__mpo_activity",
+      "lag1__ros",
+      "delta1__ros",
+      "lag1__redox_balance",
+      "delta1__redox_balance",
+      "lag1__ire1a",
+      "delta1__ire1a",
+      "lag1__xbp1s",
+      "delta1__xbp1s",
+      "lag1__perk",
+      "delta1__perk",
+      "lag1__atf4",
+      "delta1__atf4",
+      "lag1__chop",
+      "delta1__chop",
+      "lag1__atf6",
+      "delta1__atf6",
+      "lag1__nrf2",
+      "delta1__nrf2",
+      "lag1__ampk",
+      "delta1__ampk",
+      "lag1__mtor",
+      "delta1__mtor",
+      "lag1__mito_potential",
+      "delta1__mito_potential",
+      "lag1__ocr_reserve",
+      "delta1__ocr_reserve",
+      "lag1__lipid_stress",
+      "delta1__lipid_stress",
+      "lag1__phospholipid_balance",
+      "delta1__phospholipid_balance",
+      "lag1__adaptive_upr",
+      "delta1__adaptive_upr",
+      "lag1__terminal_upr",
+      "delta1__terminal_upr",
+      "lag1__mitochondrial_state",
+      "delta1__mitochondrial_state",
+      "lag1__clock_coherence",
+      "delta1__clock_coherence",
+      "lag1__resilience_index",
+      "delta1__resilience_index",
+      "lag1__schedule_mpo_input",
+      "delta1__schedule_mpo_input",
+      "lag1__schedule_xbp1_input",
+      "delta1__schedule_xbp1_input",
+      "lag1__MPO_redox_reporter",
+      "delta1__MPO_redox_reporter",
+      "lag1__XBP1s_reporter",
+      "delta1__XBP1s_reporter",
+      "lag1__CHOP_reporter",
+      "delta1__CHOP_reporter",
+      "lag1__ATF6_reporter",
+      "delta1__ATF6_reporter",
+      "lag1__NRF2_reporter",
+      "delta1__NRF2_reporter",
+      "lag1__AMPK_reporter",
+      "delta1__AMPK_reporter",
+      "lag1__mTOR_reporter",
+      "delta1__mTOR_reporter",
+      "lag1__Mito_reporter",
+      "delta1__Mito_reporter",
+      "lag1__LipidStress_reporter",
+      "delta1__LipidStress_reporter",
+      "lag1__expansion_fold",
+      "delta1__expansion_fold",
+      "lag1__differentiation_score",
+      "delta1__differentiation_score",
+      "lag1__lineage_fidelity",
+      "delta1__lineage_fidelity",
+      "lag1__colony_capacity",
+      "delta1__colony_capacity",
+      "sin_12h",
+      "cos_12h",
+      "sin_24h",
+      "cos_24h",
+      "source_type",
+      "condition"
+    ]
+  },
+  "metrics": {
+    "expansion": {
+      "static_endpoint": {
+        "r2": 0.1872290703911893,
+        "mae": 0.03253184790584759,
+        "n_test": 550
+      },
+      "dynamic_clock": {
+        "r2": 0.8905018976388291,
+        "mae": 0.011417528405450657,
+        "n_test": 550,
+        "r2_gain_vs_static": 0.7032728272476398,
+        "mae_improvement_vs_static": 0.02111431950039693
+      },
+      "reconstructed_future_endpoint": {
+        "static": {
+          "r2": 0.9589243603874368,
+          "mae": 0.04462171795305484
+        },
+        "dynamic": {
+          "r2": 0.9949232002444284,
+          "mae": 0.015320388430894493
+        }
+      }
+    },
+    "differentiation": {
+      "static_endpoint": {
+        "r2": 0.3146340656656843,
+        "mae": 0.02424239069530147,
+        "n_test": 550
+      },
+      "dynamic_clock": {
+        "r2": 0.8666122849823951,
+        "mae": 0.010882786833562693,
+        "n_test": 550,
+        "r2_gain_vs_static": 0.5519782193167108,
+        "mae_improvement_vs_static": 0.013359603861738779
+      },
+      "reconstructed_future_endpoint": {
+        "static": {
+          "r2": 0.8357448494359484,
+          "mae": 0.02424239069530147
+        },
+        "dynamic": {
+          "r2": 0.9680322319566526,
+          "mae": 0.010882786833562693
+        }
+      }
+    }
+  },
+  "thresholds": {
+    "minimum_dynamic_r2": 0.55,
+    "minimum_r2_gain_vs_static": 0.05,
+    "require_lower_mae": true
+  },
+  "per_target_pass": {
+    "expansion": true,
+    "differentiation": true
+  },
+  "temporal_leakage_audit": {
+    "donor_overlap": [],
+    "forward_only": true,
+    "target_columns_excluded": true,
+    "future_named_features_excluded": true,
+    "passed": true
+  },
+  "model_artifacts": {
+    "expansion_static": "models/artifacts/v020_expansion_static.joblib",
+    "expansion_dynamic": "models/artifacts/v020_expansion_dynamic.joblib",
+    "differentiation_static": "models/artifacts/v020_differentiation_static.joblib",
+    "differentiation_dynamic": "models/artifacts/v020_differentiation_dynamic.joblib"
+  },
+  "prediction_file": "reports/heldout_future_predictions.csv",
+  "exit_criterion_passed": true,
+  "interpretation": "This release gate validates dynamic software behavior on a deterministic synthetic dataset only; it is not biological or therapeutic validation."
+}

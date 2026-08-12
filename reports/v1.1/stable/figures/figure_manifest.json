@@ -1,0 +1,59 @@
+{
+  "release": "1.1.0",
+  "publication_grade": true,
+  "png_dpi": 600,
+  "files": [
+    {
+      "file": "01_release_evidence_atlas.pdf",
+      "bytes": 26618
+    },
+    {
+      "file": "01_release_evidence_atlas.svg",
+      "bytes": 68685
+    },
+    {
+      "file": "01_release_evidence_atlas_600dpi.png",
+      "bytes": 459373
+    },
+    {
+      "file": "02_historical_benchmark_atlas.pdf",
+      "bytes": 24104
+    },
+    {
+      "file": "02_historical_benchmark_atlas.svg",
+      "bytes": 63265
+    },
+    {
+      "file": "02_historical_benchmark_atlas_600dpi.png",
+      "bytes": 355055
+    },
+    {
+      "file": "03_data_execution_separation.pdf",
+      "bytes": 26835
+    },
+    {
+      "file": "03_data_execution_separation.svg",
+      "bytes": 61958
+    },
+    {
+      "file": "03_data_execution_separation_600dpi.png",
+      "bytes": 328183
+    },
+    {
+      "file": "04_stable_platform_architecture.pdf",
+      "bytes": 29856
+    },
+    {
+      "file": "04_stable_platform_architecture.svg",
+      "bytes": 71672
+    },
+    {
+      "file": "04_stable_platform_architecture_600dpi.png",
+      "bytes": 399685
+    },
+    {
+      "file": "figure_manifest.json",
+      "bytes": 1132
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "release": "0.7.0",
+  "name": "Generative CAR-Fc",
+  "run_contract": "sh run.sh",
+  "exit_criterion": "Prospective CAR-Fc designs improve host antigen routing without unacceptable inflammatory or off-target liability.",
+  "synthetic_demo": true,
+  "safety_ceiling_inflammatory": 0.34,
+  "safety_ceiling_off_target": 0.24
+}

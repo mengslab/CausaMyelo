@@ -1,0 +1,85 @@
+{
+  "release": "1.0.0",
+  "gate_name": "Prospectively Validated Generative GMP Therapeutics Platform",
+  "strict_gate": true,
+  "criteria": {
+    "validated_gmp_state_model": {
+      "passed": false,
+      "evidence_ids": []
+    },
+    "validated_temporal_metabolic_model": {
+      "passed": false,
+      "evidence_ids": []
+    },
+    "unseen_perturbation_generalization": {
+      "passed": false,
+      "evidence_ids": []
+    },
+    "generative_metabolic_program_validation": {
+      "passed": false,
+      "evidence_ids": []
+    },
+    "car_gmp_prospective_validation": {
+      "passed": false,
+      "evidence_ids": []
+    },
+    "car_fc_prospective_validation": {
+      "passed": false,
+      "evidence_ids": []
+    },
+    "donor_holdout": {
+      "passed": false,
+      "evidence_ids": []
+    },
+    "tumor_context_holdout": {
+      "passed": false,
+      "evidence_ids": []
+    },
+    "calibrated_uncertainty": {
+      "passed": false,
+      "evidence_ids": []
+    },
+    "at_least_two_closed_loop_experimental_cycles": {
+      "passed": false,
+      "count": 0,
+      "cycle_ids": []
+    },
+    "external_cohort_or_laboratory_validation": {
+      "passed": false,
+      "replication_ids": []
+    },
+    "explicit_negative_result_reporting": {
+      "passed": false,
+      "negative_result_ids": []
+    },
+    "real_data_connected": {
+      "passed": false,
+      "connected_domains": [],
+      "required_domains": [
+        "car_fc",
+        "car_gmp",
+        "gmp_longitudinal",
+        "spatial_tumor"
+      ]
+    },
+    "complete_evidence_ledger": {
+      "passed": true,
+      "entries": 18,
+      "missing_criteria": []
+    },
+    "reproducible_deployment": {
+      "passed": true,
+      "tests_passed": 117,
+      "tests_total": 117
+    },
+    "complete_documentation": {
+      "passed": true,
+      "missing_docs": [],
+      "required_doc_count": 16
+    }
+  },
+  "exit_criterion_passed": false,
+  "platform_validation_status": "NOT_VALIDATED",
+  "label_allowed": "research platform / validation candidate only",
+  "truthfulness_rule": "Synthetic/demo evidence and metadata-only public references cannot satisfy biological v1.0 criteria."
+}

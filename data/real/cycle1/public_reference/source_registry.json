@@ -1,0 +1,63 @@
+{
+  "reference_id": "YUE_CELL_2026_GMP",
+  "title": "Expansion and CAR engineering of granulocyte-monocyte progenitors for cellular immunotherapy",
+  "journal": "Cell",
+  "publication_date": "2026-06-19",
+  "pmid": "42320470",
+  "doi": "10.1016/j.cell.2026.05.043",
+  "zenodo_record": "18414128",
+  "zenodo_doi": "10.5281/zenodo.18414128",
+  "zenodo_files": [
+    {
+      "name": "Table S1.xlsx",
+      "size_bytes_approx": 36100,
+      "md5": "dbb43a56fabdafccacbc72349755340d",
+      "role": "public supplementary reference; not assumed to be a longitudinal training matrix"
+    },
+    {
+      "name": "Yue et al 2026.pdf",
+      "size_bytes_approx": 4400000,
+      "md5": "ab0b503121e84a38ebf88ffc95ee0201",
+      "role": "public preprint reference"
+    }
+  ],
+  "geo_accession": "GSE150344",
+  "geo_status": "verified_public",
+  "cycle1_gate_use": "verified real public GMP-state anchor only; does not satisfy longitudinal GMP time-course, prospective Cycle 1, or wet-lab result gates",
+  "truthfulness": "GSE150344 is a real public single-cell GMP-state/reference dataset. It is not longitudinal and cannot by itself freeze the Cycle 1 temporal/metabolic model or complete Cycle 1.",
+  "geo_title": "Single-cell RNA sequencing facilitates quantitative analysis of mouse hematopoietic stem/progenitor cells and SCF/2i expanded cells",
+  "geo_organism": "Mus musculus",
+  "geo_bioproject": "PRJNA631793",
+  "geo_sra": "SRP261173",
+  "geo_samples": [
+    {
+      "gsm": "GSM4547269",
+      "label": "HSC"
+    },
+    {
+      "gsm": "GSM4547270",
+      "label": "GMP"
+    },
+    {
+      "gsm": "GSM4547271",
+      "label": "MEP"
+    },
+    {
+      "gsm": "GSM4547272",
+      "label": "CMP"
+    },
+    {
+      "gsm": "GSM4547273",
+      "label": "CLP"
+    },
+    {
+      "gsm": "GSM4547274",
+      "label": "SCF/2i expanded bone marrow cell"
+    }
+  ],
+  "geo_processed_file": {
+    "name": "GSE150344_filtered_gene_bc_matrices_h5.h5",
+    "size_mb_approx": 282.8,
+    "role": "real public single-cell GMP-state reference; not a longitudinal time-course matrix"
+  }
+}

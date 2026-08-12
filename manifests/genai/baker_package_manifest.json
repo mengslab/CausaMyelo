@@ -1,0 +1,58 @@
+{
+  "manifest_version": "1.1.0-beta",
+  "source": "user-supplied upstream archives reviewed for adapter development",
+  "packages": [
+    {
+      "model_id": "NA-MPNN",
+      "archive_names": ["NA-MPNN-main.zip"],
+      "upstream_commit": "9fabc2482092b725e067969fba21297a806b6fda",
+      "known_archive_sha256": "de517ae5338be0da280ae7f1b32ef255887c0c7b302cbd7f88dcc938d271aad4",
+      "license": "MIT",
+      "entrypoint": "inference/run.py",
+      "bundled_checkpoints": ["models/design_model/s_19137.pt", "models/specificity_model/s_70114.pt"],
+      "operational_target": true
+    },
+    {
+      "model_id": "PLACER",
+      "archive_names": ["PLACER-main.zip"],
+      "upstream_commit": "7dc5563300e7143582d85636bdd413d4c7688e9a",
+      "known_archive_sha256": "e39c25e38c7ec274d73ad103eb53436386a8c4adad917f4c33cb56f39efd2fa3",
+      "license": "BSD-3-Clause",
+      "entrypoint": "run_PLACER.py",
+      "bundled_checkpoints": ["weights/PLACER_model_1.pt"],
+      "operational_target": true
+    },
+    {
+      "model_id": "CA_RFDiffusion",
+      "archive_names": ["CA_RFDiffusion-main.zip"],
+      "upstream_commit": "11a3dfb08235c97985bc81accbc950b8848c1b06",
+      "known_archive_sha256": "932dd8eacd73195844a8cac106e96662bc6a9b8067a1ef86fc7aa11ea4fa9975",
+      "license": "MIT",
+      "entrypoint": "rf_diffusion/run_inference.py",
+      "external_checkpoints": ["ca_rfd_diffusion.pt", "ca_rfd_refinement.pt"],
+      "operational_target": false
+    },
+    {
+      "model_id": "RFdiffusion_All_Atom",
+      "archive_names": ["rf_diffusion_all_atom-main.zip", "rf_diffusion_all_atom-main(1).zip"],
+      "upstream_commit": "f913a19e16f30858ce7a724fe028475b1871319c",
+      "known_archive_sha256": "c1ccc30d6326159b70090cb2e5da5b24eac4ab053908cc3128092badfea96d3e",
+      "license": "BSD",
+      "entrypoint": "run_inference.py",
+      "external_checkpoints": ["RFDiffusionAA_paper_weights.pt"],
+      "container": "rf_se3_diffusion.sif",
+      "operational_target": false
+    },
+    {
+      "model_id": "RoseTTAFold_All_Atom",
+      "archive_names": ["RoseTTAFold-All-Atom-main.zip"],
+      "upstream_commit": "d69ab3a73f8ede31a4cc005fbc076a341d848469",
+      "known_archive_sha256": "9f015f43dc971c9d1a2a6b59e5ce5e952f8756540404e5ecae2887d22d0fa27b",
+      "license": "BSD",
+      "entrypoint": "python -m rf2aa.run_inference",
+      "external_checkpoints": ["RFAA_paper_weights.pt"],
+      "external_databases": ["UniRef30_2020_06", "bfd", "pdb100_2021Mar03"],
+      "operational_target": false
+    }
+  ]
+}

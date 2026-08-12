@@ -1,0 +1,39 @@
+{
+  "release": "0.6.0",
+  "parent_release": "0.5.0",
+  "dataset_id": "causamyelo_demo_v0.6.0",
+  "synthetic_demo": true,
+  "retrospective_donors": [
+    "D04",
+    "D12",
+    "D18",
+    "D03",
+    "D16",
+    "D02",
+    "D09",
+    "D14",
+    "D06",
+    "D11",
+    "D08",
+    "D01",
+    "D13",
+    "D22",
+    "D15",
+    "D21",
+    "D07",
+    "D19"
+  ],
+  "prospective_donors": [
+    "D00",
+    "D17",
+    "D05",
+    "D20",
+    "D10",
+    "D23"
+  ],
+  "retrospective_car_count": 96,
+  "clock_profile_count": 7,
+  "parent_clock_freeze_ref": "reports/generated_programs_frozen.json",
+  "prospective_outcomes_hidden_from_generator": true,
+  "truth_boundary": "All CAR, structure, manufacturing, differentiated-function, and prospective results in this bundled demo are deterministic synthetic software-validation outputs. No biological CAR sequence, structure, efficacy, safety, or manufacturing claim is made."
+}

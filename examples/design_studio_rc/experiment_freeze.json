@@ -1,0 +1,17 @@
+{
+  "candidate_id": "RC-THER-GEN-00392",
+  "candidate_ref": "workspace/frozen_candidates/DESIGN-49b809e32a_THER-GEN-00392.therapeutic_candidate.json",
+  "candidate_sha256": "755eb5c663418cf3c079ac7bfb6c243e295102dbe94adbad3118699bac053c87",
+  "experiment_status": "COMPUTATIONAL_CANDIDATE_FREEZE_ONLY",
+  "frozen_at": "2026-08-12T21:21:26.269497+00:00",
+  "gmp_reference": "GSE150344",
+  "model_or_catalog_refs": [
+    "reports/generated_therapeutics_frozen.json",
+    "reports/generated_car_fc_frozen.json"
+  ],
+  "prospective_validation": false,
+  "release": "1.1.0-rc",
+  "session_id": "DESIGN-49b809e32a",
+  "truthfulness": "This freeze is a computational experiment-candidate handoff. It is not a prospective biological experiment or validation.",
+  "wetlab_executed": false
+}

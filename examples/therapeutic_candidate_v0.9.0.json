@@ -1,0 +1,360 @@
+{
+  "schema_version": "0.5.0",
+  "created_at": "2026-08-12T17:32:52.849258Z",
+  "candidate_id": "CM-DEMO-0001",
+  "name": "Synthetic Digital Tumor / Closed Loop candidate",
+  "indication": null,
+  "development_status": "simulated",
+  "gmp_state": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:32:52.849184Z",
+    "source_type": "synthetic_multi_source",
+    "state_label": "dynamic_virtual_gmp",
+    "state_vector": {},
+    "embedding_ref": null,
+    "donor_id": null,
+    "sample_id": null,
+    "lineage_history_ref": null,
+    "donor_latent_ref": null
+  },
+  "metabolic_clock": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:32:52.849193Z",
+    "status": "simulated",
+    "clock_axes": [],
+    "interventions": [],
+    "temporal_schedule": [],
+    "reporter_trajectory_ref": null,
+    "rhythm_decomposition_ref": null,
+    "prospective_prediction_ref": "data/demo/metabolic_clock_profiles_v080.json",
+    "resilience_window": {}
+  },
+  "car": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:32:52.849202Z",
+    "status": "simulated",
+    "antigen": "synthetic_demo_antigen",
+    "binder": null,
+    "hinge": null,
+    "transmembrane": null,
+    "signaling": [],
+    "expression_control": null
+  },
+  "car_fc": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:32:52.849211Z",
+    "status": "simulated",
+    "fc_subclass": null,
+    "fc_receptor_profile": {},
+    "linker_geometry": null,
+    "glyco_state": null
+  },
+  "molecular_interventions": [],
+  "virtual_cell": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:32:52.849220Z",
+    "model_id": "digital-tumor-spatial",
+    "model_version": "0.9.0",
+    "dynamics_type": "dynamic_virtual_gmp_plus_spatial_tumor",
+    "latent_state_ref": null,
+    "donor_latent_ref": null,
+    "lineage_history_ref": null,
+    "predicted_state_trajectory": [],
+    "predicted_outcomes": {
+      "spatial_mean_r2": 0.8976383337806089,
+      "spatial_r2_gain_vs_intrinsic": 0.2713783279315738
+    },
+    "counterfactual_rollouts_ref": null,
+    "resilience_window_prediction_ref": null,
+    "uncertainty_calibration_ref": null,
+    "uncertainty": {},
+    "distribution_shift_flags": []
+  },
+  "perturbation_programs": [],
+  "generated_metabolic_clock_programs": [],
+  "generated_car_gmp_candidates": [],
+  "generated_car_fc_candidates": [],
+  "generated_therapeutic_candidates": [],
+  "digital_tumor": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:32:52.849237Z",
+    "context_id": "TCTX-02",
+    "spatial_model_id": "digital-tumor-spatial",
+    "spatial_model_version": "0.9.0",
+    "cell_graph_ref": "data/demo/cell_cell_graph_edges.csv",
+    "gradient_ref": "data/demo/microenvironment_gradients.csv",
+    "spatial_features_ref": "data/demo/spatial_context_features.csv",
+    "migration_ref": "reports/gmp_migration_features.csv",
+    "host_apc_interaction_ref": "reports/host_apc_interactions.csv",
+    "prospective_prediction_ref": "reports/prospective_spatial_predictions.csv",
+    "spatial_vs_intrinsic_ref": "reports/spatial_vs_intrinsic.csv",
+    "predicted_outcomes": {
+      "mean_r2": 0.8976383337806089
+    },
+    "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+    "synthetic_spatial_model": true
+  },
+  "closed_loop_experiments": [
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849035Z",
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00450",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00450",
+      "status": "completed",
+      "acquisition_score": 1.1096061403741206,
+      "uncertainty": 0.0011295200510869,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849058Z",
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00392",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00392",
+      "status": "completed",
+      "acquisition_score": 0.9198765679765142,
+      "uncertainty": 0.0011248715063154,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849064Z",
+      "experiment_id": "EXP-TCTX-20-THER-GEN-00500",
+      "context_id": "TCTX-20",
+      "therapy_id": "THER-GEN-00500",
+      "status": "completed",
+      "acquisition_score": 0.7611913045284067,
+      "uncertainty": 0.0009121535619652,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849067Z",
+      "experiment_id": "EXP-TCTX-10-THER-GEN-00500",
+      "context_id": "TCTX-10",
+      "therapy_id": "THER-GEN-00500",
+      "status": "completed",
+      "acquisition_score": 0.6759180736859984,
+      "uncertainty": 0.0010018739069949,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849071Z",
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00520",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00520",
+      "status": "completed",
+      "acquisition_score": 0.6302521873282784,
+      "uncertainty": 0.0010955441126287,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849076Z",
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00428",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00428",
+      "status": "completed",
+      "acquisition_score": 0.5993402066267828,
+      "uncertainty": 0.0010946545412771,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849079Z",
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00623",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00623",
+      "status": "completed",
+      "acquisition_score": 0.5843402066267829,
+      "uncertainty": 0.0010946545412771,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849083Z",
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00535",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00535",
+      "status": "completed",
+      "acquisition_score": 0.5743402066267829,
+      "uncertainty": 0.0010946545412771,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849087Z",
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00627",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00627",
+      "status": "completed",
+      "acquisition_score": 0.5629347933903416,
+      "uncertainty": 0.001094460404709,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849091Z",
+      "experiment_id": "EXP-TCTX-20-THER-GEN-00428",
+      "context_id": "TCTX-20",
+      "therapy_id": "THER-GEN-00428",
+      "status": "completed",
+      "acquisition_score": 0.5073170717602379,
+      "uncertainty": 0.0009036632699729,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849094Z",
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00500",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00500",
+      "status": "completed",
+      "acquisition_score": 0.5026996389624332,
+      "uncertainty": 0.0010864005078875,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:32:52.849098Z",
+      "experiment_id": "EXP-TCTX-10-THER-GEN-00450",
+      "context_id": "TCTX-10",
+      "therapy_id": "THER-GEN-00450",
+      "status": "completed",
+      "acquisition_score": 0.4880567293206906,
+      "uncertainty": 0.0010057281983536,
+      "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+      "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+      "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+      "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+      "result_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "evidence_ids": [
+        "EV-v090-LOOP-001"
+      ]
+    }
+  ],
+  "prospective_experiment": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:32:52.849266Z",
+    "experiment_id": null,
+    "preregistration_ref": null,
+    "model_freeze_ref": null,
+    "status": "not_planned",
+    "outcomes_ref": null
+  },
+  "safety": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:32:52.849248Z",
+    "persistence_strategy": {
+      "parent_module": "v0.7.0 persistence_program"
+    },
+    "elimination_switch": null,
+    "genomic_stability_constraints": [],
+    "off_target_constraints": [
+      "synthetic v0.8/v0.9 liability constraints"
+    ]
+  },
+  "evidence_ids": [
+    "EV-v090-SPATIAL-001",
+    "EV-v090-FREEZE-001",
+    "EV-v090-LOOP-001",
+    "EV-v090-TRUTH-001"
+  ],
+  "tags": [
+    "synthetic-demo",
+    "v0.9.0",
+    "digital-tumor",
+    "closed-loop"
+  ]
+}

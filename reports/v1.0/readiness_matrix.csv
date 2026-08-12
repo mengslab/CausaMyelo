@@ -1,0 +1,17 @@
+criterion,passed,evidence_ids,count,cycle_ids,replication_ids,negative_result_ids,connected_domains,required_domains,entries,missing_criteria,tests_passed,tests_total,missing_docs,required_doc_count
+validated_gmp_state_model,False,[],,,,,,,,,,,,
+validated_temporal_metabolic_model,False,[],,,,,,,,,,,,
+unseen_perturbation_generalization,False,[],,,,,,,,,,,,
+generative_metabolic_program_validation,False,[],,,,,,,,,,,,
+car_gmp_prospective_validation,False,[],,,,,,,,,,,,
+car_fc_prospective_validation,False,[],,,,,,,,,,,,
+donor_holdout,False,[],,,,,,,,,,,,
+tumor_context_holdout,False,[],,,,,,,,,,,,
+calibrated_uncertainty,False,[],,,,,,,,,,,,
+at_least_two_closed_loop_experimental_cycles,False,,0.0,[],,,,,,,,,,
+external_cohort_or_laboratory_validation,False,,,,[],,,,,,,,,
+explicit_negative_result_reporting,False,,,,,[],,,,,,,,
+real_data_connected,False,,,,,,[],"['car_fc', 'car_gmp', 'gmp_longitudinal', 'spatial_tumor']",,,,,,
+complete_evidence_ledger,True,,,,,,,,18.0,[],,,,
+reproducible_deployment,True,,,,,,,,,,117.0,117.0,,
+complete_documentation,True,,,,,,,,,,,,[],16.0

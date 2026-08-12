@@ -1,0 +1,11 @@
+{
+  "release": "1.0.0",
+  "name": "Prospectively Validated Generative GMP Therapeutics Platform",
+  "strict_gate": true,
+  "validated_label_requires_all_criteria": true,
+  "synthetic_evidence_allowed_to_satisfy_gate": false,
+  "metadata_only_public_data_allowed_to_satisfy_gate": false,
+  "minimum_real_closed_loop_cycles": 2,
+  "uncertainty": {"nominal_coverage": 0.90, "allowed_coverage": [0.85, 0.95], "require_distribution_shift": true},
+  "required_real_data_domains": ["gmp_longitudinal", "car_gmp", "car_fc", "spatial_tumor"]
+}

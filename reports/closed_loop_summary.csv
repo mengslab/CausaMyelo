@@ -1,0 +1,2 @@
+selected_experiments,ingested_results,remaining_diagnostic_experiments,pre_update_mean_r2,post_update_mean_r2,pre_update_mean_mae,post_update_mean_mae
+12,12,20,0.9261178563753396,0.9352646570586778,0.003612229309511739,0.0034135191423088334

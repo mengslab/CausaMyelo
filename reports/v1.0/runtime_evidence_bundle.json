@@ -1,0 +1,314 @@
+{
+  "platform": "CausaMyelo",
+  "release": "1.0.0",
+  "generated_at": "2026-08-12T21:57:27.612842+00:00",
+  "real_data_assets": [
+    {
+      "asset_id": "PUB-GSE150344-GMP-STATE",
+      "domain": "gmp_state",
+      "title": "GSE150344 real public single-cell GMP-state reference",
+      "source_type": "public_repository",
+      "synthetic": false,
+      "local_path": null,
+      "repository": "NCBI GEO",
+      "accession": "GSE150344",
+      "doi": "10.1016/j.cell.2026.05.043",
+      "sha256": null,
+      "lab_id": null,
+      "cohort_id": null,
+      "status": "metadata_only",
+      "notes": "Verified real public state reference. Not longitudinal; no local processed measurement matrix is bundled, and this asset does not satisfy the Cycle 1 longitudinal/prospective gate."
+    },
+    {
+      "asset_id": "PUB-YUE-CELL-2026-CARGMP",
+      "domain": "car_gmp",
+      "title": "CAR-GMP assay reference from Yue et al., Cell 2026",
+      "source_type": "public_repository",
+      "synthetic": false,
+      "local_path": null,
+      "repository": "Cell article / supplementary materials",
+      "accession": null,
+      "doi": "10.1016/j.cell.2026.05.043",
+      "sha256": null,
+      "lab_id": null,
+      "cohort_id": null,
+      "status": "metadata_only",
+      "notes": "Reference only; not CausaMyelo prospective evidence."
+    },
+    {
+      "asset_id": "PUB-YUE-CELL-2026-CARFC",
+      "domain": "car_fc",
+      "title": "CAR-Fc host-engagement assay reference from Yue et al., Cell 2026",
+      "source_type": "public_repository",
+      "synthetic": false,
+      "local_path": null,
+      "repository": "Cell article / supplementary materials",
+      "accession": null,
+      "doi": "10.1016/j.cell.2026.05.043",
+      "sha256": null,
+      "lab_id": null,
+      "cohort_id": null,
+      "status": "metadata_only",
+      "notes": "Reference only; not CausaMyelo prospective evidence."
+    },
+    {
+      "asset_id": "REAL-SPATIAL-TUMOR-PENDING",
+      "domain": "spatial_tumor",
+      "title": "Real spatial tumor measurements",
+      "source_type": "local_file",
+      "synthetic": false,
+      "local_path": null,
+      "repository": null,
+      "accession": null,
+      "doi": null,
+      "sha256": null,
+      "lab_id": null,
+      "cohort_id": null,
+      "status": "unavailable",
+      "notes": "No real spatial tumor measurement file supplied yet."
+    }
+  ],
+  "model_validations": [
+    {
+      "evidence_id": "SYN-v010-GMPSTATE",
+      "task": "gmp_state",
+      "synthetic": true,
+      "prospective": false,
+      "external": false,
+      "dataset_ids": [
+        "causamyelo_demo_v0.1.0"
+      ],
+      "train_donors": [
+        "synthetic-train"
+      ],
+      "test_donors": [
+        "synthetic-test"
+      ],
+      "train_contexts": [],
+      "test_contexts": [],
+      "primary_metric": "balanced_accuracy",
+      "primary_value": 1.0,
+      "baseline_value": null,
+      "threshold": 0.75,
+      "passed": true,
+      "model_freeze_sha256": "synthetic-history-v010",
+      "report_ref": "reports/history/v0.1.0_exit_criterion.json",
+      "notes": "Historical synthetic software gate; never counts for v1 biological validation."
+    },
+    {
+      "evidence_id": "SYN-v020-TEMPORAL",
+      "task": "temporal_metabolic",
+      "synthetic": true,
+      "prospective": false,
+      "external": false,
+      "dataset_ids": [
+        "causamyelo_demo_v0.2.0"
+      ],
+      "train_donors": [
+        "synthetic-train"
+      ],
+      "test_donors": [
+        "synthetic-test"
+      ],
+      "train_contexts": [],
+      "test_contexts": [],
+      "primary_metric": "expansion_dynamic_r2",
+      "primary_value": 0.8905018976,
+      "baseline_value": 0.1872290704,
+      "threshold": 0.55,
+      "passed": true,
+      "model_freeze_sha256": "synthetic-history-v020",
+      "report_ref": "reports/history/v0.2.0_exit_criterion.json",
+      "notes": "Historical synthetic software gate."
+    },
+    {
+      "evidence_id": "SYN-v040-PERTURB",
+      "task": "unseen_perturbation",
+      "synthetic": true,
+      "prospective": false,
+      "external": false,
+      "dataset_ids": [
+        "causamyelo_demo_v0.4.0"
+      ],
+      "train_donors": [
+        "synthetic-train"
+      ],
+      "test_donors": [
+        "synthetic-test"
+      ],
+      "train_contexts": [],
+      "test_contexts": [],
+      "primary_metric": "unseen_intervention_gate",
+      "primary_value": 1.0,
+      "baseline_value": 0.0,
+      "threshold": 1.0,
+      "passed": true,
+      "model_freeze_sha256": "synthetic-history-v040",
+      "report_ref": "reports/history/v0.4.0_exit_criterion.json",
+      "notes": "Historical synthetic software gate."
+    },
+    {
+      "evidence_id": "SYN-v050-GENMET",
+      "task": "generative_metabolic",
+      "synthetic": true,
+      "prospective": true,
+      "external": false,
+      "dataset_ids": [
+        "causamyelo_demo_v0.5.0"
+      ],
+      "train_donors": [
+        "synthetic-retrospective"
+      ],
+      "test_donors": [
+        "synthetic-prospective"
+      ],
+      "train_contexts": [],
+      "test_contexts": [],
+      "primary_metric": "joint_winners",
+      "primary_value": 8.0,
+      "baseline_value": 0.0,
+      "threshold": 1.0,
+      "passed": true,
+      "model_freeze_sha256": null,
+      "report_ref": "reports/v0.5.0_exit_criterion.json",
+      "notes": "Synthetic software validation only."
+    },
+    {
+      "evidence_id": "SYN-v060-CARGMP",
+      "task": "car_gmp",
+      "synthetic": true,
+      "prospective": true,
+      "external": false,
+      "dataset_ids": [
+        "causamyelo_demo_v0.6.0"
+      ],
+      "train_donors": [
+        "synthetic-retrospective"
+      ],
+      "test_donors": [
+        "synthetic-prospective"
+      ],
+      "train_contexts": [],
+      "test_contexts": [],
+      "primary_metric": "top3_min_axis_gain",
+      "primary_value": 0.0326,
+      "baseline_value": 0.0,
+      "threshold": 0.0,
+      "passed": true,
+      "model_freeze_sha256": null,
+      "report_ref": "reports/v0.6.0_exit_criterion.json",
+      "notes": "Synthetic software validation only."
+    },
+    {
+      "evidence_id": "SYN-v070-CARFC",
+      "task": "car_fc",
+      "synthetic": true,
+      "prospective": true,
+      "external": false,
+      "dataset_ids": [
+        "causamyelo_demo_v0.7.0"
+      ],
+      "train_donors": [
+        "synthetic-retrospective"
+      ],
+      "test_donors": [
+        "synthetic-prospective"
+      ],
+      "train_contexts": [],
+      "test_contexts": [],
+      "primary_metric": "safe_routing_winners",
+      "primary_value": 5.0,
+      "baseline_value": 0.0,
+      "threshold": 1.0,
+      "passed": true,
+      "model_freeze_sha256": null,
+      "report_ref": "reports/v0.7.0_exit_criterion.json",
+      "notes": "Synthetic software validation only."
+    },
+    {
+      "evidence_id": "SYN-v090-SPATIAL",
+      "task": "spatial_tumor",
+      "synthetic": true,
+      "prospective": true,
+      "external": false,
+      "dataset_ids": [
+        "causamyelo_demo_v0.9.0"
+      ],
+      "train_donors": [],
+      "test_donors": [],
+      "train_contexts": [
+        "synthetic-retrospective"
+      ],
+      "test_contexts": [
+        "synthetic-prospective"
+      ],
+      "primary_metric": "mean_r2_gain_vs_intrinsic",
+      "primary_value": 0.2713783279,
+      "baseline_value": 0.6262600058,
+      "threshold": 0.12,
+      "passed": true,
+      "model_freeze_sha256": null,
+      "report_ref": "reports/v0.9.0_exit_criterion.json",
+      "notes": "Synthetic software validation only."
+    }
+  ],
+  "calibration": [
+    {
+      "evidence_id": "SYN-v030-CAL",
+      "synthetic": true,
+      "nominal_coverage": 0.9,
+      "observed_coverage": 0.9277,
+      "lower_allowed": 0.85,
+      "upper_allowed": 0.95,
+      "distribution_shift_evaluated": false,
+      "passed": true,
+      "report_ref": "reports/history/v0.3.0_exit_criterion.json"
+    }
+  ],
+  "closed_loop_cycles": [
+    {
+      "cycle_id": "SYN-v090-CYCLE-1",
+      "synthetic": true,
+      "status": "completed",
+      "model_freeze_sha256": "synthetic-v090-model-freeze",
+      "experiment_freeze_sha256": "synthetic-v090-experiment-freeze",
+      "preregistration_ref": null,
+      "lims_ref": "integrations/lims_experiment_contract.csv",
+      "eln_ref": "integrations/eln_experiment_manifest.json",
+      "results_ref": "integrations/lims_results_ingested.csv",
+      "posterior_update_ref": "reports/posterior_update_validation.csv",
+      "negative_results_included": false,
+      "lab_id": "synthetic-lab"
+    }
+  ],
+  "external_replications": [],
+  "negative_results": [],
+  "deployment": {
+    "reproducible": true,
+    "clean_run_command": "sh run.sh",
+    "tests_passed": 117,
+    "tests_total": 117,
+    "release_manifest_ref": "release_manifest.json",
+    "manifest_verified": true,
+    "environment_ref": "reports/v1.0/environment.json"
+  },
+  "evidence_ledger_ref": "evidence/v1.0.0_ledger.jsonl",
+  "required_docs": [
+    "README.md",
+    "docs/v1.0/STRICT_RELEASE_GATE.md",
+    "docs/v1.0/REAL_DATA_ONBOARDING.md",
+    "docs/v1.0/PROSPECTIVE_VALIDATION_PROTOCOL.md",
+    "docs/v1.0/CALIBRATED_UNCERTAINTY.md",
+    "docs/v1.0/NEGATIVE_RESULTS_AND_FAILURES.md",
+    "docs/v1.0/EXTERNAL_REPLICATION.md",
+    "docs/v1.0/EVIDENCE_LEDGER.md",
+    "docs/v1.0/REPRODUCIBLE_DEPLOYMENT.md",
+    "docs/v1.0/LIMS_ELN_CONTRACT.md",
+    "docs/v1.0/cycle1/EXPERIMENTAL_CYCLE_1.md",
+    "docs/v1.0/cycle1/DATA_CONTRACT.md",
+    "docs/v1.0/cycle1/PREREGISTRATION_PROTOCOL.md",
+    "docs/v1.0/cycle1/RESULT_INGESTION.md",
+    "docs/v1.0/cycle1/UNCERTAINTY_CALIBRATION.md",
+    "docs/v1.0/cycle1/EXECUTION_HANDOFF.md"
+  ]
+}

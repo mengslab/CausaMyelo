@@ -1,0 +1,9 @@
+{
+  "release": "1.1.0",
+  "name": "CausaMyelo GitHub Research Platform",
+  "application_framework_status_target": "STABLE",
+  "biological_platform_status": "NOT_VALIDATED",
+  "default_interface": "React/FastAPI",
+  "data_roots": {"synthetic": "data/demo", "real": "data/real", "external_genai_runtime": "workspace/genai"},
+  "stable_gate": "reports/v1.1/stable/v1.1.0-stable_exit_criterion.json"
+}

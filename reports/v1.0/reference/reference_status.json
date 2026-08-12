@@ -1,0 +1,34 @@
+{
+  "component_release": "stable_gmp_state_reference_transfer_layer",
+  "cycle1_preregistration_triggered": false,
+  "cycle1_temporal_model_freeze_triggered": false,
+  "forbidden_claims": [
+    "validated temporal/metabolic model",
+    "prospectively validated GMP therapeutics",
+    "validated CAR-GMP",
+    "validated CAR-Fc",
+    "validated AI-guided therapeutic engineering platform"
+  ],
+  "geo_accession": "GSE150344",
+  "geo_metadata_verified": true,
+  "longitudinal_gmp_dataset_available": false,
+  "next_data_dependency": "A genuine longitudinal GMP expansion/ER-UPR-metabolic dataset is required before Cycle 1 temporal model freeze or intervention/CAR-GMP preregistration.",
+  "permitted_claim": "Stable software for a real GSE150344 GMP-state reference/transfer layer; real reference model becomes frozen only after the GEO H5 is materialized and built.",
+  "platform_validation_status": "NOT_VALIDATED",
+  "real_h5_present": false,
+  "real_h5_sha256": null,
+  "real_h5_source_frozen": false,
+  "reference_component_gate_passed": false,
+  "reference_is_longitudinal": false,
+  "reference_model_built": false,
+  "reference_scope": [
+    "HSC",
+    "GMP",
+    "MEP",
+    "CMP",
+    "CLP",
+    "SCF/2i expanded bone marrow cell"
+  ],
+  "release": "1.0.0",
+  "state": "STABLE_SOFTWARE_REFERENCE_DATA_NOT_MATERIALIZED"
+}

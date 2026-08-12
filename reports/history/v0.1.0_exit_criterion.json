@@ -1,0 +1,65 @@
+{
+  "release": "0.1.0",
+  "dataset_id": "causamyelo_demo_v0.1.0",
+  "synthetic_demo": true,
+  "split_provenance": {
+    "group": "donor_id",
+    "seed": 17,
+    "test_fraction": 0.28,
+    "train_donors": [
+      "D00",
+      "D01",
+      "D02",
+      "D06",
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D13",
+      "D14",
+      "D16",
+      "D17"
+    ],
+    "test_donors": [
+      "D03",
+      "D04",
+      "D05",
+      "D12",
+      "D15"
+    ]
+  },
+  "model_artifacts": {
+    "population_model": "models/artifacts/gmp_population_baseline.joblib",
+    "trajectory_model": "models/artifacts/gmp_expansion_baseline.joblib"
+  },
+  "population_reproduction": {
+    "metric": "balanced_accuracy",
+    "value": 1.0,
+    "threshold": 0.75,
+    "passed": true
+  },
+  "trajectory_reproduction": {
+    "metric": "heldout_donor_R2",
+    "value": 0.844294788673851,
+    "mae": 0.6488090573166734,
+    "threshold": 0.5,
+    "passed": true
+  },
+  "leakage_audit_cell_model": {
+    "donor_overlap": [],
+    "sample_overlap": [],
+    "cell_overlap": [],
+    "identity_columns_excluded_from_features": true,
+    "passed": true
+  },
+  "leakage_audit_trajectory_model": {
+    "donor_overlap": [],
+    "sample_overlap": [],
+    "cell_overlap": [],
+    "identity_columns_excluded_from_features": true,
+    "passed": true
+  },
+  "exit_criterion_passed": true,
+  "interpretation": "This validates software behavior on the synthetic demo only; it is not evidence of biological or therapeutic validity."
+}

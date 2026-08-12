@@ -1,0 +1,28 @@
+{
+  "version": "1.1.0-rc",
+  "backends": {
+    "NA-MPNN": {
+      "source_path": null,
+      "checkpoint_paths": []
+    },
+    "PLACER": {
+      "source_path": null,
+      "checkpoint_paths": []
+    },
+    "CA_RFDiffusion": {
+      "source_path": null,
+      "checkpoint_paths": []
+    },
+    "RFdiffusion_All_Atom": {
+      "source_path": null,
+      "checkpoint_paths": [],
+      "container_image": null
+    },
+    "RoseTTAFold_All_Atom": {
+      "source_path": null,
+      "checkpoint_paths": [],
+      "container_image": null,
+      "database_root": null
+    }
+  }
+}

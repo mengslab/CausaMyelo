@@ -1,0 +1,26 @@
+{
+  "component": "gmp_state_reference_transfer",
+  "release": "1.0.0",
+  "reference_accession": "GSE150344",
+  "bundled_backends": [
+    {
+      "name": "sklearn_svd_logistic_reference",
+      "bundled": true,
+      "operational": true,
+      "purpose": "fresh-HSPC state reference and query transfer"
+    }
+  ],
+  "external_backends": [
+    {
+      "name": "scVI/scANVI adapter",
+      "bundled": false,
+      "status": "future_adapter"
+    },
+    {
+      "name": "scGPT embedding adapter",
+      "bundled": false,
+      "status": "future_adapter"
+    }
+  ],
+  "truthfulness": "The bundled stable reference uses classical sparse single-cell normalization, TruncatedSVD and logistic classification. It does not claim scVI/scGPT execution."
+}

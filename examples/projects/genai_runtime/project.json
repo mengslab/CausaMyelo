@@ -1,0 +1,1 @@
+{"project_id":"example-genai-runtime","name":"Baker GenAI environment example","models":["NA-MPNN","PLACER","CA RFdiffusion","RFdiffusion All-Atom","RoseTTAFold All-Atom"],"source_distribution":"external/not bundled","execution_profiles":["local","conda","apptainer","docker","slurm"]}

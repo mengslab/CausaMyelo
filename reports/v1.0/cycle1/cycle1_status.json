@@ -1,0 +1,24 @@
+{
+  "cycle_id": "CYCLE1",
+  "release_context": "1.0.0",
+  "state": "AWAITING_REAL_GMP_DATA",
+  "gmp_state_reference_accession": "GSE150344",
+  "gmp_state_reference_verified": true,
+  "gmp_state_reference_is_longitudinal": false,
+  "real_longitudinal_data_ingested": false,
+  "model_frozen": false,
+  "preregistration_frozen": false,
+  "wetlab_results_ingested": false,
+  "failure_reporting_complete": false,
+  "calibrated_uncertainty": false,
+  "cycle1_completed": false,
+  "strict_v1_validation_earned": false,
+  "model_freeze_sha256": null,
+  "experiment_freeze_sha256": null,
+  "notes": [
+    "Verified real GMP-state reference GSE150344 is registered, but it is not a longitudinal time-course dataset.",
+    "No real longitudinal GMP measurement matrix is present at data/real/cycle1/input/gmp_longitudinal.csv.",
+    "Experiment packet is a draft only; it will become frozen after the real GMP/metabolic model freeze."
+  ],
+  "truthfulness": "Cycle 1 cannot be marked completed from architecture, synthetic data, publication metadata, or unexecuted experiment contracts."
+}

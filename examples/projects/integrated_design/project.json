@@ -1,0 +1,1 @@
+{"project_id":"example-integrated-design","name":"Integrated therapeutic design example","data_context":"GSE150344","candidate_source":"bundled v0.x synthetic whole-cell catalog","workflow":"state → CAR-Fc → optional GenAI → Virtual GMP → Pareto → computational freeze","biological_validation":false}

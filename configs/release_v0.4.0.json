@@ -1,0 +1,10 @@
+{
+  "release": "0.4.0",
+  "name": "Causal Perturbation Engine",
+  "seed": 41,
+  "modalities": ["CRISPRi", "CRISPRa", "pharmacology"],
+  "supports": ["single perturbations", "combinations", "dose response", "intervention timing", "counterfactual rollout", "signed causal graph"],
+  "adapters": ["GEARS-style signed-graph adapter", "TxPert-style dose/history adapter"],
+  "exit_criterion": "Predict unseen interventions better than expression-matching and nearest-neighbor baselines.",
+  "validation_boundary": "synthetic software validation only"
+}

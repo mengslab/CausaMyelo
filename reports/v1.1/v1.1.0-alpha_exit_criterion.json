@@ -1,0 +1,134 @@
+{
+  "application_framework_status": "ALPHA_VALIDATED",
+  "biological_platform_status": "NOT_VALIDATED",
+  "checks": [
+    {
+      "criterion": "react_fastapi_shell",
+      "detail": "/mnt/data/causamyelo_v1.1.0-alpha/frontend/dist/index.html",
+      "passed": true
+    },
+    {
+      "criterion": "react_version_pinned",
+      "detail": "React/ReactDOM 18.3.1 UMD runtime pinned for alpha",
+      "passed": true
+    },
+    {
+      "criterion": "fastapi_health",
+      "detail": {
+        "ok": true,
+        "platform_validation_status": "NOT_VALIDATED",
+        "release": "1.1.0-alpha",
+        "ui": "React/FastAPI"
+      },
+      "passed": true
+    },
+    {
+      "criterion": "biological_validation_boundary",
+      "detail": "NOT_VALIDATED",
+      "passed": true
+    },
+    {
+      "criterion": "project_system",
+      "detail": 1,
+      "passed": true
+    },
+    {
+      "criterion": "gse150344_real_dataset_registered",
+      "detail": {
+        "data_class": "REAL_PUBLIC_REFERENCE",
+        "dataset_id": "GSE150344",
+        "design": "CROSS_SECTIONAL",
+        "local_h5_present": false,
+        "longitudinal": false,
+        "modality": "scRNA-seq",
+        "name": "Single-cell RNA sequencing facilitates quantitative analysis of mouse hematopoietic stem/progenitor cells and SCF/2i expanded cells",
+        "platform_validation": false,
+        "prospective": false,
+        "reference_model_built": false,
+        "role": "GMP_STATE_REFERENCE",
+        "source": "NCBI GEO",
+        "species": "Mus musculus"
+      },
+      "passed": true
+    },
+    {
+      "criterion": "gse150344_reference_roles",
+      "detail": [
+        "CLP",
+        "CMP",
+        "GMP",
+        "HSC",
+        "MEP",
+        "SCF/2i expanded bone marrow cell"
+      ],
+      "passed": true
+    },
+    {
+      "criterion": "model_registry",
+      "detail": 9,
+      "passed": true
+    },
+    {
+      "criterion": "job_interface",
+      "detail": "file-backed queue API",
+      "passed": true
+    },
+    {
+      "criterion": "publication_bundle_complete",
+      "detail": [
+        "GSE150344_GMP_state_reference.svg",
+        "GSE150344_GMP_state_reference.pdf",
+        "GSE150344_GMP_state_reference_600dpi.png",
+        "source_data.csv",
+        "figure_spec.json",
+        "caption.txt",
+        "provenance.json",
+        "manifest.json"
+      ],
+      "passed": true
+    },
+    {
+      "criterion": "publication_high_resolution",
+      "detail": {
+        "dpi_metadata": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          4566,
+          4572
+        ]
+      },
+      "passed": true
+    },
+    {
+      "criterion": "figure_source_and_provenance",
+      "detail": {
+        "synthetic_embedding_used": false
+      },
+      "passed": true
+    },
+    {
+      "criterion": "non_programmer_export_workflow",
+      "detail": "COMPLETED",
+      "passed": true
+    },
+    {
+      "criterion": "central_visualization_theme",
+      "detail": "balanced semantic UI + publication theme",
+      "passed": true
+    },
+    {
+      "criterion": "default_ui_runner",
+      "detail": "sh run.sh defaults to UI",
+      "passed": true
+    }
+  ],
+  "component": "CausaMyelo UX",
+  "exit_criterion": "A non-programmer can use GSE150344 and export a publication-grade GMP-state figure without touching Python.",
+  "exit_criterion_passed": true,
+  "passed_count": 15,
+  "release": "1.1.0-alpha",
+  "total_checks": 15,
+  "truthfulness": "The alpha application gate validates UX/software workflow, not therapeutic or prospective biological validation."
+}

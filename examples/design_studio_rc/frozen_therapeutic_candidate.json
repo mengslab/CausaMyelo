@@ -1,0 +1,280 @@
+{
+  "candidate_id": "RC-THER-GEN-00392",
+  "car": {
+    "antigen": null,
+    "binder": {
+      "id": "BND-B"
+    },
+    "created_at": "2026-08-12T21:21:26.268947Z",
+    "expression_control": {
+      "promoter": "EXP-high",
+      "scale": 0.6703146087590206
+    },
+    "hinge": {
+      "id": "H-long"
+    },
+    "schema_version": "0.5.0",
+    "signaling": [
+      {
+        "id": "SIG-FcRgamma-PI3K"
+      }
+    ],
+    "status": "generated",
+    "transmembrane": {
+      "id": "TM-CD28like"
+    }
+  },
+  "car_fc": {
+    "created_at": "2026-08-12T21:21:26.268965Z",
+    "fc_receptor_profile": {
+      "predicted_antigen_routing_score": 0.6796398180965514
+    },
+    "fc_subclass": "FC-ActBias-A",
+    "glyco_state": {
+      "id": "GLY-activating-like"
+    },
+    "linker_geometry": {
+      "id": "FCL-medium"
+    },
+    "schema_version": "0.5.0",
+    "status": "generated"
+  },
+  "closed_loop_experiments": [],
+  "created_at": "2026-08-12T21:21:26.268899Z",
+  "development_status": "generated",
+  "digital_tumor": {
+    "cell_graph_ref": null,
+    "context_id": null,
+    "created_at": "2026-08-12T21:21:26.269038Z",
+    "gradient_ref": null,
+    "host_apc_interaction_ref": null,
+    "migration_ref": null,
+    "model_freeze_sha256": null,
+    "predicted_outcomes": {},
+    "prospective_prediction_ref": null,
+    "schema_version": "0.5.0",
+    "spatial_features_ref": null,
+    "spatial_model_id": null,
+    "spatial_model_version": null,
+    "spatial_vs_intrinsic_ref": null,
+    "synthetic_spatial_model": true
+  },
+  "evidence_ids": [
+    "EV-RC-f032cda504dd",
+    "EV-RC-a44a14df694e",
+    "EV-RC-8c204afd21ec",
+    "EV-RC-e3c18b2f5a07"
+  ],
+  "genai_runs": [],
+  "generated_car_fc_candidates": [],
+  "generated_car_gmp_candidates": [],
+  "generated_metabolic_clock_programs": [],
+  "generated_therapeutic_candidates": [
+    {
+      "components": [
+        {
+          "component_id": "TC-00121-0",
+          "created_at": "2026-08-12T21:21:26.268994Z",
+          "direction": "inhibit",
+          "duration_h": 24.0,
+          "modality": "regulatory_element",
+          "period_h": 24.0,
+          "phase_h": 6.0,
+          "pulse_width_h": 3.0,
+          "schedule_type": "pulsed",
+          "schema_version": "0.5.0",
+          "start_h": 24.0,
+          "strength": 0.4957682668321838,
+          "target_axis": "NRF2",
+          "variant_id": "REG-stress-responsive"
+        },
+        {
+          "component_id": "TC-00121-1",
+          "created_at": "2026-08-12T21:21:26.269004Z",
+          "direction": "activate",
+          "duration_h": 18.0,
+          "modality": "protein",
+          "period_h": 12.0,
+          "phase_h": 3.0,
+          "pulse_width_h": 9.0,
+          "schedule_type": "pulsed",
+          "schema_version": "0.5.0",
+          "start_h": 36.0,
+          "strength": 0.8590413197192075,
+          "target_axis": "IRE1A_XBP1",
+          "variant_id": "PROT-domain"
+        }
+      ],
+      "created_at": "2026-08-12T21:21:26.268988Z",
+      "design_ref": "reports/generated_therapeutics_frozen.json",
+      "evidence_ids": [
+        "EV-RC-f032cda504dd",
+        "EV-RC-a44a14df694e",
+        "EV-RC-8c204afd21ec",
+        "EV-RC-e3c18b2f5a07"
+      ],
+      "metabolic_program_id": "CLOCK-GEN-00491",
+      "model_freeze_sha256": null,
+      "parent_car_fc_id": "CARFC-GEN-00607",
+      "predicted_cell_state": {
+        "antigen_routing_score": 0.696970912891132,
+        "differentiated_function": 0.8675959770597474,
+        "expansion": 0.7448686529600467,
+        "inflammatory_liability": 0.3289429082791027,
+        "lineage_fidelity": 0.769319734735526,
+        "manufacturing_fitness": 0.7011901176506617,
+        "off_target_liability": 0.19073609674633338,
+        "resilience": 0.8210307520574686,
+        "therapeutic_state_score": 0.7675986579856692
+      },
+      "prospective_cell_state": {},
+      "prospective_state_gains": {},
+      "prospective_validation_ref": null,
+      "quality": {
+        "aggregate_manufacturability": 0.67,
+        "aggregate_property_score": 0.7956514843161456,
+        "biological_molecular_prediction": false,
+        "created_at": "2026-08-12T21:21:26.269012Z",
+        "filter_passed": true,
+        "protein_manufacturability_score": 0.67,
+        "regulatory_manufacturability_score": 0.77,
+        "schedule_feasibility_score": 0.871,
+        "schema_version": "0.5.0",
+        "synthesizability_score": 1.0
+      },
+      "safe_donor_fraction": null,
+      "schedule_ref": null,
+      "schema_version": "0.5.0",
+      "selection_objective": "whole_cell_state",
+      "status": "frozen",
+      "therapy_id": "THER-GEN-00392"
+    }
+  ],
+  "gmp_reference": {
+    "accession": "GSE150344",
+    "created_at": "2026-08-12T21:21:26.268920Z",
+    "donor_holdout_available": false,
+    "evidence_ids": [],
+    "fresh_reference_labels": [
+      "HSC",
+      "GMP",
+      "MEP",
+      "CMP",
+      "CLP"
+    ],
+    "heldout_transfer_label": "SCF/2i expanded bone marrow cell",
+    "longitudinal": false,
+    "model_ref": null,
+    "model_sha256": null,
+    "organism": "Mus musculus",
+    "reference_role": "real_state_reference",
+    "sample_map_ref": null,
+    "schema_version": "0.5.0",
+    "source_h5_ref": null,
+    "source_h5_sha256": null,
+    "state_transfer_only": true,
+    "transfer_summary_ref": null
+  },
+  "gmp_state": {
+    "created_at": "2026-08-12T21:21:26.268908Z",
+    "donor_id": null,
+    "donor_latent_ref": null,
+    "embedding_ref": null,
+    "lineage_history_ref": null,
+    "sample_id": null,
+    "schema_version": "0.5.0",
+    "source_type": "GSE150344 real public reference",
+    "state_label": "GMP",
+    "state_vector": {}
+  },
+  "indication": null,
+  "integrated_design": {
+    "created_at": "2026-08-12T21:21:26.269053Z",
+    "dataset_id": "GSE150344",
+    "evidence_ids": [
+      "EV-RC-f032cda504dd",
+      "EV-RC-a44a14df694e",
+      "EV-RC-8c204afd21ec",
+      "EV-RC-e3c18b2f5a07"
+    ],
+    "experiment_freeze_ref": null,
+    "figure_bundle_ref": null,
+    "pareto_rank": 1,
+    "provenance_ref": null,
+    "report_ref": null,
+    "schema_version": "0.5.0",
+    "selected_candidate_id": "THER-GEN-00392",
+    "session_id": "DESIGN-49b809e32a",
+    "stage": "CANDIDATE_FROZEN",
+    "structure_score": 0.8690813390426815,
+    "structure_source": "V0X_STRUCTURE_OR_PROPERTY_PROXY",
+    "whole_cell_reward": 0.7702186312368661
+  },
+  "metabolic_clock": {
+    "clock_axes": [],
+    "created_at": "2026-08-12T21:21:26.268935Z",
+    "interventions": [],
+    "prospective_prediction_ref": null,
+    "reporter_trajectory_ref": null,
+    "resilience_window": {},
+    "rhythm_decomposition_ref": null,
+    "schema_version": "0.5.0",
+    "status": "not_defined",
+    "temporal_schedule": []
+  },
+  "molecular_interventions": [],
+  "name": "Integrated RC candidate THER-GEN-00392",
+  "perturbation_programs": [],
+  "prospective_experiment": {
+    "created_at": "2026-08-12T21:21:26.269063Z",
+    "experiment_id": null,
+    "model_freeze_ref": null,
+    "outcomes_ref": null,
+    "preregistration_ref": null,
+    "schema_version": "0.5.0",
+    "status": "not_planned"
+  },
+  "real_world_data": [],
+  "safety": {
+    "created_at": "2026-08-12T21:21:26.269068Z",
+    "elimination_switch": null,
+    "genomic_stability_constraints": [],
+    "off_target_constraints": [],
+    "persistence_strategy": null,
+    "schema_version": "0.5.0"
+  },
+  "schema_version": "0.5.0",
+  "tags": [
+    "v1.1.0-rc",
+    "integrated-design-studio",
+    "GSE150344",
+    "whole-cell-objective"
+  ],
+  "validation_status": {
+    "created_at": "2026-08-12T21:21:26.269047Z",
+    "criteria": [],
+    "gate_report_ref": null,
+    "label_allowed": "research platform / validation candidate only",
+    "release": "1.0.0",
+    "schema_version": "0.5.0",
+    "status": "NOT_VALIDATED",
+    "strict_gate": true
+  },
+  "virtual_cell": {
+    "counterfactual_rollouts_ref": null,
+    "created_at": "2026-08-12T21:21:26.268981Z",
+    "distribution_shift_flags": [],
+    "donor_latent_ref": null,
+    "dynamics_type": null,
+    "latent_state_ref": null,
+    "lineage_history_ref": null,
+    "model_id": null,
+    "model_version": null,
+    "predicted_outcomes": {},
+    "predicted_state_trajectory": [],
+    "resilience_window_prediction_ref": null,
+    "schema_version": "0.5.0",
+    "uncertainty": {},
+    "uncertainty_calibration_ref": null
+  }
+}

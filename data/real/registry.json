@@ -1,0 +1,61 @@
+{
+  "registry_version": "1.0.0",
+  "truthfulness_rule": "Metadata-only public references and non-longitudinal state references do not count as the Cycle 1 longitudinal measurement matrix or prospective validation.",
+  "assets": [
+    {
+      "asset_id": "PUB-GSE150344-GMP-STATE",
+      "domain": "gmp_state",
+      "title": "GSE150344: single-cell HSPC and SCF/2i-expanded GMP-state reference",
+      "source_type": "public_repository",
+      "synthetic": false,
+      "repository": "NCBI GEO",
+      "accession": "GSE150344",
+      "doi": "10.1016/j.cell.2026.05.043",
+      "status": "metadata_only",
+      "notes": "Verified public real single-cell state reference. Six samples include HSC, GMP, MEP, CMP, CLP, and SCF/2i-expanded cells. This is not a longitudinal time-course matrix and does not satisfy the Cycle 1 longitudinal data gate."
+    },
+    {
+      "asset_id": "PUB-YUE-CELL-2026-CARGMP",
+      "domain": "car_gmp",
+      "title": "CAR-GMP assays from Yue et al., Cell 2026",
+      "source_type": "public_repository",
+      "synthetic": false,
+      "repository": "Cell article / supplementary materials",
+      "doi": "10.1016/j.cell.2026.05.043",
+      "status": "metadata_only",
+      "notes": "Reference metadata only; no assay matrix has been ingested into CausaMyelo v1.0.0."
+    },
+    {
+      "asset_id": "PUB-YUE-CELL-2026-CARFC",
+      "domain": "car_fc",
+      "title": "CAR-Fc host-phagocyte and antigen-presentation assays from Yue et al., Cell 2026",
+      "source_type": "public_repository",
+      "synthetic": false,
+      "repository": "Cell article / supplementary materials",
+      "doi": "10.1016/j.cell.2026.05.043",
+      "status": "metadata_only",
+      "notes": "Reference metadata only; not prospective evidence for CausaMyelo."
+    },
+    {
+      "asset_id": "PUB-YUE-ZENODO-2026-SUPP",
+      "domain": "other",
+      "title": "Yue et al. supplementary record",
+      "source_type": "public_repository",
+      "synthetic": false,
+      "repository": "Zenodo",
+      "accession": "18414128",
+      "doi": "10.5281/zenodo.18414128",
+      "status": "metadata_only",
+      "notes": "Zenodo metadata indicates a paper PDF and Table S1.xlsx; files are not bundled as validation data in this release."
+    },
+    {
+      "asset_id": "REAL-SPATIAL-TUMOR-PENDING",
+      "domain": "spatial_tumor",
+      "title": "Real spatial tumor measurements",
+      "source_type": "local_file",
+      "synthetic": false,
+      "status": "unavailable",
+      "notes": "Required for v1.0 validation; no real spatial tumor measurement file supplied yet."
+    }
+  ]
+}

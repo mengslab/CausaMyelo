@@ -1,0 +1,16 @@
+{
+  "release": "0.6.0",
+  "name": "Generative CAR-GMP",
+  "parent_release": "0.5.0",
+  "synthetic_demo": true,
+  "search": {"population": 150, "generations": 5, "elite": 30, "frozen_candidates": 8},
+  "validation": {
+    "minimum_manufacturing_gain": 0.025,
+    "minimum_function_gain": 0.025,
+    "minimum_joint_donor_fraction": 0.67,
+    "minimum_top3_portfolio_gain": 0.015,
+    "minimum_clock_ablation_drop": 0.008
+  },
+  "structure_backend": "local-deterministic-structure-proxy",
+  "biological_structure_prediction": false
+}

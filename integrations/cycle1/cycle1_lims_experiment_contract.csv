@@ -1,0 +1,7 @@
+cycle_id,experiment_id,arm_id,category,intervention_code,car_code,temporal_program,donor_id,status
+CYCLE1,C1-BATCH-001,C1-CTRL,control,REFERENCE_CULTURE,,reference / no generated conditioning,TO_BE_ASSIGNED,DRAFT_AWAITING_MODEL
+CYCLE1,C1-BATCH-001,C1-MPO,intervention,MPO_AXIS_MODULATION,,prespecified early conditioning window; exact laboratory parameters are site-defined,TO_BE_ASSIGNED,DRAFT_AWAITING_MODEL
+CYCLE1,C1-BATCH-001,C1-UPR,intervention,ADAPTIVE_UPR_TEMPORAL_PROGRAM,,prespecified pulsatile-vs-continuous comparison; exact laboratory parameters are site-defined,TO_BE_ASSIGNED,DRAFT_AWAITING_MODEL
+CYCLE1,C1-BATCH-001,C1-COMB,intervention,MPO_PLUS_ADAPTIVE_UPR,,prespecified ordered combination; exact laboratory parameters are site-defined,TO_BE_ASSIGNED,DRAFT_AWAITING_MODEL
+CYCLE1,C1-BATCH-001,C1-CAR,car_gmp,CAR_GMP_REFERENCE,CAR_REFERENCE,reference CAR-GMP manufacturing trajectory,TO_BE_ASSIGNED,DRAFT_AWAITING_MODEL
+CYCLE1,C1-BATCH-001,C1-CARCLK,car_gmp_plus_conditioning,CAR_GMP_PLUS_CLOCK,CAR_REFERENCE,CAR-GMP plus frozen metabolic-clock conditioning program; laboratory parameters are site-defined,TO_BE_ASSIGNED,DRAFT_AWAITING_MODEL

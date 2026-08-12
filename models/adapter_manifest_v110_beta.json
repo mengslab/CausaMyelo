@@ -1,0 +1,12 @@
+{
+  "release": "1.1.0-beta",
+  "studio": "Baker GenAI Studio",
+  "policy": "Third-party models execute behind typed CausaMyelo adapters. Upstream source, weights, environments, databases, containers and licenses remain independently provenance-tracked.",
+  "adapters": [
+    {"model_id":"NA-MPNN","status":"OPERATIONAL_INTEGRATION","entrypoint":"inference/run.py","checkpoint_policy":"bundled upstream weights","execution":["local_current","conda","slurm"],"truth_boundary":"Structure-conditioned nucleic-acid design/specificity; not a general promoter/enhancer generator."},
+    {"model_id":"PLACER","status":"OPERATIONAL_INTEGRATION","entrypoint":"run_PLACER.py","checkpoint_policy":"bundled upstream PLACER_model_1.pt","execution":["local_current","conda","slurm"],"truth_boundary":"Computational conformational ensembles; not measured affinity or efficacy."},
+    {"model_id":"CA_RFDiffusion","status":"ADAPTER_READY_EXTERNAL_RESOURCES_REQUIRED","entrypoint":"rf_diffusion/run_inference.py","checkpoint_policy":"external diffusion/refinement checkpoints","execution":["conda","slurm"],"truth_boundary":"Generated backbones require downstream sequence design and independent validation."},
+    {"model_id":"RFdiffusion_All_Atom","status":"ADAPTER_READY_EXTERNAL_RESOURCES_REQUIRED","entrypoint":"run_inference.py","checkpoint_policy":"external paper weights + Apptainer image","execution":["apptainer","slurm"],"truth_boundary":"Generated structures are computational designs; sequence identity is not automatically a design."},
+    {"model_id":"RoseTTAFold_All_Atom","status":"ADAPTER_READY_EXTERNAL_RESOURCES_REQUIRED","entrypoint":"python -m rf2aa.run_inference","checkpoint_policy":"external weights + sequence/template databases","execution":["conda","docker","slurm"],"truth_boundary":"Computational structure prediction; not experimental structural validation."}
+  ]
+}

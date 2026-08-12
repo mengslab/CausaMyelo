@@ -1,0 +1,223 @@
+[CausaMyelo] Python: /opt/pyvenv/bin/python3
+[CausaMyelo] v1.1.0-rc Integrated Therapeutic Design Studio | biological platform remains NOT_VALIDATED
+[CausaMyelo] Exporting TherapeuticCandidate schema...
+[CausaMyelo] Running v1.1.0-rc release gate...
+{
+  "application_framework_status": "RC_VALIDATED",
+  "biological_platform_status": "NOT_VALIDATED",
+  "checks": [
+    {
+      "details": {
+        "frontend_build": "1.1.0-rc",
+        "ok": true,
+        "platform_validation_status": "NOT_VALIDATED",
+        "release": "1.1.0-rc",
+        "studio": "Integrated Therapeutic Design Studio",
+        "ui": "React/FastAPI"
+      },
+      "name": "rc_health",
+      "passed": true
+    },
+    {
+      "details": {
+        "assets": {
+          "app_asset": {
+            "bytes": 49362,
+            "exists": true,
+            "path": "app-rc-58a5325b9975.js"
+          },
+          "react_asset": {
+            "bytes": 6588,
+            "exists": true,
+            "path": "vendor/react-16.0.0-rc-de59b0d4504a.min.js"
+          },
+          "react_dom_asset": {
+            "bytes": 102890,
+            "exists": true,
+            "path": "vendor/react-dom-16.0.1-rc-c7a65157caeb.min.js"
+          }
+        },
+        "build": "1.1.0-rc",
+        "cache_policy": "no-store",
+        "manifest": {
+          "app_asset": "app-rc-58a5325b9975.js",
+          "build": "1.1.0-rc",
+          "react_asset": "vendor/react-16.0.0-rc-de59b0d4504a.min.js",
+          "react_dom_asset": "vendor/react-dom-16.0.1-rc-c7a65157caeb.min.js",
+          "styles_asset": "styles.css"
+        }
+      },
+      "name": "cache_safe_frontend",
+      "passed": true
+    },
+    {
+      "details": {
+        "data_class": "REAL_PUBLIC_REFERENCE",
+        "dataset_id": "GSE150344",
+        "longitudinal": false,
+        "role": "GMP_STATE_REFERENCE"
+      },
+      "name": "real_gse150344_state_anchor",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "car_carfc_conditioning",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "whole_cell_candidate_catalog",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "baker_genai_retained",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "gmp_carfc_configuration",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "virtual_gmp_whole_cell_evaluation",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "pareto_workspace",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "computational_candidate_freeze",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "same_candidate_schema",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "experiment_freeze_truth_boundary",
+      "passed": true
+    },
+    {
+      "details": {
+        "bundle": {
+          "bundle_ref": "workspace/figures/DESIGN-464a214a14",
+          "figure_count": 5,
+          "file_count": 16,
+          "manifest_ref": "workspace/figures/DESIGN-464a214a14/gallery_manifest.json"
+        },
+        "png_count": 5
+      },
+      "name": "full_figure_gallery",
+      "passed": true
+    },
+    {
+      "details": {
+        "html_ref": "workspace/reports/DESIGN-464a214a14/design_report.html",
+        "json_ref": "workspace/reports/DESIGN-464a214a14/design_report.json",
+        "pdf_ref": "workspace/reports/DESIGN-464a214a14/design_report.pdf",
+        "report_ref": "workspace/reports/DESIGN-464a214a14/design_report.md"
+      },
+      "name": "report_generation",
+      "passed": true
+    },
+    {
+      "details": {
+        "records": 4
+      },
+      "name": "evidence_viewer_backend",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "run_provenance",
+      "passed": true
+    },
+    {
+      "details": {
+        "catalog_cache": {
+          "hits": 11,
+          "misses": 4
+        },
+        "claim": "Performance diagnostics describe application execution only, not biological model performance.",
+        "context_build_ms": 0.7603099984407891,
+        "optimization": [
+          "immutable catalog cache",
+          "single-pass weighted reward",
+          "small-catalog Pareto audit",
+          "atomic JSON persistence"
+        ],
+        "release": "1.1.0-rc"
+      },
+      "name": "performance_optimization",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "no_code_ui",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "candidate_comparison",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "publication_studio_retained",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "baker_output_can_condition_structure",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "biological_validation_boundary",
+      "passed": true
+    },
+    {
+      "details": {
+        "console_errors": [],
+        "engine": "system-chromium",
+        "errors": [],
+        "passed": true,
+        "release": "1.1.0-rc",
+        "screenshot": "reports/v1.1/rc/browser_e2e_design_studio.png",
+        "steps": [
+          "UI shell rendered",
+          "Design Studio opened",
+          "one-button no-code session launched",
+          "Pareto evaluation completed",
+          "candidate frozen",
+          "figure gallery rendered",
+          "evidence viewer rendered",
+          "provenance rendered"
+        ],
+        "url": "http://127.0.0.1:8879/?build=1.1.0-rc"
+      },
+      "name": "end_to_end_browser_test",
+      "passed": true
+    }
+  ],
+  "checks_passed": 23,
+  "checks_total": 23,
+  "component": "Integrated Therapeutic Design Studio",
+  "exit_criterion": "A complete design session can run from data selection to a frozen computational therapeutic candidate without command-line intervention.",
+  "exit_criterion_passed": true,
+  "release": "1.1.0-rc",
+  "truthfulness": "The RC validates integrated application workflow and computational candidate freezing. It does not claim prospective therapeutic validation; GSE150344 is state-reference evidence and v0.x whole-cell candidate outcomes remain synthetic software-validation outputs."
+}
+[CausaMyelo] Verifying immutable release manifest...
+[CausaMyelo] Inventorying broader v1 evidence assets...
+[CausaMyelo] Running regression + v1.1 RC tests...
+........................................................................ [ 66%]
+................................

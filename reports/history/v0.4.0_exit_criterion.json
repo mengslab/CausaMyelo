@@ -1,0 +1,587 @@
+{
+  "release": "0.4.0",
+  "dataset_id": "causamyelo_demo_v0.4.0",
+  "synthetic_demo": true,
+  "prediction_task": "Predict next-state and recursive trajectory responses for interventions withheld by program identity across held-out donors using CRISPRi/a, pharmacology, dose, timing, combination history and a signed causal-graph representation.",
+  "split_provenance": {
+    "seed": 41,
+    "train_donors": [
+      "D15",
+      "D05",
+      "D21",
+      "D12",
+      "D08",
+      "D09",
+      "D02",
+      "D19",
+      "D17",
+      "D11",
+      "D03",
+      "D16",
+      "D00",
+      "D01",
+      "D18",
+      "D04"
+    ],
+    "test_donors": [
+      "D10",
+      "D20",
+      "D07",
+      "D14",
+      "D13",
+      "D06"
+    ],
+    "known_interventions": [
+      "CTRL",
+      "CRISPRi_MPO",
+      "CRISPRa_XBP1",
+      "CRISPRi_PERK",
+      "CRISPRa_NRF2",
+      "CRISPRa_ATF6",
+      "Drug_MPOi_low",
+      "Drug_MPOi_high",
+      "Drug_AMPKa",
+      "Drug_MTORi",
+      "Drug_PERKi",
+      "Combo_MPOi_XBP1a",
+      "Combo_PERKi_NRF2a",
+      "Combo_AMPKa_MTORi"
+    ],
+    "heldout_interventions": [
+      "U_SINGLE_CRISPRi_MPO_delayed",
+      "U_SINGLE_Drug_XBP1a_pulsed",
+      "U_COMBO_PERKi_AMPKa",
+      "U_COMBO_NRF2a_MTORi_delayed"
+    ]
+  },
+  "feature_contract": {
+    "state_columns": [
+      "mpo_activity",
+      "ros",
+      "redox_balance",
+      "xbp1s",
+      "perk",
+      "chop",
+      "atf6",
+      "nrf2",
+      "ampk",
+      "mtor",
+      "mitochondrial_state",
+      "lipid_stress",
+      "resilience_index",
+      "expansion_fold",
+      "differentiation_score",
+      "lineage_fidelity"
+    ],
+    "causal_graph_feature_count": 17,
+    "history_feature_count": 44,
+    "direct_descriptor_count": 17,
+    "donor_latent_columns": [
+      "donor_z0",
+      "donor_z1",
+      "donor_z2",
+      "donor_z3"
+    ],
+    "targets": [
+      "mpo_activity",
+      "ros",
+      "redox_balance",
+      "xbp1s",
+      "perk",
+      "chop",
+      "atf6",
+      "nrf2",
+      "ampk",
+      "mtor",
+      "mitochondrial_state",
+      "lipid_stress",
+      "resilience_index",
+      "expansion_fold",
+      "differentiation_score",
+      "lineage_fidelity"
+    ],
+    "adapters": {
+      "GEARS_style": "CausaMyelo signed-graph adapter; not the external GEARS model",
+      "TxPert_style": "CausaMyelo dose/history/composition adapter; not the external TxPert model"
+    }
+  },
+  "metrics": {
+    "causal_engine": {
+      "mpo_activity": {
+        "r2": 0.6939477310980444,
+        "mae": 0.012261542342418023,
+        "n": 346
+      },
+      "ros": {
+        "r2": 0.6828240980664811,
+        "mae": 0.007087634584138617,
+        "n": 346
+      },
+      "redox_balance": {
+        "r2": 0.41895912763743914,
+        "mae": 0.00543059174303868,
+        "n": 346
+      },
+      "xbp1s": {
+        "r2": -0.17120116880340697,
+        "mae": 0.007479761868255274,
+        "n": 346
+      },
+      "perk": {
+        "r2": 0.5595560830596198,
+        "mae": 0.010791716286056284,
+        "n": 346
+      },
+      "chop": {
+        "r2": -0.002818885058477605,
+        "mae": 0.005182654451858902,
+        "n": 346
+      },
+      "atf6": {
+        "r2": -0.34676837479915856,
+        "mae": 0.005187102780472991,
+        "n": 346
+      },
+      "nrf2": {
+        "r2": 0.08036110378342043,
+        "mae": 0.008490295618019596,
+        "n": 346
+      },
+      "ampk": {
+        "r2": -0.0843563988737428,
+        "mae": 0.01200220795764424,
+        "n": 346
+      },
+      "mtor": {
+        "r2": 0.4546908521959786,
+        "mae": 0.010303487542556753,
+        "n": 346
+      },
+      "mitochondrial_state": {
+        "r2": -0.02613565408156293,
+        "mae": 0.0054649120864906685,
+        "n": 346
+      },
+      "lipid_stress": {
+        "r2": 0.1934599167280664,
+        "mae": 0.0051649160517041335,
+        "n": 346
+      },
+      "resilience_index": {
+        "r2": 0.417686342682017,
+        "mae": 0.007758524013210217,
+        "n": 346
+      },
+      "expansion_fold": {
+        "r2": 0.9018685196164979,
+        "mae": 0.05425715211890437,
+        "n": 346
+      },
+      "differentiation_score": {
+        "r2": 0.8350125474752143,
+        "mae": 0.0131197566991221,
+        "n": 346
+      },
+      "lineage_fidelity": {
+        "r2": 0.16144750361177485,
+        "mae": 0.0036458637443731643,
+        "n": 346
+      },
+      "primary_mean_r2": 0.718189136591243,
+      "primary_mean_mae": 0.025045144277078893
+    },
+    "expression_matching": {
+      "mpo_activity": {
+        "r2": 0.24235137512384575,
+        "mae": 0.015581841719694152,
+        "n": 346
+      },
+      "ros": {
+        "r2": 0.3195367260604949,
+        "mae": 0.01000405174616437,
+        "n": 346
+      },
+      "redox_balance": {
+        "r2": -0.20516512868576342,
+        "mae": 0.007825562616821938,
+        "n": 346
+      },
+      "xbp1s": {
+        "r2": -0.27115230361183595,
+        "mae": 0.008292061578367085,
+        "n": 346
+      },
+      "perk": {
+        "r2": -0.01682811237351256,
+        "mae": 0.013573122944896073,
+        "n": 346
+      },
+      "chop": {
+        "r2": -0.6564735991480992,
+        "mae": 0.00673181897747831,
+        "n": 346
+      },
+      "atf6": {
+        "r2": -0.835489690935348,
+        "mae": 0.0063659214647492236,
+        "n": 346
+      },
+      "nrf2": {
+        "r2": -0.6172885262983079,
+        "mae": 0.010614869020475004,
+        "n": 346
+      },
+      "ampk": {
+        "r2": -0.7600692395195556,
+        "mae": 0.014291257158362183,
+        "n": 346
+      },
+      "mtor": {
+        "r2": -0.17755411426271306,
+        "mae": 0.014003667403731953,
+        "n": 346
+      },
+      "mitochondrial_state": {
+        "r2": -1.0726176469241597,
+        "mae": 0.008068282036934667,
+        "n": 346
+      },
+      "lipid_stress": {
+        "r2": -0.5787895940838406,
+        "mae": 0.007238053937789919,
+        "n": 346
+      },
+      "resilience_index": {
+        "r2": -0.317438045229804,
+        "mae": 0.011696197442649091,
+        "n": 346
+      },
+      "expansion_fold": {
+        "r2": 0.3550387831478875,
+        "mae": 0.16536807086598254,
+        "n": 346
+      },
+      "differentiation_score": {
+        "r2": -0.520309993954666,
+        "mae": 0.04337180460694571,
+        "n": 346
+      },
+      "lineage_fidelity": {
+        "r2": -0.3637136186955827,
+        "mae": 0.004528724058414576,
+        "n": 346
+      },
+      "primary_mean_r2": -0.16090308534552752,
+      "primary_mean_mae": 0.07347869097185912
+    },
+    "nearest_neighbor": {
+      "mpo_activity": {
+        "r2": 0.7223362093812757,
+        "mae": 0.009215113261609927,
+        "n": 346
+      },
+      "ros": {
+        "r2": 0.7393363098931791,
+        "mae": 0.006341384471715544,
+        "n": 346
+      },
+      "redox_balance": {
+        "r2": 0.30497057031680996,
+        "mae": 0.005987961311086452,
+        "n": 346
+      },
+      "xbp1s": {
+        "r2": -0.11419737439004884,
+        "mae": 0.007339115755631739,
+        "n": 346
+      },
+      "perk": {
+        "r2": 0.7145253933771265,
+        "mae": 0.0074769542349032506,
+        "n": 346
+      },
+      "chop": {
+        "r2": -0.0916957068468287,
+        "mae": 0.005509348777339817,
+        "n": 346
+      },
+      "atf6": {
+        "r2": -0.27689722405240946,
+        "mae": 0.005387941339779604,
+        "n": 346
+      },
+      "nrf2": {
+        "r2": -0.19623364052301295,
+        "mae": 0.009685392717298267,
+        "n": 346
+      },
+      "ampk": {
+        "r2": -0.06407576503688928,
+        "mae": 0.010458392902351244,
+        "n": 346
+      },
+      "mtor": {
+        "r2": 0.3436562266261639,
+        "mae": 0.009548906330829016,
+        "n": 346
+      },
+      "mitochondrial_state": {
+        "r2": -0.22990740546384592,
+        "mae": 0.0061662160701065685,
+        "n": 346
+      },
+      "lipid_stress": {
+        "r2": 0.028715116014717768,
+        "mae": 0.005610208128056715,
+        "n": 346
+      },
+      "resilience_index": {
+        "r2": -0.14876190231889042,
+        "mae": 0.010759752200393324,
+        "n": 346
+      },
+      "expansion_fold": {
+        "r2": 0.38552141619679503,
+        "mae": 0.15030937836273978,
+        "n": 346
+      },
+      "differentiation_score": {
+        "r2": -0.05677164946089963,
+        "mae": 0.03718194017049038,
+        "n": 346
+      },
+      "lineage_fidelity": {
+        "r2": -0.026443473295081343,
+        "mae": 0.003923627297743642,
+        "n": 346
+      },
+      "primary_mean_r2": 0.05999595480566833,
+      "primary_mean_mae": 0.06608369024454115
+    },
+    "additive_component": {
+      "mpo_activity": {
+        "r2": 0.5155884156325707,
+        "mae": 0.01722312806978945,
+        "n": 346
+      },
+      "ros": {
+        "r2": 0.7302132567892141,
+        "mae": 0.005874083385226997,
+        "n": 346
+      },
+      "redox_balance": {
+        "r2": 0.48170764010191336,
+        "mae": 0.005144591329892492,
+        "n": 346
+      },
+      "xbp1s": {
+        "r2": -0.022014591623235047,
+        "mae": 0.0065236857542666764,
+        "n": 346
+      },
+      "perk": {
+        "r2": 0.6994618619625217,
+        "mae": 0.010504303139347929,
+        "n": 346
+      },
+      "chop": {
+        "r2": 0.21412433167342415,
+        "mae": 0.00455780293958167,
+        "n": 346
+      },
+      "atf6": {
+        "r2": -0.5372428698003455,
+        "mae": 0.005844912150364148,
+        "n": 346
+      },
+      "nrf2": {
+        "r2": 0.07475568522384934,
+        "mae": 0.008590252656064902,
+        "n": 346
+      },
+      "ampk": {
+        "r2": 0.04266511162423592,
+        "mae": 0.010327292485605153,
+        "n": 346
+      },
+      "mtor": {
+        "r2": 0.5657969832342322,
+        "mae": 0.009755837578140376,
+        "n": 346
+      },
+      "mitochondrial_state": {
+        "r2": 0.10468659760944143,
+        "mae": 0.005077894642662596,
+        "n": 346
+      },
+      "lipid_stress": {
+        "r2": 0.2785435014026949,
+        "mae": 0.004890056080034774,
+        "n": 346
+      },
+      "resilience_index": {
+        "r2": 0.20896886236498646,
+        "mae": 0.009037398688161433,
+        "n": 346
+      },
+      "expansion_fold": {
+        "r2": 0.7612446023259459,
+        "mae": 0.08888283175859113,
+        "n": 346
+      },
+      "differentiation_score": {
+        "r2": 0.7689629087076686,
+        "mae": 0.016625542158274585,
+        "n": 346
+      },
+      "lineage_fidelity": {
+        "r2": 0.24980941179702643,
+        "mae": 0.003414734651711398,
+        "n": 346
+      },
+      "primary_mean_r2": 0.5797254577995337,
+      "primary_mean_mae": 0.03818192420167572
+    },
+    "heldout_donor_known_interventions": {
+      "mpo_activity": {
+        "r2": 0.9407411507096906,
+        "mae": 0.005538645098108136,
+        "n": 1215
+      },
+      "ros": {
+        "r2": 0.7971580436337086,
+        "mae": 0.005007730130458135,
+        "n": 1215
+      },
+      "redox_balance": {
+        "r2": 0.35785587559925847,
+        "mae": 0.005070101713905871,
+        "n": 1215
+      },
+      "xbp1s": {
+        "r2": 0.3552857683856462,
+        "mae": 0.0055748989920794325,
+        "n": 1215
+      },
+      "perk": {
+        "r2": 0.8986445179376994,
+        "mae": 0.005280424892587426,
+        "n": 1215
+      },
+      "chop": {
+        "r2": 0.08877222347638658,
+        "mae": 0.0048164610671823736,
+        "n": 1215
+      },
+      "atf6": {
+        "r2": 0.7807054474821767,
+        "mae": 0.004639074024124465,
+        "n": 1215
+      },
+      "nrf2": {
+        "r2": 0.6496434802508231,
+        "mae": 0.0059095887576523865,
+        "n": 1215
+      },
+      "ampk": {
+        "r2": 0.5735688615125047,
+        "mae": 0.005706367927736872,
+        "n": 1215
+      },
+      "mtor": {
+        "r2": 0.8676032526285009,
+        "mae": 0.00498081879816449,
+        "n": 1215
+      },
+      "mitochondrial_state": {
+        "r2": 0.08800404567303777,
+        "mae": 0.004728900030720556,
+        "n": 1215
+      },
+      "lipid_stress": {
+        "r2": 0.1873253884504098,
+        "mae": 0.004889581429740113,
+        "n": 1215
+      },
+      "resilience_index": {
+        "r2": 0.6447082022256816,
+        "mae": 0.00544123661458742,
+        "n": 1215
+      },
+      "expansion_fold": {
+        "r2": 0.966821148269047,
+        "mae": 0.01808421054686693,
+        "n": 1215
+      },
+      "differentiation_score": {
+        "r2": 0.9473468383398072,
+        "mae": 0.007120685121622311,
+        "n": 1215
+      },
+      "lineage_fidelity": {
+        "r2": 0.16496940431502782,
+        "mae": 0.0038047543957026183,
+        "n": 1215
+      },
+      "primary_mean_r2": 0.8529587296115119,
+      "primary_mean_mae": 0.010215377427692221
+    }
+  },
+  "counterfactual_rollout_metrics": {
+    "expansion_fold": {
+      "r2": 0.9155084811933052,
+      "mae": 0.322851138852374,
+      "n": 346
+    },
+    "differentiation_score": {
+      "r2": 0.929496644654729,
+      "mae": 0.038976546842599866,
+      "n": 346
+    },
+    "resilience_index": {
+      "r2": 0.9348318640265086,
+      "mae": 0.027955434532012463,
+      "n": 346
+    }
+  },
+  "thresholds": {
+    "minimum_primary_mean_r2": 0.45,
+    "minimum_r2_gain_vs_expression": 0.12,
+    "minimum_r2_gain_vs_nearest_neighbor": 0.08,
+    "require_lower_mae": true,
+    "minimum_counterfactual_rollout_r2": 0.35
+  },
+  "gate_checks": {
+    "unseen_intervention_accuracy": true,
+    "beats_expression_matching_r2": true,
+    "beats_nearest_neighbor_r2": true,
+    "beats_expression_matching_mae": true,
+    "beats_nearest_neighbor_mae": true,
+    "counterfactual_rollout": true,
+    "unseen_single_supported": true,
+    "unseen_combination_supported": true
+  },
+  "leakage_audit": {
+    "train_test_donor_overlap": [],
+    "heldout_interventions_in_training": [],
+    "forward_only": true,
+    "donor_id_used_as_feature": false,
+    "heldout_flag_used_as_feature": false,
+    "passed": true
+  },
+  "exit_criterion_passed": true,
+  "model_artifacts": {
+    "causal_perturbation_engine": "models/artifacts/v040_causal_perturbation_engine.joblib",
+    "expression_matching": "models/artifacts/v040_expression_matching_baseline.joblib",
+    "nearest_neighbor": "models/artifacts/v040_nearest_neighbor_baseline.joblib",
+    "additive": "models/artifacts/v040_additive_baseline.joblib",
+    "donor_latent": "models/artifacts/v040_donor_latent_encoder.joblib"
+  },
+  "output_files": {
+    "predictions": "reports/unseen_intervention_predictions.csv",
+    "per_program_metrics": "reports/unseen_intervention_metrics_by_program.csv",
+    "counterfactual_rollouts": "reports/unseen_intervention_counterfactual_rollouts.csv",
+    "causal_attributions": "reports/causal_graph_attributions.csv"
+  },
+  "interpretation": "Synthetic software-validation only. Causal edges, intervention effects and benchmark outcomes are simulated and do not establish biological causality, efficacy, or safety."
+}

@@ -1,0 +1,324 @@
+{
+  "release": "0.7.0",
+  "dataset_id": "causamyelo_demo_v0.7.0",
+  "surrogate_artifact": "models/artifacts/v070_car_fc_surrogate.joblib",
+  "prospective_donors": [
+    "D10",
+    "D18",
+    "D05",
+    "D19",
+    "D12",
+    "D08"
+  ],
+  "safety_constraints": {
+    "max_predicted_inflammatory_liability": 0.34,
+    "max_predicted_off_target_liability": 0.24
+  },
+  "selected_candidates": [
+    {
+      "design": {
+        "car_fc_id": "CARFC-GEN-00607",
+        "car": {
+          "car_id": "CAR-00438",
+          "binder": "BND-B",
+          "hinge": "H-long",
+          "transmembrane": "TM-CD28like",
+          "signaling": "SIG-FcRgamma-PI3K",
+          "promoter": "EXP-high",
+          "expression_scale": 0.6703146087590206,
+          "metabolic_program_id": "CLOCK-GEN-00491",
+          "origin": "generated",
+          "generation": 3,
+          "parent_id": "CAR-00218"
+        },
+        "fc_architecture": "FC-ActBias-A",
+        "fc_linker": "FCL-medium",
+        "glyco_state": "GLY-activating-like",
+        "receptor_density": 0.6671917574237203,
+        "persistence_program": "PERS-switchable",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "CARFC-GEN-00438"
+      },
+      "predicted": {
+        "direct_phagocytosis": 0.7209967595221086,
+        "host_phagocyte_recruitment": 0.827073995611333,
+        "antigen_acquisition": 0.7370163963765807,
+        "cross_presentation": 0.6715036389858721,
+        "endogenous_tcell_activation": 0.644611405942512,
+        "persistence_score": 0.6940606263917618,
+        "inflammatory_liability": 0.29169751389852633,
+        "off_target_liability": 0.17438832641866894,
+        "antigen_routing_score": 0.6796398180965514
+      },
+      "score": 1.8481195479921309
+    },
+    {
+      "design": {
+        "car_fc_id": "CARFC-GEN-00666",
+        "car": {
+          "car_id": "CAR-00666",
+          "binder": "BND-C",
+          "hinge": "H-long",
+          "transmembrane": "TM-CD28like",
+          "signaling": "SIG-FcRgamma",
+          "promoter": "EXP-balanced",
+          "expression_scale": 0.6462824884757354,
+          "metabolic_program_id": "CLOCK-BASELINE",
+          "origin": "generated",
+          "generation": 4,
+          "parent_id": "CAR-00011"
+        },
+        "fc_architecture": "FC-ActBias-A",
+        "fc_linker": "FCL-medium",
+        "glyco_state": "GLY-activating-like",
+        "receptor_density": 0.6576805002508567,
+        "persistence_program": "PERS-switchable",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "CARFC-GEN-00406"
+      },
+      "predicted": {
+        "direct_phagocytosis": 0.7152564076016218,
+        "host_phagocyte_recruitment": 0.828602006464295,
+        "antigen_acquisition": 0.737519725284771,
+        "cross_presentation": 0.6711337931810069,
+        "endogenous_tcell_activation": 0.6448086803972822,
+        "persistence_score": 0.6936219847589661,
+        "inflammatory_liability": 0.2905891188504288,
+        "off_target_liability": 0.17148152598382385,
+        "antigen_routing_score": 0.6793008958862975
+      },
+      "score": 1.8477953981525574
+    },
+    {
+      "design": {
+        "car_fc_id": "CARFC-GEN-00547",
+        "car": {
+          "car_id": "CAR-00547",
+          "binder": "BND-C",
+          "hinge": "H-long",
+          "transmembrane": "TM-CD8like",
+          "signaling": "SIG-FcRgamma",
+          "promoter": "EXP-balanced",
+          "expression_scale": 0.6462824884757354,
+          "metabolic_program_id": "CLOCK-BASELINE",
+          "origin": "generated",
+          "generation": 4,
+          "parent_id": "CAR-00437"
+        },
+        "fc_architecture": "FC-ActBias-A",
+        "fc_linker": "FCL-medium",
+        "glyco_state": "GLY-activating-like",
+        "receptor_density": 0.6576805002508567,
+        "persistence_program": "PERS-switchable",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "CARFC-GEN-00437"
+      },
+      "predicted": {
+        "direct_phagocytosis": 0.7149596893216464,
+        "host_phagocyte_recruitment": 0.8285138219951217,
+        "antigen_acquisition": 0.7374617218456566,
+        "cross_presentation": 0.6710459588498002,
+        "endogenous_tcell_activation": 0.6447905856423413,
+        "persistence_score": 0.6941223425268664,
+        "inflammatory_liability": 0.2908084664425243,
+        "off_target_liability": 0.17141152269120807,
+        "antigen_routing_score": 0.6791999915505708
+      },
+      "score": 1.8476866675543036
+    },
+    {
+      "design": {
+        "car_fc_id": "CARFC-GEN-00561",
+        "car": {
+          "car_id": "CAR-00502",
+          "binder": "BND-A",
+          "hinge": "H-long",
+          "transmembrane": "TM-CD28like",
+          "signaling": "SIG-FcRgamma",
+          "promoter": "EXP-balanced",
+          "expression_scale": 0.6710045740625347,
+          "metabolic_program_id": "CLOCK-GEN-00471",
+          "origin": "generated",
+          "generation": 3,
+          "parent_id": "CAR-00145"
+        },
+        "fc_architecture": "FC-ActBias-A",
+        "fc_linker": "FCL-medium",
+        "glyco_state": "GLY-balanced",
+        "receptor_density": 0.9105546949833545,
+        "persistence_program": "PERS-switchable",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "CARFC-GEN-00502"
+      },
+      "predicted": {
+        "direct_phagocytosis": 0.7157154388858681,
+        "host_phagocyte_recruitment": 0.8319526833126655,
+        "antigen_acquisition": 0.7375111766711328,
+        "cross_presentation": 0.6711067096499491,
+        "endogenous_tcell_activation": 0.6452944876866776,
+        "persistence_score": 0.6943558631702151,
+        "inflammatory_liability": 0.30085202386458065,
+        "off_target_liability": 0.1779154541487086,
+        "antigen_routing_score": 0.6782933621428157
+      },
+      "score": 1.8469567037878134
+    },
+    {
+      "design": {
+        "car_fc_id": "CARFC-GEN-00546",
+        "car": {
+          "car_id": "CAR-00546",
+          "binder": "BND-B",
+          "hinge": "H-long",
+          "transmembrane": "TM-CD28like",
+          "signaling": "SIG-FcRgamma-PI3K",
+          "promoter": "EXP-high",
+          "expression_scale": 0.7414727350639413,
+          "metabolic_program_id": "CLOCK-GEN-00491",
+          "origin": "generated",
+          "generation": 4,
+          "parent_id": "CAR-00421"
+        },
+        "fc_architecture": "FC-ActBias-A",
+        "fc_linker": "FCL-medium",
+        "glyco_state": "GLY-activating-like",
+        "receptor_density": 0.49468753606840665,
+        "persistence_program": "PERS-switchable",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "CARFC-GEN-00421"
+      },
+      "predicted": {
+        "direct_phagocytosis": 0.7190267963261924,
+        "host_phagocyte_recruitment": 0.8258324280331021,
+        "antigen_acquisition": 0.7360919222438372,
+        "cross_presentation": 0.6708262457636458,
+        "endogenous_tcell_activation": 0.6436074606767082,
+        "persistence_score": 0.6940280166336853,
+        "inflammatory_liability": 0.2897107464028143,
+        "off_target_liability": 0.17152527394917783,
+        "antigen_routing_score": 0.6792067375163892
+      },
+      "score": 1.8466547530717647
+    },
+    {
+      "design": {
+        "car_fc_id": "CARFC-GEN-00473",
+        "car": {
+          "car_id": "CAR-00473",
+          "binder": "BND-D",
+          "hinge": "H-long",
+          "transmembrane": "TM-FcRlike",
+          "signaling": "SIG-FcRgamma",
+          "promoter": "EXP-high",
+          "expression_scale": 0.6411143868257715,
+          "metabolic_program_id": "CLOCK-GEN-00491",
+          "origin": "generated",
+          "generation": 3,
+          "parent_id": "CAR-00359"
+        },
+        "fc_architecture": "FC-ActBias-A",
+        "fc_linker": "FCL-medium",
+        "glyco_state": "GLY-activating-like",
+        "receptor_density": 0.48696185205032816,
+        "persistence_program": "PERS-balanced",
+        "origin": "generated",
+        "generation": 3,
+        "parent_id": "CARFC-GEN-00359"
+      },
+      "predicted": {
+        "direct_phagocytosis": 0.718353638880017,
+        "host_phagocyte_recruitment": 0.8270521378137987,
+        "antigen_acquisition": 0.734406153838274,
+        "cross_presentation": 0.6694771823875657,
+        "endogenous_tcell_activation": 0.6424216405821582,
+        "persistence_score": 0.6514710163998755,
+        "inflammatory_liability": 0.3033380505522151,
+        "off_target_liability": 0.17731311840892147,
+        "antigen_routing_score": 0.6725640034763849
+      },
+      "score": 1.8254368885094137
+    },
+    {
+      "design": {
+        "car_fc_id": "CARFC-GEN-00443",
+        "car": {
+          "car_id": "CAR-00370",
+          "binder": "BND-B",
+          "hinge": "H-long",
+          "transmembrane": "TM-CD8like",
+          "signaling": "SIG-FcRgamma-PI3K",
+          "promoter": "EXP-high",
+          "expression_scale": 1.007016728837668,
+          "metabolic_program_id": "CLOCK-GEN-00491",
+          "origin": "generated",
+          "generation": 2,
+          "parent_id": "CAR-00140"
+        },
+        "fc_architecture": "FC-Balanced-B",
+        "fc_linker": "FCL-medium",
+        "glyco_state": "GLY-activating-like",
+        "receptor_density": 0.6455884380818515,
+        "persistence_program": "PERS-balanced",
+        "origin": "generated",
+        "generation": 3,
+        "parent_id": "CARFC-GEN-00370"
+      },
+      "predicted": {
+        "direct_phagocytosis": 0.7399744215107892,
+        "host_phagocyte_recruitment": 0.7954591082868427,
+        "antigen_acquisition": 0.7330768013205171,
+        "cross_presentation": 0.6656206662424672,
+        "endogenous_tcell_activation": 0.6421852588530738,
+        "persistence_score": 0.653451085414928,
+        "inflammatory_liability": 0.26619346459684856,
+        "off_target_liability": 0.17202887668215147,
+        "antigen_routing_score": 0.6739821039774893
+      },
+      "score": 1.8213429095598097
+    },
+    {
+      "design": {
+        "car_fc_id": "CARFC-GEN-00410",
+        "car": {
+          "car_id": "CAR-00410",
+          "binder": "BND-A",
+          "hinge": "H-short",
+          "transmembrane": "TM-CD28like",
+          "signaling": "SIG-DAP12",
+          "promoter": "EXP-high",
+          "expression_scale": 0.8862464725670633,
+          "metabolic_program_id": "CLOCK-GEN-00483",
+          "origin": "generated",
+          "generation": 2,
+          "parent_id": "CAR-00254"
+        },
+        "fc_architecture": "FC-ActBias-A",
+        "fc_linker": "FCL-medium",
+        "glyco_state": "GLY-activating-like",
+        "receptor_density": 0.8841411023329551,
+        "persistence_program": "PERS-extended",
+        "origin": "generated",
+        "generation": 2,
+        "parent_id": "CARFC-GEN-00254"
+      },
+      "predicted": {
+        "direct_phagocytosis": 0.7232916660023222,
+        "host_phagocyte_recruitment": 0.8311850343071714,
+        "antigen_acquisition": 0.7364261920803883,
+        "cross_presentation": 0.6724447016839995,
+        "endogenous_tcell_activation": 0.6491743319403908,
+        "persistence_score": 0.6647797911445181,
+        "inflammatory_liability": 0.31322198716482985,
+        "off_target_liability": 0.20210772969800353,
+        "antigen_routing_score": 0.6655082698880393
+      },
+      "score": 1.8193462866137013
+    }
+  ],
+  "freeze_sha256": "fc71c79042f3f658998769eca783eec56c5cb32d0f2e5eb269b031f7dee758a2"
+}

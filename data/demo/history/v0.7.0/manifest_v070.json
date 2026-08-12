@@ -1,0 +1,40 @@
+{
+  "release": "0.7.0",
+  "parent_release": "0.6.0",
+  "dataset_id": "causamyelo_demo_v0.7.0",
+  "synthetic_demo": true,
+  "retrospective_donors": [
+    "D20",
+    "D17",
+    "D00",
+    "D21",
+    "D02",
+    "D01",
+    "D14",
+    "D04",
+    "D22",
+    "D07",
+    "D16",
+    "D23",
+    "D15",
+    "D13",
+    "D03",
+    "D09",
+    "D11",
+    "D06"
+  ],
+  "prospective_donors": [
+    "D10",
+    "D18",
+    "D05",
+    "D19",
+    "D12",
+    "D08"
+  ],
+  "retrospective_design_count": 112,
+  "clock_profile_count": 7,
+  "parent_car_gmp_freeze_ref": "reports/generated_car_gmp_frozen.json",
+  "prospective_outcomes_hidden_from_generator": true,
+  "prospective_safety_outcomes_hidden_from_generator": true,
+  "truth_boundary": "All Fc/FcR, APC routing, T-cell activation, persistence, inflammatory, off-target and prospective outcomes are deterministic synthetic software-validation outputs. No biological efficacy, Fc-binding, immune activation, safety, or clinical claim is made."
+}

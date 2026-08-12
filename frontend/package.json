@@ -1,0 +1,14 @@
+{
+  "name": "causamyelo-frontend",
+  "version": "1.1.0-rc",
+  "private": true,
+  "description": "CausaMyelo Baker GenAI Studio self-contained React/FastAPI frontend with fingerprinted offline runtime assets, job orchestration, model readiness, and local 3D molecular visualization.",
+  "runtime": {
+    "react": "16.0.0",
+    "react-dom": "16.0.1",
+    "delivery": "vendored UMD assets"
+  },
+  "scripts": {
+    "dev": "echo 'Beta ships vendored React runtime; edit frontend/src/App.js then regenerate the fingerprinted dist asset.'"
+  }
+}

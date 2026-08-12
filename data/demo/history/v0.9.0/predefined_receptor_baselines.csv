@@ -1,0 +1,4 @@
+car_id,binder,hinge,transmembrane,signaling,promoter,expression_scale,metabolic_program_id,origin,generation,parent_id
+BASE-FCRG,BND-A,H-medium,TM-CD8like,SIG-FcRgamma,EXP-balanced,0.78,CLOCK-BASELINE,predefined,0,
+BASE-DAP12,BND-B,H-medium,TM-CD28like,SIG-DAP12,EXP-balanced,0.82,CLOCK-BASELINE,predefined,0,
+BASE-CD3Z,BND-A,H-long,TM-CD28like,SIG-CD3z,EXP-high,0.88,CLOCK-BASELINE,predefined,0,

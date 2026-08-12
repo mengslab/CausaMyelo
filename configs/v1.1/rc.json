@@ -1,0 +1,12 @@
+{
+  "release": "1.1.0-rc",
+  "studio": "Integrated Therapeutic Design Studio",
+  "default_dataset": "GSE150344",
+  "default_gmp_state": "GMP",
+  "design_catalog": "reports/generated_therapeutics_frozen.json",
+  "car_fc_catalog": "reports/generated_car_fc_frozen.json",
+  "genai_optional": true,
+  "figure_dpi": 600,
+  "candidate_freeze_status": "COMPUTATIONAL_CANDIDATE_FREEZE_ONLY",
+  "biological_platform_status": "NOT_VALIDATED"
+}

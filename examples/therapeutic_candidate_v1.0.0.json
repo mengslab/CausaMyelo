@@ -1,0 +1,356 @@
+{
+  "schema_version": "0.5.0",
+  "created_at": "2026-08-12T21:57:27.622773Z",
+  "candidate_id": "CM-V100-VALIDATION-CANDIDATE",
+  "name": "CausaMyelo v1.0.0 strict validation candidate",
+  "indication": null,
+  "development_status": "concept",
+  "gmp_state": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T21:57:27.622776Z",
+    "source_type": null,
+    "state_label": null,
+    "state_vector": {},
+    "embedding_ref": null,
+    "donor_id": null,
+    "sample_id": null,
+    "lineage_history_ref": null,
+    "donor_latent_ref": null
+  },
+  "gmp_reference": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T21:57:27.622782Z",
+    "accession": "GSE150344",
+    "organism": "Mus musculus",
+    "reference_role": "metadata_only",
+    "source_h5_ref": null,
+    "source_h5_sha256": null,
+    "model_ref": null,
+    "model_sha256": null,
+    "sample_map_ref": null,
+    "fresh_reference_labels": [
+      "HSC",
+      "GMP",
+      "MEP",
+      "CMP",
+      "CLP"
+    ],
+    "heldout_transfer_label": "SCF/2i expanded bone marrow cell",
+    "transfer_summary_ref": null,
+    "state_transfer_only": true,
+    "longitudinal": false,
+    "donor_holdout_available": false,
+    "evidence_ids": []
+  },
+  "metabolic_clock": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T21:57:27.622787Z",
+    "status": "not_defined",
+    "clock_axes": [],
+    "interventions": [],
+    "temporal_schedule": [],
+    "reporter_trajectory_ref": null,
+    "rhythm_decomposition_ref": null,
+    "prospective_prediction_ref": null,
+    "resilience_window": {}
+  },
+  "car": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T21:57:27.622793Z",
+    "status": "not_defined",
+    "antigen": null,
+    "binder": null,
+    "hinge": null,
+    "transmembrane": null,
+    "signaling": [],
+    "expression_control": null
+  },
+  "car_fc": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T21:57:27.622797Z",
+    "status": "not_defined",
+    "fc_subclass": null,
+    "fc_receptor_profile": {},
+    "linker_geometry": null,
+    "glyco_state": null
+  },
+  "molecular_interventions": [],
+  "virtual_cell": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T21:57:27.622801Z",
+    "model_id": null,
+    "model_version": null,
+    "dynamics_type": null,
+    "latent_state_ref": null,
+    "donor_latent_ref": null,
+    "lineage_history_ref": null,
+    "predicted_state_trajectory": [],
+    "predicted_outcomes": {},
+    "counterfactual_rollouts_ref": null,
+    "resilience_window_prediction_ref": null,
+    "uncertainty_calibration_ref": null,
+    "uncertainty": {},
+    "distribution_shift_flags": []
+  },
+  "perturbation_programs": [],
+  "generated_metabolic_clock_programs": [],
+  "generated_car_gmp_candidates": [],
+  "generated_car_fc_candidates": [],
+  "generated_therapeutic_candidates": [],
+  "digital_tumor": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T21:57:27.622806Z",
+    "context_id": null,
+    "spatial_model_id": null,
+    "spatial_model_version": null,
+    "cell_graph_ref": null,
+    "gradient_ref": null,
+    "spatial_features_ref": null,
+    "migration_ref": null,
+    "host_apc_interaction_ref": null,
+    "prospective_prediction_ref": null,
+    "spatial_vs_intrinsic_ref": null,
+    "predicted_outcomes": {},
+    "model_freeze_sha256": null,
+    "synthetic_spatial_model": true
+  },
+  "closed_loop_experiments": [],
+  "real_world_data": [
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T21:57:27.622668Z",
+      "asset_id": "PUB-GSE150344-GMP-STATE",
+      "domain": "gmp_state",
+      "source_type": "public_repository",
+      "synthetic": false,
+      "local_path": null,
+      "accession": "GSE150344",
+      "doi": "10.1016/j.cell.2026.05.043",
+      "sha256": null,
+      "status": "metadata_only"
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T21:57:27.622686Z",
+      "asset_id": "PUB-YUE-CELL-2026-CARGMP",
+      "domain": "car_gmp",
+      "source_type": "public_repository",
+      "synthetic": false,
+      "local_path": null,
+      "accession": null,
+      "doi": "10.1016/j.cell.2026.05.043",
+      "sha256": null,
+      "status": "metadata_only"
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T21:57:27.622690Z",
+      "asset_id": "PUB-YUE-CELL-2026-CARFC",
+      "domain": "car_fc",
+      "source_type": "public_repository",
+      "synthetic": false,
+      "local_path": null,
+      "accession": null,
+      "doi": "10.1016/j.cell.2026.05.043",
+      "sha256": null,
+      "status": "metadata_only"
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T21:57:27.622694Z",
+      "asset_id": "REAL-SPATIAL-TUMOR-PENDING",
+      "domain": "spatial_tumor",
+      "source_type": "local_file",
+      "synthetic": false,
+      "local_path": null,
+      "accession": null,
+      "doi": null,
+      "sha256": null,
+      "status": "unavailable"
+    }
+  ],
+  "validation_status": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T21:57:27.622763Z",
+    "release": "1.0.0",
+    "strict_gate": true,
+    "status": "NOT_VALIDATED",
+    "label_allowed": "research platform / validation candidate only",
+    "gate_report_ref": "reports/v1.0/v1.0.0_release_gate.json",
+    "criteria": [
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622705Z",
+        "criterion": "validated_gmp_state_model",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622711Z",
+        "criterion": "validated_temporal_metabolic_model",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622713Z",
+        "criterion": "unseen_perturbation_generalization",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622715Z",
+        "criterion": "generative_metabolic_program_validation",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622738Z",
+        "criterion": "car_gmp_prospective_validation",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622741Z",
+        "criterion": "car_fc_prospective_validation",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622743Z",
+        "criterion": "donor_holdout",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622745Z",
+        "criterion": "tumor_context_holdout",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622747Z",
+        "criterion": "calibrated_uncertainty",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622749Z",
+        "criterion": "at_least_two_closed_loop_experimental_cycles",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622750Z",
+        "criterion": "external_cohort_or_laboratory_validation",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622752Z",
+        "criterion": "explicit_negative_result_reporting",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622753Z",
+        "criterion": "real_data_connected",
+        "passed": false,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622755Z",
+        "criterion": "complete_evidence_ledger",
+        "passed": true,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622757Z",
+        "criterion": "reproducible_deployment",
+        "passed": true,
+        "evidence_ids": [],
+        "notes": null
+      },
+      {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T21:57:27.622758Z",
+        "criterion": "complete_documentation",
+        "passed": true,
+        "evidence_ids": [],
+        "notes": null
+      }
+    ]
+  },
+  "genai_runs": [],
+  "integrated_design": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T21:57:27.622811Z",
+    "session_id": null,
+    "stage": null,
+    "dataset_id": null,
+    "selected_candidate_id": null,
+    "pareto_rank": null,
+    "whole_cell_reward": null,
+    "structure_score": null,
+    "structure_source": null,
+    "provenance_ref": null,
+    "experiment_freeze_ref": null,
+    "report_ref": null,
+    "figure_bundle_ref": null,
+    "evidence_ids": []
+  },
+  "prospective_experiment": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T21:57:27.622816Z",
+    "experiment_id": null,
+    "preregistration_ref": null,
+    "model_freeze_ref": null,
+    "status": "not_planned",
+    "outcomes_ref": null
+  },
+  "safety": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T21:57:27.622818Z",
+    "persistence_strategy": null,
+    "elimination_switch": null,
+    "genomic_stability_constraints": [],
+    "off_target_constraints": []
+  },
+  "evidence_ids": [
+    "SYN-v010-GMPSTATE",
+    "SYN-v020-TEMPORAL",
+    "SYN-v040-PERTURB",
+    "SYN-v050-GENMET",
+    "SYN-v060-CARGMP",
+    "SYN-v070-CARFC",
+    "SYN-v090-SPATIAL"
+  ],
+  "tags": []
+}

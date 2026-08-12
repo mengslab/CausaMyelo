@@ -1,0 +1,19 @@
+{
+  "dataset_id": "causamyelo_demo_v0.1.0",
+  "seed": 17,
+  "synthetic": true,
+  "tables": {
+    "metadata": "metadata.csv",
+    "rna": "rna.csv",
+    "atac": "atac.csv",
+    "protein": "protein.csv",
+    "metabolomics": "metabolomics.csv",
+    "lipidomics": "lipidomics.csv",
+    "functional": "functional.csv",
+    "sample_summary": "sample_summary.csv"
+  },
+  "sample_level_tables": [
+    "sample_summary"
+  ],
+  "note": "Synthetic demo only; not biological evidence."
+}

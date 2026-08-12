@@ -1,0 +1,16 @@
+{
+  "release": "0.8.0",
+  "truth_boundary": "Bundled v0.8 generators operate on abstract design descriptors. They do not generate or validate real chemical structures, protein sequences, regulatory DNA sequences, binding affinities, synthesis routes, biological efficacy, or safety.",
+  "adapters": [
+    {"name":"local-abstract-small-molecule-generator","kind":"small_molecule_genai_proxy","bundled":true,"operational":true,"real_chemical_structure_generation":false,"biological_binding_prediction":false},
+    {"name":"local-abstract-protein-generator","kind":"protein_peptide_genai_proxy","bundled":true,"operational":true,"real_sequence_generation":false,"biological_structure_prediction":false},
+    {"name":"local-abstract-regulatory-generator","kind":"regulatory_element_genai_proxy","bundled":true,"operational":true,"real_sequence_generation":false,"biological_regulatory_prediction":false},
+    {"name":"external-small-molecule-generator","kind":"external_small_molecule_genai_contract","bundled":false,"operational":false},
+    {"name":"external-protein-generator","kind":"external_protein_genai_contract","bundled":false,"operational":false},
+    {"name":"external-regulatory-element-generator","kind":"external_regulatory_genai_contract","bundled":false,"operational":false},
+    {"name":"local-binder-feature-adapter","kind":"binder_embedding","bundled":true,"operational":true,"biological_model":false},
+    {"name":"local-deterministic-structure-proxy","kind":"structure_interface_proxy","bundled":true,"operational":true,"biological_3d_structure_prediction":false},
+    {"name":"local-fcr-interaction-proxy","kind":"fc_fcr_interaction_proxy","bundled":true,"operational":true,"biological_binding_prediction":false},
+    {"name":"local-host-apc-proxy","kind":"host_apc_routing_proxy","bundled":true,"operational":true,"biological_antigen_presentation_prediction":false}
+  ]
+}

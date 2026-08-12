@@ -1,0 +1,40 @@
+{
+  "data_status": "real_public_metadata_plus_real_model_outputs_if_present",
+  "figure_id": "GSE150344_GMP_STATE_REFERENCE",
+  "panels": {
+    "A": "GEO sample/reference-transfer design",
+    "B": "reference vs held-out sample counts",
+    "C": "held-out transfer distribution if real model is built, otherwise materialization status",
+    "D": "evidence/readiness boundary"
+  },
+  "preset": "publication",
+  "synthetic_embedding_used": false,
+  "theme": {
+    "name": "CausaMyelo balanced",
+    "publication": {
+      "base_font_size": 8.5,
+      "dpi": 600,
+      "font_family": "DejaVu Sans",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ],
+      "panel_label_size": 12,
+      "title_font_size": 11
+    },
+    "semantic_colors": {
+      "failure": "#B84A4A",
+      "generative": "#6F5AA8",
+      "ink": "#1E2933",
+      "line": "#D8E0E7",
+      "muted": "#667482",
+      "panel": "#FFFFFF",
+      "pending": "#C58A2A",
+      "real": "#2F6F9F",
+      "surface": "#F7F9FB",
+      "synthetic": "#7A7F86",
+      "validated": "#2B7A78"
+    }
+  }
+}

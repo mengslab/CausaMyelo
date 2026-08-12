@@ -1,0 +1,174 @@
+{
+  "release": "0.8.0",
+  "dataset_id": "causamyelo_demo_v0.8.0",
+  "synthetic_demo": true,
+  "prediction_task": "Generate small-molecule, protein/peptide, regulatory-element, combination and temporal-schedule interventions conditioned on CAR/CAR-Fc and metabolic-clock context; prioritize candidates by complete Virtual GMP therapeutic-state improvement, with molecular/property scores used only as filters/diagnostics.",
+  "generative_search": {
+    "population": 150,
+    "generations": 5,
+    "elite": 30,
+    "whole_cell_selected_for_freeze": 8,
+    "property_only_selected_for_freeze": 8,
+    "freeze_sha256": "fe7b57d98daeb8f673d422f011702c2ad953194de939fb4d4339e54f2121f4bf"
+  },
+  "retrospective_surrogate_diagnostic": {
+    "expansion": {
+      "r2": 0.989988539023391,
+      "mae": 0.001954066681991811
+    },
+    "lineage_fidelity": {
+      "r2": 0.9941201072190273,
+      "mae": 0.0008140909896947543
+    },
+    "differentiated_function": {
+      "r2": 0.9987630478325642,
+      "mae": 0.001619972100901754
+    },
+    "antigen_routing_score": {
+      "r2": 0.9884235853939302,
+      "mae": 0.0014370203288515855
+    },
+    "resilience": {
+      "r2": 0.997152460348127,
+      "mae": 0.0013297921662065806
+    },
+    "manufacturing_fitness": {
+      "r2": 0.9882757181299693,
+      "mae": 0.0027396183348024424
+    },
+    "inflammatory_liability": {
+      "r2": 0.9977151912648137,
+      "mae": 0.0010502534648451304
+    },
+    "off_target_liability": {
+      "r2": 0.9966763162306296,
+      "mae": 0.001277184420713474
+    },
+    "therapeutic_state_score": {
+      "r2": 0.9974972120628517,
+      "mae": 0.0008831408535326375
+    }
+  },
+  "prospective_prediction_concordance": {
+    "expansion": {
+      "r2": -0.9536964033144633,
+      "mae": 0.01468956425807546
+    },
+    "lineage_fidelity": {
+      "r2": -0.11428886229983082,
+      "mae": 0.006064528171207714
+    },
+    "differentiated_function": {
+      "r2": -0.9687588369605797,
+      "mae": 0.009605833574438878
+    },
+    "antigen_routing_score": {
+      "r2": -0.5705347176509141,
+      "mae": 0.004548018170625938
+    },
+    "resilience": {
+      "r2": -0.019391710599435896,
+      "mae": 0.011274930929572402
+    },
+    "manufacturing_fitness": {
+      "r2": -1.3751768646689788,
+      "mae": 0.013858216130913916
+    },
+    "inflammatory_liability": {
+      "r2": -0.046788440195531855,
+      "mae": 0.00858081286930029
+    },
+    "off_target_liability": {
+      "r2": -0.0023449087578228944,
+      "mae": 0.008374070770261142
+    },
+    "therapeutic_state_score": {
+      "r2": -0.1218364292881251,
+      "mae": 0.005730069382946327
+    }
+  },
+  "thresholds": {
+    "minimum_expansion_gain": 0.014,
+    "minimum_lineage_gain": 0.007,
+    "minimum_function_gain": 0.018,
+    "minimum_routing_gain": 0.004,
+    "minimum_resilience_gain": 0.014,
+    "minimum_therapeutic_state_gain": 0.02,
+    "minimum_safe_donor_fraction": 0.8,
+    "maximum_inflammatory_liability": 0.36,
+    "maximum_off_target_liability": 0.27,
+    "minimum_selected_candidates": 5,
+    "minimum_top3_therapeutic_state_gain": 0.022,
+    "minimum_whole_cell_advantage_vs_property_only": 0.012
+  },
+  "portfolio_comparison": {
+    "whole_cell_mean_therapeutic_state_gain": 0.016345652309948618,
+    "property_only_mean_therapeutic_state_gain": -0.007091168025033354,
+    "whole_cell_advantage": 0.02343682033498197,
+    "whole_cell_mean_aggregate_property_score": 0.7281769619361692,
+    "property_only_mean_aggregate_property_score": 0.8628364137957227,
+    "interpretation": "A higher molecular/property score does not guarantee a better Virtual GMP therapeutic state in this synthetic benchmark."
+  },
+  "gate_checks": {
+    "enough_frozen_candidates": true,
+    "all_requested_modalities_in_frozen_portfolio": true,
+    "combination_design_present": true,
+    "structured_schedule_present": true,
+    "all_whole_cell_candidates_pass_manufacturability_filters": true,
+    "at_least_one_cell_state_winner": true,
+    "top3_whole_cell_portfolio_improves_state": true,
+    "whole_cell_selection_beats_property_only_selection": true,
+    "property_only_portfolio_has_equal_or_higher_property_score": true,
+    "prospective_split_clean": true
+  },
+  "prospective_winners": [
+    {
+      "therapy_id": "THER-GEN-00450",
+      "expansion_gain": 0.035096917485787395,
+      "lineage_gain": 0.017316205036254122,
+      "function_gain": 0.04620709832749501,
+      "routing_gain": 0.014552517977747462,
+      "resilience_gain": 0.058397502589771534,
+      "manufacturing_gain": 0.016738566817517953,
+      "therapeutic_state_gain": 0.03142156883532743,
+      "antigen_routing_score": 0.7041675581846318,
+      "inflammatory_liability": 0.3356507372960394,
+      "off_target_liability": 0.19365136238453073,
+      "aggregate_property_score": 0.7436538132415974,
+      "aggregate_manufacturability": 0.67,
+      "n_donors": 6,
+      "safe_donor_fraction": 1.0,
+      "passes_cell_state_gate": true
+    },
+    {
+      "therapy_id": "THER-GEN-00500",
+      "expansion_gain": 0.016919219095907895,
+      "lineage_gain": 0.01203478175289624,
+      "function_gain": 0.03591766106179306,
+      "routing_gain": 0.012119257266824649,
+      "resilience_gain": 0.043655812010734096,
+      "manufacturing_gain": 0.00870642068184796,
+      "therapeutic_state_gain": 0.021927511410408385,
+      "antigen_routing_score": 0.701734297473709,
+      "inflammatory_liability": 0.3340952351626947,
+      "off_target_liability": 0.19120681921919816,
+      "aggregate_property_score": 0.7544940822452894,
+      "aggregate_manufacturability": 0.66,
+      "n_donors": 6,
+      "safe_donor_fraction": 1.0,
+      "passes_cell_state_gate": true
+    }
+  ],
+  "leakage_audit": {
+    "retrospective_prospective_donor_overlap": [],
+    "prospective_cell_state_outcomes_used_for_generation": false,
+    "prospective_property_only_outcomes_used_for_generation": false,
+    "oracle_called_before_freeze": false,
+    "property_scores_used_as_efficacy_release_gate": false,
+    "property_only_generator_used_whole_cell_surrogate_for_selection": false,
+    "property_only_generator_used_beneficial_direction_prior": false,
+    "passed": true
+  },
+  "exit_criterion_passed": true,
+  "interpretation": "Synthetic software-validation release gate only. No real molecule, protein, regulatory sequence, synthesis, manufacturability, biological efficacy, safety, or clinical claim. Property/docking/interface proxies are not biological binding predictions and are not used as the efficacy release gate."
+}

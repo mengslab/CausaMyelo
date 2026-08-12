@@ -1,0 +1,421 @@
+{
+  "schema_version": "0.5.0",
+  "created_at": "2026-08-12T16:12:26.949009Z",
+  "candidate_id": "CM-DEMO-0001",
+  "name": "Synthetic Generative CAR-GMP candidate",
+  "indication": null,
+  "development_status": "simulated",
+  "gmp_state": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T16:12:26.948975Z",
+    "source_type": "synthetic_multi_source",
+    "state_label": "dynamic_virtual_gmp",
+    "state_vector": {},
+    "embedding_ref": null,
+    "donor_id": null,
+    "sample_id": null,
+    "lineage_history_ref": null,
+    "donor_latent_ref": null
+  },
+  "metabolic_clock": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T16:12:26.948983Z",
+    "status": "simulated",
+    "clock_axes": [],
+    "interventions": [],
+    "temporal_schedule": [],
+    "reporter_trajectory_ref": null,
+    "rhythm_decomposition_ref": null,
+    "prospective_prediction_ref": "data/demo/metabolic_clock_profiles.json",
+    "resilience_window": {}
+  },
+  "car": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T16:12:26.948960Z",
+    "status": "simulated",
+    "antigen": "synthetic_demo_antigen",
+    "binder": {
+      "id": "BND-C",
+      "adapter": "local-binder-feature-adapter"
+    },
+    "hinge": {
+      "id": "H-long"
+    },
+    "transmembrane": {
+      "id": "TM-CD8like"
+    },
+    "signaling": [
+      {
+        "id": "SIG-DAP12"
+      }
+    ],
+    "expression_control": {
+      "promoter_id": "EXP-myeloid",
+      "expression_scale": 0.9175644192459902
+    }
+  },
+  "car_fc": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T16:12:26.949017Z",
+    "status": "not_defined",
+    "fc_subclass": null,
+    "fc_receptor_profile": {},
+    "linker_geometry": null,
+    "glyco_state": null
+  },
+  "molecular_interventions": [],
+  "virtual_cell": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T16:12:26.948994Z",
+    "model_id": "generative-car-gmp-surrogate",
+    "model_version": "0.6.0",
+    "dynamics_type": "dynamic_virtual_gmp_plus_causal_clock_plus_generative_car_gmp",
+    "latent_state_ref": null,
+    "donor_latent_ref": null,
+    "lineage_history_ref": null,
+    "predicted_state_trajectory": [],
+    "predicted_outcomes": {
+      "prospective_winner_count": 7.0
+    },
+    "counterfactual_rollouts_ref": null,
+    "resilience_window_prediction_ref": null,
+    "uncertainty_calibration_ref": null,
+    "uncertainty": {},
+    "distribution_shift_flags": []
+  },
+  "perturbation_programs": [],
+  "generated_metabolic_clock_programs": [],
+  "generated_car_gmp_candidates": [
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T16:12:26.947201Z",
+      "car_gmp_id": "CAR-GEN-00525",
+      "status": "simulated",
+      "binder_id": "BND-C",
+      "hinge_id": "H-long",
+      "transmembrane_id": "TM-CD8like",
+      "signaling_id": "SIG-DAP12",
+      "promoter_id": "EXP-myeloid",
+      "expression_scale": 0.9175644192459902,
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "protein_binder_adapter": "local-binder-feature-adapter",
+      "structure_prediction": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T16:12:26.947158Z",
+        "predictor": "local-deterministic-structure-proxy",
+        "fold_confidence": 0.8828984906527807,
+        "interface_confidence": 0.80659,
+        "steric_risk": 0.26010257676983956,
+        "aggregation_risk": 0.2223077303095188,
+        "biological_structure_prediction": false
+      },
+      "predicted_manufacturing_fitness": 0.7781664509041114,
+      "predicted_differentiated_function": 0.802396895486614,
+      "prospective_manufacturing_fitness": 0.7777928928687631,
+      "prospective_differentiated_function": 0.8031305236143064,
+      "manufacturing_gain_vs_baseline": 0.0913372752538918,
+      "function_gain_vs_baseline": 0.0335599583232563,
+      "metabolic_conditioning_ablation_ref": "reports/metabolic_conditioning_ablation.csv",
+      "model_freeze_sha256": "463eb4af890843c8d25f28946394697727685d8ae9b715dc433cbe96258845a5",
+      "design_ref": "reports/generated_car_gmp_frozen.json",
+      "evidence_ids": [
+        "EV-v060-GEN-001",
+        "EV-v060-JOINT-001",
+        "EV-v060-STRUCT-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T16:12:26.947460Z",
+      "car_gmp_id": "CAR-GEN-00592",
+      "status": "simulated",
+      "binder_id": "BND-C",
+      "hinge_id": "H-long",
+      "transmembrane_id": "TM-CD8like",
+      "signaling_id": "SIG-DAP12",
+      "promoter_id": "EXP-myeloid",
+      "expression_scale": 0.9190416318103006,
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "protein_binder_adapter": "local-binder-feature-adapter",
+      "structure_prediction": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T16:12:26.947436Z",
+        "predictor": "local-deterministic-structure-proxy",
+        "fold_confidence": 0.8744910857732789,
+        "interface_confidence": 0.79967,
+        "steric_risk": 0.26016166527241197,
+        "aggregation_risk": 0.22248499581723605,
+        "biological_structure_prediction": false
+      },
+      "predicted_manufacturing_fitness": 0.7778452159134313,
+      "predicted_differentiated_function": 0.8024087938547444,
+      "prospective_manufacturing_fitness": 0.7761218673504643,
+      "prospective_differentiated_function": 0.8033563937903446,
+      "manufacturing_gain_vs_baseline": 0.0896662497355931,
+      "function_gain_vs_baseline": 0.0337858284992945,
+      "metabolic_conditioning_ablation_ref": "reports/metabolic_conditioning_ablation.csv",
+      "model_freeze_sha256": "463eb4af890843c8d25f28946394697727685d8ae9b715dc433cbe96258845a5",
+      "design_ref": "reports/generated_car_gmp_frozen.json",
+      "evidence_ids": [
+        "EV-v060-GEN-001",
+        "EV-v060-JOINT-001",
+        "EV-v060-STRUCT-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T16:12:26.947691Z",
+      "car_gmp_id": "CAR-GEN-00500",
+      "status": "simulated",
+      "binder_id": "BND-C",
+      "hinge_id": "H-long",
+      "transmembrane_id": "TM-CD8like",
+      "signaling_id": "SIG-DAP12",
+      "promoter_id": "EXP-myeloid",
+      "expression_scale": 0.8692527607828332,
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "protein_binder_adapter": "local-binder-feature-adapter",
+      "structure_prediction": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T16:12:26.947668Z",
+        "predictor": "local-deterministic-structure-proxy",
+        "fold_confidence": 0.8823803067452016,
+        "interface_confidence": 0.80334,
+        "steric_risk": 0.25939999999999996,
+        "aggregation_risk": 0.21651033129393996,
+        "biological_structure_prediction": false
+      },
+      "predicted_manufacturing_fitness": 0.7776960622341308,
+      "predicted_differentiated_function": 0.8025228806726599,
+      "prospective_manufacturing_fitness": 0.7738554650119905,
+      "prospective_differentiated_function": 0.7997383604910144,
+      "manufacturing_gain_vs_baseline": 0.0873998473971194,
+      "function_gain_vs_baseline": 0.0301677951999643,
+      "metabolic_conditioning_ablation_ref": "reports/metabolic_conditioning_ablation.csv",
+      "model_freeze_sha256": "463eb4af890843c8d25f28946394697727685d8ae9b715dc433cbe96258845a5",
+      "design_ref": "reports/generated_car_gmp_frozen.json",
+      "evidence_ids": [
+        "EV-v060-GEN-001",
+        "EV-v060-JOINT-001",
+        "EV-v060-STRUCT-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T16:12:26.947910Z",
+      "car_gmp_id": "CAR-GEN-00512",
+      "status": "simulated",
+      "binder_id": "BND-C",
+      "hinge_id": "H-long",
+      "transmembrane_id": "TM-CD8like",
+      "signaling_id": "SIG-DAP12",
+      "promoter_id": "EXP-myeloid",
+      "expression_scale": 0.872062124055152,
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "protein_binder_adapter": "local-binder-feature-adapter",
+      "structure_prediction": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T16:12:26.947888Z",
+        "predictor": "local-deterministic-structure-proxy",
+        "fold_confidence": 0.8846436513161393,
+        "interface_confidence": 0.80539,
+        "steric_risk": 0.25939999999999996,
+        "aggregation_risk": 0.21684745488661822,
+        "biological_structure_prediction": false
+      },
+      "predicted_manufacturing_fitness": 0.7776960622341308,
+      "predicted_differentiated_function": 0.8025228806726599,
+      "prospective_manufacturing_fitness": 0.7743573924166133,
+      "prospective_differentiated_function": 0.8000697503871074,
+      "manufacturing_gain_vs_baseline": 0.087901774801742,
+      "function_gain_vs_baseline": 0.0304991850960574,
+      "metabolic_conditioning_ablation_ref": "reports/metabolic_conditioning_ablation.csv",
+      "model_freeze_sha256": "463eb4af890843c8d25f28946394697727685d8ae9b715dc433cbe96258845a5",
+      "design_ref": "reports/generated_car_gmp_frozen.json",
+      "evidence_ids": [
+        "EV-v060-GEN-001",
+        "EV-v060-JOINT-001",
+        "EV-v060-STRUCT-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T16:12:26.948114Z",
+      "car_gmp_id": "CAR-GEN-00345",
+      "status": "simulated",
+      "binder_id": "BND-C",
+      "hinge_id": "H-long",
+      "transmembrane_id": "TM-CD8like",
+      "signaling_id": "SIG-DAP12",
+      "promoter_id": "EXP-myeloid",
+      "expression_scale": 0.8484330241380555,
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "protein_binder_adapter": "local-binder-feature-adapter",
+      "structure_prediction": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T16:12:26.948094Z",
+        "predictor": "local-deterministic-structure-proxy",
+        "fold_confidence": 0.885253688310336,
+        "interface_confidence": 0.80452,
+        "steric_risk": 0.25939999999999996,
+        "aggregation_risk": 0.21419999999999997,
+        "biological_structure_prediction": false
+      },
+      "predicted_manufacturing_fitness": 0.777616803276065,
+      "predicted_differentiated_function": 0.8024345837329241,
+      "prospective_manufacturing_fitness": 0.7693904669789271,
+      "prospective_differentiated_function": 0.7981693580441891,
+      "manufacturing_gain_vs_baseline": 0.0829348493640559,
+      "function_gain_vs_baseline": 0.028598792753139,
+      "metabolic_conditioning_ablation_ref": "reports/metabolic_conditioning_ablation.csv",
+      "model_freeze_sha256": "463eb4af890843c8d25f28946394697727685d8ae9b715dc433cbe96258845a5",
+      "design_ref": "reports/generated_car_gmp_frozen.json",
+      "evidence_ids": [
+        "EV-v060-GEN-001",
+        "EV-v060-JOINT-001",
+        "EV-v060-STRUCT-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T16:12:26.948452Z",
+      "car_gmp_id": "CAR-GEN-00469",
+      "status": "simulated",
+      "binder_id": "BND-D",
+      "hinge_id": "H-medium",
+      "transmembrane_id": "TM-CD28like",
+      "signaling_id": "SIG-FcRgamma",
+      "promoter_id": "EXP-myeloid",
+      "expression_scale": 1.0176734307686928,
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "protein_binder_adapter": "local-binder-feature-adapter",
+      "structure_prediction": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T16:12:26.948417Z",
+        "predictor": "local-deterministic-structure-proxy",
+        "fold_confidence": 0.8518428598461916,
+        "interface_confidence": 0.83345,
+        "steric_risk": 0.10690693723074772,
+        "aggregation_risk": 0.23272081169224312,
+        "biological_structure_prediction": false
+      },
+      "predicted_manufacturing_fitness": 0.771607101599307,
+      "predicted_differentiated_function": 0.805091404279289,
+      "prospective_manufacturing_fitness": 0.7688582533771063,
+      "prospective_differentiated_function": 0.8116822350953331,
+      "manufacturing_gain_vs_baseline": 0.0824026357622351,
+      "function_gain_vs_baseline": 0.042111669804283,
+      "metabolic_conditioning_ablation_ref": "reports/metabolic_conditioning_ablation.csv",
+      "model_freeze_sha256": "463eb4af890843c8d25f28946394697727685d8ae9b715dc433cbe96258845a5",
+      "design_ref": "reports/generated_car_gmp_frozen.json",
+      "evidence_ids": [
+        "EV-v060-GEN-001",
+        "EV-v060-JOINT-001",
+        "EV-v060-STRUCT-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T16:12:26.948729Z",
+      "car_gmp_id": "CAR-GEN-00577",
+      "status": "simulated",
+      "binder_id": "BND-C",
+      "hinge_id": "H-medium",
+      "transmembrane_id": "TM-CD28like",
+      "signaling_id": "SIG-FcRgamma-PI3K",
+      "promoter_id": "EXP-myeloid",
+      "expression_scale": 1.0427730797054553,
+      "metabolic_program_id": "CLOCK-GEN-00385",
+      "protein_binder_adapter": "local-binder-feature-adapter",
+      "structure_prediction": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T16:12:26.948707Z",
+        "predictor": "local-deterministic-structure-proxy",
+        "fold_confidence": 0.8534458844206181,
+        "interface_confidence": 0.79335,
+        "steric_risk": 0.10791092318821822,
+        "aggregation_risk": 0.2217327695646546,
+        "biological_structure_prediction": false
+      },
+      "predicted_manufacturing_fitness": 0.7524622655747181,
+      "predicted_differentiated_function": 0.8451271446057046,
+      "prospective_manufacturing_fitness": 0.7568303371708053,
+      "prospective_differentiated_function": 0.8604213359695536,
+      "manufacturing_gain_vs_baseline": 0.0703747195559341,
+      "function_gain_vs_baseline": 0.0908507706785036,
+      "metabolic_conditioning_ablation_ref": "reports/metabolic_conditioning_ablation.csv",
+      "model_freeze_sha256": "463eb4af890843c8d25f28946394697727685d8ae9b715dc433cbe96258845a5",
+      "design_ref": "reports/generated_car_gmp_frozen.json",
+      "evidence_ids": [
+        "EV-v060-GEN-001",
+        "EV-v060-JOINT-001",
+        "EV-v060-STRUCT-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T16:12:26.948943Z",
+      "car_gmp_id": "CAR-GEN-00607",
+      "status": "simulated",
+      "binder_id": "BND-C",
+      "hinge_id": "H-long",
+      "transmembrane_id": "TM-CD8like",
+      "signaling_id": "SIG-CD3z",
+      "promoter_id": "EXP-myeloid",
+      "expression_scale": 0.8692527607828332,
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "protein_binder_adapter": "local-binder-feature-adapter",
+      "structure_prediction": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T16:12:26.948923Z",
+        "predictor": "local-deterministic-structure-proxy",
+        "fold_confidence": 0.8835323067452016,
+        "interface_confidence": 0.8043,
+        "steric_risk": 0.25939999999999996,
+        "aggregation_risk": 0.21651033129393996,
+        "biological_structure_prediction": false
+      },
+      "predicted_manufacturing_fitness": 0.7546962758387098,
+      "predicted_differentiated_function": 0.7547594678498317,
+      "prospective_manufacturing_fitness": 0.7625860098433553,
+      "prospective_differentiated_function": 0.7506908678206861,
+      "manufacturing_gain_vs_baseline": 0.0761303922284842,
+      "function_gain_vs_baseline": -0.018879697470364,
+      "metabolic_conditioning_ablation_ref": "reports/metabolic_conditioning_ablation.csv",
+      "model_freeze_sha256": "463eb4af890843c8d25f28946394697727685d8ae9b715dc433cbe96258845a5",
+      "design_ref": "reports/generated_car_gmp_frozen.json",
+      "evidence_ids": [
+        "EV-v060-GEN-001",
+        "EV-v060-JOINT-001",
+        "EV-v060-STRUCT-001"
+      ]
+    }
+  ],
+  "prospective_experiment": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T16:12:26.949025Z",
+    "experiment_id": null,
+    "preregistration_ref": null,
+    "model_freeze_ref": null,
+    "status": "not_planned",
+    "outcomes_ref": null
+  },
+  "safety": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T16:12:26.949030Z",
+    "persistence_strategy": null,
+    "elimination_switch": null,
+    "genomic_stability_constraints": [],
+    "off_target_constraints": []
+  },
+  "evidence_ids": [
+    "EV-v060-GEN-001",
+    "EV-v060-JOINT-001",
+    "EV-v060-STRUCT-001"
+  ],
+  "tags": [
+    "synthetic-demo",
+    "v0.6.0",
+    "generative-car-gmp"
+  ]
+}

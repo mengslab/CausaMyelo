@@ -1,0 +1,7 @@
+gem_group,gsm,label,role,mapping_basis,source_accession
+1,GSM4547269,HSC,fresh_reference,GEO_series_sample_order_assumption,GSE150344
+2,GSM4547270,GMP,fresh_reference,GEO_series_sample_order_assumption,GSE150344
+3,GSM4547271,MEP,fresh_reference,GEO_series_sample_order_assumption,GSE150344
+4,GSM4547272,CMP,fresh_reference,GEO_series_sample_order_assumption,GSE150344
+5,GSM4547273,CLP,fresh_reference,GEO_series_sample_order_assumption,GSE150344
+6,GSM4547274,SCF/2i expanded bone marrow cell,transfer_query,GEO_series_sample_order_assumption,GSE150344

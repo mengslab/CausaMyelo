@@ -1,0 +1,248 @@
+{
+  "release": "0.6.0",
+  "dataset_id": "causamyelo_demo_v0.6.0",
+  "surrogate_artifact": "models/artifacts/v060_car_gmp_surrogate.joblib",
+  "prospective_donors": [
+    "D00",
+    "D17",
+    "D05",
+    "D20",
+    "D10",
+    "D23"
+  ],
+  "selected_candidates": [
+    {
+      "car": {
+        "car_id": "CAR-GEN-00525",
+        "binder": "BND-C",
+        "hinge": "H-long",
+        "transmembrane": "TM-CD8like",
+        "signaling": "SIG-DAP12",
+        "promoter": "EXP-myeloid",
+        "expression_scale": 0.9175644192459902,
+        "metabolic_program_id": "CLOCK-GEN-00471",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "CAR-GEN-00485"
+      },
+      "predicted": {
+        "manufacturing_fitness": 0.7781664509041114,
+        "differentiated_function": 0.802396895486614
+      },
+      "score": 2.688284190070911,
+      "structure_proxy": {
+        "car_id": "CAR-GEN-00525",
+        "fold_confidence": 0.8828984906527807,
+        "interface_confidence": 0.80659,
+        "steric_risk": 0.26010257676983956,
+        "aggregation_risk": 0.2223077303095188,
+        "predictor": "local-deterministic-structure-proxy",
+        "biological_structure_prediction": false
+      }
+    },
+    {
+      "car": {
+        "car_id": "CAR-GEN-00592",
+        "binder": "BND-C",
+        "hinge": "H-long",
+        "transmembrane": "TM-CD8like",
+        "signaling": "SIG-DAP12",
+        "promoter": "EXP-myeloid",
+        "expression_scale": 0.9190416318103006,
+        "metabolic_program_id": "CLOCK-GEN-00471",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "CAR-GEN-00360"
+      },
+      "predicted": {
+        "manufacturing_fitness": 0.7778452159134313,
+        "differentiated_function": 0.8024087938547444
+      },
+      "score": 2.684731569879305,
+      "structure_proxy": {
+        "car_id": "CAR-GEN-00592",
+        "fold_confidence": 0.8744910857732789,
+        "interface_confidence": 0.79967,
+        "steric_risk": 0.26016166527241197,
+        "aggregation_risk": 0.22248499581723605,
+        "predictor": "local-deterministic-structure-proxy",
+        "biological_structure_prediction": false
+      }
+    },
+    {
+      "car": {
+        "car_id": "CAR-GEN-00500",
+        "binder": "BND-C",
+        "hinge": "H-long",
+        "transmembrane": "TM-CD8like",
+        "signaling": "SIG-DAP12",
+        "promoter": "EXP-myeloid",
+        "expression_scale": 0.8692527607828332,
+        "metabolic_program_id": "CLOCK-GEN-00471",
+        "origin": "generated",
+        "generation": 3,
+        "parent_id": "CAR-GEN-00345"
+      },
+      "predicted": {
+        "manufacturing_fitness": 0.7776960622341308,
+        "differentiated_function": 0.8025228806726599
+      },
+      "score": 2.6832014595387768,
+      "structure_proxy": {
+        "car_id": "CAR-GEN-00500",
+        "fold_confidence": 0.8823803067452016,
+        "interface_confidence": 0.80334,
+        "steric_risk": 0.25939999999999996,
+        "aggregation_risk": 0.21651033129393996,
+        "predictor": "local-deterministic-structure-proxy",
+        "biological_structure_prediction": false
+      }
+    },
+    {
+      "car": {
+        "car_id": "CAR-GEN-00512",
+        "binder": "BND-C",
+        "hinge": "H-long",
+        "transmembrane": "TM-CD8like",
+        "signaling": "SIG-DAP12",
+        "promoter": "EXP-myeloid",
+        "expression_scale": 0.872062124055152,
+        "metabolic_program_id": "CLOCK-GEN-00471",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "CAR-GEN-00435"
+      },
+      "predicted": {
+        "manufacturing_fitness": 0.7776960622341308,
+        "differentiated_function": 0.8025228806726599
+      },
+      "score": 2.6832014595387768,
+      "structure_proxy": {
+        "car_id": "CAR-GEN-00512",
+        "fold_confidence": 0.8846436513161393,
+        "interface_confidence": 0.80539,
+        "steric_risk": 0.25939999999999996,
+        "aggregation_risk": 0.21684745488661822,
+        "predictor": "local-deterministic-structure-proxy",
+        "biological_structure_prediction": false
+      }
+    },
+    {
+      "car": {
+        "car_id": "CAR-GEN-00345",
+        "binder": "BND-C",
+        "hinge": "H-long",
+        "transmembrane": "TM-CD8like",
+        "signaling": "SIG-DAP12",
+        "promoter": "EXP-myeloid",
+        "expression_scale": 0.8484330241380555,
+        "metabolic_program_id": "CLOCK-GEN-00471",
+        "origin": "generated",
+        "generation": 2,
+        "parent_id": "CAR-GEN-00211"
+      },
+      "predicted": {
+        "manufacturing_fitness": 0.777616803276065,
+        "differentiated_function": 0.8024345837329241
+      },
+      "score": 2.6822245584705366,
+      "structure_proxy": {
+        "car_id": "CAR-GEN-00345",
+        "fold_confidence": 0.885253688310336,
+        "interface_confidence": 0.80452,
+        "steric_risk": 0.25939999999999996,
+        "aggregation_risk": 0.21419999999999997,
+        "predictor": "local-deterministic-structure-proxy",
+        "biological_structure_prediction": false
+      }
+    },
+    {
+      "car": {
+        "car_id": "CAR-GEN-00469",
+        "binder": "BND-D",
+        "hinge": "H-medium",
+        "transmembrane": "TM-CD28like",
+        "signaling": "SIG-FcRgamma",
+        "promoter": "EXP-myeloid",
+        "expression_scale": 1.0176734307686928,
+        "metabolic_program_id": "CLOCK-GEN-00471",
+        "origin": "generated",
+        "generation": 3,
+        "parent_id": "CAR-GEN-00271"
+      },
+      "predicted": {
+        "manufacturing_fitness": 0.771607101599307,
+        "differentiated_function": 0.805091404279289
+      },
+      "score": 2.618439372459525,
+      "structure_proxy": {
+        "car_id": "CAR-GEN-00469",
+        "fold_confidence": 0.8518428598461916,
+        "interface_confidence": 0.83345,
+        "steric_risk": 0.10690693723074772,
+        "aggregation_risk": 0.23272081169224312,
+        "predictor": "local-deterministic-structure-proxy",
+        "biological_structure_prediction": false
+      }
+    },
+    {
+      "car": {
+        "car_id": "CAR-GEN-00577",
+        "binder": "BND-C",
+        "hinge": "H-medium",
+        "transmembrane": "TM-CD28like",
+        "signaling": "SIG-FcRgamma-PI3K",
+        "promoter": "EXP-myeloid",
+        "expression_scale": 1.0427730797054553,
+        "metabolic_program_id": "CLOCK-GEN-00385",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "CAR-GEN-00473"
+      },
+      "predicted": {
+        "manufacturing_fitness": 0.7524622655747181,
+        "differentiated_function": 0.8451271446057046
+      },
+      "score": 2.449971006945645,
+      "structure_proxy": {
+        "car_id": "CAR-GEN-00577",
+        "fold_confidence": 0.8534458844206181,
+        "interface_confidence": 0.79335,
+        "steric_risk": 0.10791092318821822,
+        "aggregation_risk": 0.2217327695646546,
+        "predictor": "local-deterministic-structure-proxy",
+        "biological_structure_prediction": false
+      }
+    },
+    {
+      "car": {
+        "car_id": "CAR-GEN-00607",
+        "binder": "BND-C",
+        "hinge": "H-long",
+        "transmembrane": "TM-CD8like",
+        "signaling": "SIG-CD3z",
+        "promoter": "EXP-myeloid",
+        "expression_scale": 0.8692527607828332,
+        "metabolic_program_id": "CLOCK-GEN-00471",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "CAR-GEN-00500"
+      },
+      "predicted": {
+        "manufacturing_fitness": 0.7546962758387098,
+        "differentiated_function": 0.7547594678498317
+      },
+      "score": 2.3753640764444928,
+      "structure_proxy": {
+        "car_id": "CAR-GEN-00607",
+        "fold_confidence": 0.8835323067452016,
+        "interface_confidence": 0.8043,
+        "steric_risk": 0.25939999999999996,
+        "aggregation_risk": 0.21651033129393996,
+        "predictor": "local-deterministic-structure-proxy",
+        "biological_structure_prediction": false
+      }
+    }
+  ],
+  "freeze_sha256": "463eb4af890843c8d25f28946394697727685d8ae9b715dc433cbe96258845a5"
+}

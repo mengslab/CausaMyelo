@@ -1,0 +1,187 @@
+{
+  "release": "0.5.0",
+  "dataset_id": "causamyelo_demo_v0.5.0",
+  "synthetic_demo": true,
+  "prediction_task": "Generate novel UPR/redox/metabolic/cytokine temporal programs using a frozen surrogate and prospectively evaluate the frozen designs on unseen synthetic donors with an independent synthetic oracle.",
+  "generative_search": {
+    "population": 120,
+    "generations": 5,
+    "elite": 24,
+    "selected_for_freeze": 8,
+    "domains": [
+      "upr",
+      "redox",
+      "metabolic",
+      "cytokine"
+    ],
+    "selected_domains": [
+      "cytokine",
+      "metabolic",
+      "redox",
+      "upr"
+    ],
+    "time_structured_cytokine_sequence_selected": true,
+    "joint_success_precision": 1.0,
+    "freeze_sha256": "d95b81f3fb61034656b7700e63ab22d9fc7161f6213e3a7ad7dacfd6d82ae589"
+  },
+  "surrogate_retrospective_diagnostic": {
+    "expansion_gain": {
+      "r2": 0.9996362815617731,
+      "mae": 0.007044069511360752
+    },
+    "lineage_fidelity_gain": {
+      "r2": 0.8660572296189382,
+      "mae": 0.005126801121809183
+    },
+    "functional_fitness_gain": {
+      "r2": 0.9882666554883254,
+      "mae": 0.0026288079668126416
+    }
+  },
+  "prospective_prediction_concordance": {
+    "expansion_gain": {
+      "r2": -0.12481835801649876,
+      "mae": 0.475628462001725
+    },
+    "lineage_fidelity_gain": {
+      "r2": -0.009649856743621177,
+      "mae": 0.02158087105780415
+    },
+    "functional_fitness_gain": {
+      "r2": -2.0250906947244673,
+      "mae": 0.03634027448984505
+    }
+  },
+  "thresholds": {
+    "minimum_expansion_gain": 0.08,
+    "minimum_lineage_fidelity_gain": 0.01,
+    "minimum_functional_fitness_gain": 0.02,
+    "minimum_simultaneous_donor_fraction": 0.6,
+    "minimum_selected_programs": 3
+  },
+  "gate_checks": {
+    "enough_frozen_candidates": true,
+    "all_requested_domains_generated": true,
+    "time_structured_cytokine_sequence_generated": true,
+    "at_least_one_joint_winner": true,
+    "prospective_split_clean": true
+  },
+  "leakage_audit": {
+    "prospective_donors_in_retrospective_training": [],
+    "prospective_outcomes_used_for_generation": false,
+    "oracle_called_before_freeze": false,
+    "selected_programs_n": 8,
+    "freeze_sha256": "d95b81f3fb61034656b7700e63ab22d9fc7161f6213e3a7ad7dacfd6d82ae589",
+    "passed": true
+  },
+  "prospective_winners": [
+    {
+      "program_id": "GEN-00483",
+      "expansion_gain": 2.8265820122917447,
+      "lineage_fidelity_gain": 0.043743302178986254,
+      "functional_fitness_gain": 0.16281875559988773,
+      "simultaneous_donor_fraction": 1.0,
+      "n_donors": 6,
+      "pred_expansion_gain": 2.519810160397411,
+      "pred_lineage_fidelity_gain": 0.03954105950882938,
+      "pred_functional_fitness_gain": 0.11173772693031164,
+      "passes_joint_gate": true
+    },
+    {
+      "program_id": "GEN-00467",
+      "expansion_gain": 2.8329551097638785,
+      "lineage_fidelity_gain": 0.040850528341832816,
+      "functional_fitness_gain": 0.16123267174072148,
+      "simultaneous_donor_fraction": 0.8333333333333334,
+      "n_donors": 6,
+      "pred_expansion_gain": 2.519810160397411,
+      "pred_lineage_fidelity_gain": 0.03954105950882938,
+      "pred_functional_fitness_gain": 0.11173772693031164,
+      "passes_joint_gate": true
+    },
+    {
+      "program_id": "GEN-00385",
+      "expansion_gain": 3.1186860793699904,
+      "lineage_fidelity_gain": 0.053181130424907276,
+      "functional_fitness_gain": 0.15855510410114443,
+      "simultaneous_donor_fraction": 0.8333333333333334,
+      "n_donors": 6,
+      "pred_expansion_gain": 2.4587314031842245,
+      "pred_lineage_fidelity_gain": 0.038937972859662696,
+      "pred_functional_fitness_gain": 0.10934808514443824,
+      "passes_joint_gate": true
+    },
+    {
+      "program_id": "GEN-00496",
+      "expansion_gain": 3.2840900150435544,
+      "lineage_fidelity_gain": 0.05166717054107672,
+      "functional_fitness_gain": 0.15627911723829144,
+      "simultaneous_donor_fraction": 1.0,
+      "n_donors": 6,
+      "pred_expansion_gain": 2.4753883119208386,
+      "pred_lineage_fidelity_gain": 0.03910582950690133,
+      "pred_functional_fitness_gain": 0.10971249485248824,
+      "passes_joint_gate": true
+    },
+    {
+      "program_id": "GEN-00471",
+      "expansion_gain": 3.1184259341945553,
+      "lineage_fidelity_gain": 0.04834393315618152,
+      "functional_fitness_gain": 0.15513827459149235,
+      "simultaneous_donor_fraction": 1.0,
+      "n_donors": 6,
+      "pred_expansion_gain": 2.4587314031842245,
+      "pred_lineage_fidelity_gain": 0.038937972859662696,
+      "pred_functional_fitness_gain": 0.10934808514443824,
+      "passes_joint_gate": true
+    },
+    {
+      "program_id": "GEN-00491",
+      "expansion_gain": 2.2819169777418558,
+      "lineage_fidelity_gain": 0.03358566133981857,
+      "functional_fitness_gain": 0.12458736977675446,
+      "simultaneous_donor_fraction": 1.0,
+      "n_donors": 6,
+      "pred_expansion_gain": 2.5212407608682943,
+      "pred_lineage_fidelity_gain": 0.03963005600520612,
+      "pred_functional_fitness_gain": 0.11263427153569906,
+      "passes_joint_gate": true
+    },
+    {
+      "program_id": "GEN-00461",
+      "expansion_gain": 2.0159644097129656,
+      "lineage_fidelity_gain": 0.03135186302480784,
+      "functional_fitness_gain": 0.12301309024519007,
+      "simultaneous_donor_fraction": 0.8333333333333334,
+      "n_donors": 6,
+      "pred_expansion_gain": 2.412788862054122,
+      "pred_lineage_fidelity_gain": 0.03878774843485753,
+      "pred_functional_fitness_gain": 0.11083333757710757,
+      "passes_joint_gate": true
+    },
+    {
+      "program_id": "GEN-00328",
+      "expansion_gain": 2.011722534514342,
+      "lineage_fidelity_gain": 0.03141971888479781,
+      "functional_fitness_gain": 0.12084250793861233,
+      "simultaneous_donor_fraction": 1.0,
+      "n_donors": 6,
+      "pred_expansion_gain": 2.4323342834809334,
+      "pred_lineage_fidelity_gain": 0.038851862818722833,
+      "pred_functional_fitness_gain": 0.11106740602984282,
+      "passes_joint_gate": true
+    }
+  ],
+  "exit_criterion_passed": true,
+  "model_artifacts": {
+    "program_surrogate": "models/artifacts/v050_program_surrogate.joblib"
+  },
+  "output_files": {
+    "archive": "reports/generated_program_archive.csv",
+    "freeze": "reports/generated_programs_frozen.json",
+    "prospective_validation": "reports/prospective_synthetic_validation.csv",
+    "summary": "reports/generated_program_prospective_summary.csv",
+    "trajectories": "reports/generated_program_trajectories.csv"
+  },
+  "interpretation": "The word prospective refers to model-freeze-before-outcome evaluation inside a deterministic synthetic benchmark. This is not biological prospective validation, efficacy evidence, a dosing recommendation, or a clinical claim."
+}

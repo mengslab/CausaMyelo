@@ -1,0 +1,8 @@
+{
+  "release": "0.5.0",
+  "name": "Generative Metabolic Clock",
+  "seed": 59,
+  "generator": {"population": 120, "generations": 5, "elite": 24, "freeze_selected": 8},
+  "domains": ["upr", "redox", "metabolic", "cytokine"],
+  "exit_criterion": "At least one frozen generated program improves expansion, lineage fidelity, and downstream functional fitness simultaneously on prospectively held-out synthetic donors."
+}

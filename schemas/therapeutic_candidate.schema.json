@@ -1,0 +1,3711 @@
+{
+  "$defs": {
+    "CARDesign": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "status": {
+          "default": "not_defined",
+          "enum": [
+            "not_defined",
+            "generated",
+            "simulated",
+            "tested",
+            "validated"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "antigen": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Antigen"
+        },
+        "binder": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Binder"
+        },
+        "hinge": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hinge"
+        },
+        "transmembrane": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Transmembrane"
+        },
+        "signaling": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Signaling",
+          "type": "array"
+        },
+        "expression_control": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expression Control"
+        }
+      },
+      "title": "CARDesign",
+      "type": "object"
+    },
+    "CARFcDesign": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "status": {
+          "default": "not_defined",
+          "enum": [
+            "not_defined",
+            "generated",
+            "simulated",
+            "tested",
+            "validated"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "fc_subclass": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fc Subclass"
+        },
+        "fc_receptor_profile": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Fc Receptor Profile",
+          "type": "object"
+        },
+        "linker_geometry": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Linker Geometry"
+        },
+        "glyco_state": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Glyco State"
+        }
+      },
+      "title": "CARFcDesign",
+      "type": "object"
+    },
+    "CARStructurePrediction": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "predictor": {
+          "default": "local-deterministic-structure-proxy",
+          "title": "Predictor",
+          "type": "string"
+        },
+        "fold_confidence": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fold Confidence"
+        },
+        "interface_confidence": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Interface Confidence"
+        },
+        "steric_risk": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Steric Risk"
+        },
+        "aggregation_risk": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Aggregation Risk"
+        },
+        "biological_structure_prediction": {
+          "default": false,
+          "title": "Biological Structure Prediction",
+          "type": "boolean"
+        }
+      },
+      "title": "CARStructurePrediction",
+      "type": "object"
+    },
+    "CausalPerturbationProgram": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "intervention_id": {
+          "title": "Intervention Id",
+          "type": "string"
+        },
+        "status": {
+          "default": "proposed",
+          "enum": [
+            "proposed",
+            "simulated",
+            "tested",
+            "validated"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "components": {
+          "items": {
+            "$ref": "#/$defs/PerturbationComponentSpec"
+          },
+          "title": "Components",
+          "type": "array"
+        },
+        "causal_graph_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Causal Graph Ref"
+        },
+        "gears_style_adapter": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gears Style Adapter"
+        },
+        "txpert_style_adapter": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Txpert Style Adapter"
+        },
+        "prediction_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prediction Ref"
+        },
+        "counterfactual_rollout_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Counterfactual Rollout Ref"
+        },
+        "causal_attribution_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Causal Attribution Ref"
+        },
+        "unseen_intervention": {
+          "default": false,
+          "title": "Unseen Intervention",
+          "type": "boolean"
+        },
+        "baseline_comparators": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "title": "Baseline Comparators",
+          "type": "object"
+        }
+      },
+      "required": [
+        "intervention_id"
+      ],
+      "title": "CausalPerturbationProgram",
+      "type": "object"
+    },
+    "ClockAxisState": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "axis": {
+          "title": "Axis",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "reporter_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reporter Ref"
+        },
+        "rhythm_components": {
+          "items": {
+            "$ref": "#/$defs/RhythmComponent"
+          },
+          "title": "Rhythm Components",
+          "type": "array"
+        }
+      },
+      "required": [
+        "axis"
+      ],
+      "title": "ClockAxisState",
+      "type": "object"
+    },
+    "ClosedLoopExperimentRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "experiment_id": {
+          "title": "Experiment Id",
+          "type": "string"
+        },
+        "context_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context Id"
+        },
+        "therapy_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Therapy Id"
+        },
+        "status": {
+          "default": "planned",
+          "enum": [
+            "planned",
+            "running",
+            "completed",
+            "failed"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "acquisition_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Acquisition Score"
+        },
+        "uncertainty": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Uncertainty"
+        },
+        "model_freeze_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Freeze Sha256"
+        },
+        "experiment_freeze_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Experiment Freeze Sha256"
+        },
+        "lims_contract_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lims Contract Ref"
+        },
+        "eln_manifest_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Eln Manifest Ref"
+        },
+        "result_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Result Ref"
+        },
+        "posterior_update_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Posterior Update Ref"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "experiment_id"
+      ],
+      "title": "ClosedLoopExperimentRecord",
+      "type": "object"
+    },
+    "FcRInteractionProfile": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "model": {
+          "default": "local-fcr-interaction-proxy",
+          "title": "Model",
+          "type": "string"
+        },
+        "activating_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Activating Score"
+        },
+        "inhibitory_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Inhibitory Score"
+        },
+        "activating_inhibitory_ratio": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Activating Inhibitory Ratio"
+        },
+        "host_phagocyte_engagement": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Host Phagocyte Engagement"
+        },
+        "apc_capture_potential": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Apc Capture Potential"
+        },
+        "biological_binding_prediction": {
+          "default": false,
+          "title": "Biological Binding Prediction",
+          "type": "boolean"
+        }
+      },
+      "title": "FcRInteractionProfile",
+      "type": "object"
+    },
+    "GMPReferenceStateLink": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "accession": {
+          "default": "GSE150344",
+          "title": "Accession",
+          "type": "string"
+        },
+        "organism": {
+          "default": "Mus musculus",
+          "title": "Organism",
+          "type": "string"
+        },
+        "reference_role": {
+          "default": "metadata_only",
+          "enum": [
+            "metadata_only",
+            "real_state_reference",
+            "frozen_transfer_model"
+          ],
+          "title": "Reference Role",
+          "type": "string"
+        },
+        "source_h5_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source H5 Ref"
+        },
+        "source_h5_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source H5 Sha256"
+        },
+        "model_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Ref"
+        },
+        "model_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Sha256"
+        },
+        "sample_map_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sample Map Ref"
+        },
+        "fresh_reference_labels": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Fresh Reference Labels",
+          "type": "array"
+        },
+        "heldout_transfer_label": {
+          "default": "SCF/2i expanded bone marrow cell",
+          "title": "Heldout Transfer Label",
+          "type": "string"
+        },
+        "transfer_summary_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Transfer Summary Ref"
+        },
+        "state_transfer_only": {
+          "default": true,
+          "title": "State Transfer Only",
+          "type": "boolean"
+        },
+        "longitudinal": {
+          "default": false,
+          "title": "Longitudinal",
+          "type": "boolean"
+        },
+        "donor_holdout_available": {
+          "default": false,
+          "title": "Donor Holdout Available",
+          "type": "boolean"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "title": "GMPReferenceStateLink",
+      "type": "object"
+    },
+    "GMPState": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "source_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Type"
+        },
+        "state_label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "State Label"
+        },
+        "state_vector": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "State Vector",
+          "type": "object"
+        },
+        "embedding_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Embedding Ref"
+        },
+        "donor_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Donor Id"
+        },
+        "sample_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sample Id"
+        },
+        "lineage_history_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lineage History Ref"
+        },
+        "donor_latent_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Donor Latent Ref"
+        }
+      },
+      "title": "GMPState",
+      "type": "object"
+    },
+    "GenAIArtifactLink": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "artifact_id": {
+          "title": "Artifact Id",
+          "type": "string"
+        },
+        "role": {
+          "title": "Role",
+          "type": "string"
+        },
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sha256"
+        },
+        "media_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Media Type"
+        }
+      },
+      "required": [
+        "artifact_id",
+        "role",
+        "path"
+      ],
+      "title": "GenAIArtifactLink",
+      "type": "object"
+    },
+    "GenAIExecutionRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "run_id": {
+          "title": "Run Id",
+          "type": "string"
+        },
+        "model_id": {
+          "title": "Model Id",
+          "type": "string"
+        },
+        "task": {
+          "title": "Task",
+          "type": "string"
+        },
+        "status": {
+          "default": "queued",
+          "enum": [
+            "queued",
+            "running",
+            "completed",
+            "failed",
+            "blocked_environment"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "execution_profile": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Execution Profile"
+        },
+        "input_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Input Ref"
+        },
+        "artifacts": {
+          "items": {
+            "$ref": "#/$defs/GenAIArtifactLink"
+          },
+          "title": "Artifacts",
+          "type": "array"
+        },
+        "metrics": {
+          "additionalProperties": true,
+          "title": "Metrics",
+          "type": "object"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "truthfulness": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Truthfulness"
+        }
+      },
+      "required": [
+        "run_id",
+        "model_id",
+        "task"
+      ],
+      "title": "GenAIExecutionRecord",
+      "type": "object"
+    },
+    "GeneratedCARFcCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "car_fc_id": {
+          "title": "Car Fc Id",
+          "type": "string"
+        },
+        "status": {
+          "default": "generated",
+          "enum": [
+            "generated",
+            "frozen",
+            "simulated",
+            "tested",
+            "validated"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "parent_car_gmp_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Car Gmp Id"
+        },
+        "fc_architecture": {
+          "title": "Fc Architecture",
+          "type": "string"
+        },
+        "fc_linker": {
+          "title": "Fc Linker",
+          "type": "string"
+        },
+        "glyco_state": {
+          "title": "Glyco State",
+          "type": "string"
+        },
+        "receptor_density": {
+          "title": "Receptor Density",
+          "type": "number"
+        },
+        "persistence_program": {
+          "title": "Persistence Program",
+          "type": "string"
+        },
+        "metabolic_program_id": {
+          "title": "Metabolic Program Id",
+          "type": "string"
+        },
+        "fcr_interaction": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FcRInteractionProfile"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "predicted_antigen_routing_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Predicted Antigen Routing Score"
+        },
+        "predicted_host_phagocyte_recruitment": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Predicted Host Phagocyte Recruitment"
+        },
+        "predicted_cross_presentation": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Predicted Cross Presentation"
+        },
+        "predicted_endogenous_tcell_activation": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Predicted Endogenous Tcell Activation"
+        },
+        "predicted_inflammatory_liability": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Predicted Inflammatory Liability"
+        },
+        "predicted_off_target_liability": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Predicted Off Target Liability"
+        },
+        "prospective_antigen_routing_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prospective Antigen Routing Score"
+        },
+        "prospective_inflammatory_liability": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prospective Inflammatory Liability"
+        },
+        "prospective_off_target_liability": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prospective Off Target Liability"
+        },
+        "routing_gain_vs_baseline": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Routing Gain Vs Baseline"
+        },
+        "safe_donor_fraction": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Safe Donor Fraction"
+        },
+        "model_freeze_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Freeze Sha256"
+        },
+        "design_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Design Ref"
+        },
+        "antigen_routing_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Antigen Routing Ref"
+        },
+        "persistence_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Persistence Ref"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "car_fc_id",
+        "fc_architecture",
+        "fc_linker",
+        "glyco_state",
+        "receptor_density",
+        "persistence_program",
+        "metabolic_program_id"
+      ],
+      "title": "GeneratedCARFcCandidate",
+      "type": "object"
+    },
+    "GeneratedCARGMPCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "car_gmp_id": {
+          "title": "Car Gmp Id",
+          "type": "string"
+        },
+        "status": {
+          "default": "generated",
+          "enum": [
+            "generated",
+            "frozen",
+            "simulated",
+            "tested",
+            "validated"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "binder_id": {
+          "title": "Binder Id",
+          "type": "string"
+        },
+        "hinge_id": {
+          "title": "Hinge Id",
+          "type": "string"
+        },
+        "transmembrane_id": {
+          "title": "Transmembrane Id",
+          "type": "string"
+        },
+        "signaling_id": {
+          "title": "Signaling Id",
+          "type": "string"
+        },
+        "promoter_id": {
+          "title": "Promoter Id",
+          "type": "string"
+        },
+        "expression_scale": {
+          "title": "Expression Scale",
+          "type": "number"
+        },
+        "metabolic_program_id": {
+          "title": "Metabolic Program Id",
+          "type": "string"
+        },
+        "protein_binder_adapter": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Protein Binder Adapter"
+        },
+        "structure_prediction": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CARStructurePrediction"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "predicted_manufacturing_fitness": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Predicted Manufacturing Fitness"
+        },
+        "predicted_differentiated_function": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Predicted Differentiated Function"
+        },
+        "prospective_manufacturing_fitness": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prospective Manufacturing Fitness"
+        },
+        "prospective_differentiated_function": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prospective Differentiated Function"
+        },
+        "manufacturing_gain_vs_baseline": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Manufacturing Gain Vs Baseline"
+        },
+        "function_gain_vs_baseline": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Function Gain Vs Baseline"
+        },
+        "metabolic_conditioning_ablation_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Metabolic Conditioning Ablation Ref"
+        },
+        "model_freeze_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Freeze Sha256"
+        },
+        "design_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Design Ref"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "car_gmp_id",
+        "binder_id",
+        "hinge_id",
+        "transmembrane_id",
+        "signaling_id",
+        "promoter_id",
+        "expression_scale",
+        "metabolic_program_id"
+      ],
+      "title": "GeneratedCARGMPCandidate",
+      "type": "object"
+    },
+    "GeneratedClockComponent": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "component_id": {
+          "title": "Component Id",
+          "type": "string"
+        },
+        "domain": {
+          "enum": [
+            "upr",
+            "redox",
+            "metabolic",
+            "cytokine"
+          ],
+          "title": "Domain",
+          "type": "string"
+        },
+        "action": {
+          "title": "Action",
+          "type": "string"
+        },
+        "target": {
+          "title": "Target",
+          "type": "string"
+        },
+        "modality": {
+          "title": "Modality",
+          "type": "string"
+        },
+        "dose": {
+          "title": "Dose",
+          "type": "number"
+        },
+        "start_h": {
+          "title": "Start H",
+          "type": "number"
+        },
+        "duration_h": {
+          "title": "Duration H",
+          "type": "number"
+        },
+        "schedule_type": {
+          "enum": [
+            "continuous",
+            "pulsed",
+            "sinusoidal"
+          ],
+          "title": "Schedule Type",
+          "type": "string"
+        },
+        "period_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Period H"
+        },
+        "pulse_width_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pulse Width H"
+        },
+        "phase_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Phase H"
+        }
+      },
+      "required": [
+        "component_id",
+        "domain",
+        "action",
+        "target",
+        "modality",
+        "dose",
+        "start_h",
+        "duration_h",
+        "schedule_type"
+      ],
+      "title": "GeneratedClockComponent",
+      "type": "object"
+    },
+    "GeneratedMetabolicClockProgram": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "program_id": {
+          "title": "Program Id",
+          "type": "string"
+        },
+        "status": {
+          "default": "generated",
+          "enum": [
+            "generated",
+            "frozen",
+            "simulated",
+            "tested",
+            "validated"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "components": {
+          "items": {
+            "$ref": "#/$defs/GeneratedClockComponent"
+          },
+          "title": "Components",
+          "type": "array"
+        },
+        "generation": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Generation"
+        },
+        "parent_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Id"
+        },
+        "predicted_objectives": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Predicted Objectives",
+          "type": "object"
+        },
+        "prospective_objectives": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Prospective Objectives",
+          "type": "object"
+        },
+        "simultaneous_improvement": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Simultaneous Improvement"
+        },
+        "model_freeze_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Freeze Sha256"
+        },
+        "program_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Program Ref"
+        },
+        "trajectory_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Trajectory Ref"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "program_id"
+      ],
+      "title": "GeneratedMetabolicClockProgram",
+      "type": "object"
+    },
+    "GeneratedTherapeuticCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "therapy_id": {
+          "title": "Therapy Id",
+          "type": "string"
+        },
+        "status": {
+          "default": "generated",
+          "enum": [
+            "generated",
+            "frozen",
+            "simulated",
+            "tested",
+            "validated"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "parent_car_fc_id": {
+          "title": "Parent Car Fc Id",
+          "type": "string"
+        },
+        "metabolic_program_id": {
+          "title": "Metabolic Program Id",
+          "type": "string"
+        },
+        "components": {
+          "items": {
+            "$ref": "#/$defs/GeneratedTherapeuticComponent"
+          },
+          "title": "Components",
+          "type": "array"
+        },
+        "quality": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/GenerativeTherapeuticQuality"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "selection_objective": {
+          "default": "whole_cell_state",
+          "enum": [
+            "whole_cell_state",
+            "property_only"
+          ],
+          "title": "Selection Objective",
+          "type": "string"
+        },
+        "predicted_cell_state": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Predicted Cell State",
+          "type": "object"
+        },
+        "prospective_cell_state": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Prospective Cell State",
+          "type": "object"
+        },
+        "prospective_state_gains": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Prospective State Gains",
+          "type": "object"
+        },
+        "safe_donor_fraction": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Safe Donor Fraction"
+        },
+        "model_freeze_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Freeze Sha256"
+        },
+        "design_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Design Ref"
+        },
+        "prospective_validation_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prospective Validation Ref"
+        },
+        "schedule_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Schedule Ref"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "therapy_id",
+        "parent_car_fc_id",
+        "metabolic_program_id"
+      ],
+      "title": "GeneratedTherapeuticCandidate",
+      "type": "object"
+    },
+    "GeneratedTherapeuticComponent": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "component_id": {
+          "title": "Component Id",
+          "type": "string"
+        },
+        "modality": {
+          "enum": [
+            "small_molecule",
+            "protein",
+            "regulatory_element"
+          ],
+          "title": "Modality",
+          "type": "string"
+        },
+        "variant_id": {
+          "title": "Variant Id",
+          "type": "string"
+        },
+        "target_axis": {
+          "title": "Target Axis",
+          "type": "string"
+        },
+        "direction": {
+          "enum": [
+            "activate",
+            "inhibit"
+          ],
+          "title": "Direction",
+          "type": "string"
+        },
+        "strength": {
+          "title": "Strength",
+          "type": "number"
+        },
+        "start_h": {
+          "title": "Start H",
+          "type": "number"
+        },
+        "duration_h": {
+          "title": "Duration H",
+          "type": "number"
+        },
+        "schedule_type": {
+          "enum": [
+            "continuous",
+            "pulsed",
+            "sinusoidal"
+          ],
+          "title": "Schedule Type",
+          "type": "string"
+        },
+        "period_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Period H"
+        },
+        "pulse_width_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pulse Width H"
+        },
+        "phase_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Phase H"
+        }
+      },
+      "required": [
+        "component_id",
+        "modality",
+        "variant_id",
+        "target_axis",
+        "direction",
+        "strength",
+        "start_h",
+        "duration_h",
+        "schedule_type"
+      ],
+      "title": "GeneratedTherapeuticComponent",
+      "type": "object"
+    },
+    "GenerativeTherapeuticQuality": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "aggregate_property_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Aggregate Property Score"
+        },
+        "aggregate_manufacturability": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Aggregate Manufacturability"
+        },
+        "synthesizability_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Synthesizability Score"
+        },
+        "protein_manufacturability_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Protein Manufacturability Score"
+        },
+        "regulatory_manufacturability_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Regulatory Manufacturability Score"
+        },
+        "schedule_feasibility_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Schedule Feasibility Score"
+        },
+        "filter_passed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Filter Passed"
+        },
+        "biological_molecular_prediction": {
+          "default": false,
+          "title": "Biological Molecular Prediction",
+          "type": "boolean"
+        }
+      },
+      "title": "GenerativeTherapeuticQuality",
+      "type": "object"
+    },
+    "IntegratedDesignSnapshot": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "session_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Session Id"
+        },
+        "stage": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Stage"
+        },
+        "dataset_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dataset Id"
+        },
+        "selected_candidate_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Selected Candidate Id"
+        },
+        "pareto_rank": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pareto Rank"
+        },
+        "whole_cell_reward": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Whole Cell Reward"
+        },
+        "structure_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Structure Score"
+        },
+        "structure_source": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Structure Source"
+        },
+        "provenance_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Provenance Ref"
+        },
+        "experiment_freeze_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Experiment Freeze Ref"
+        },
+        "report_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Report Ref"
+        },
+        "figure_bundle_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Figure Bundle Ref"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "title": "IntegratedDesignSnapshot",
+      "type": "object"
+    },
+    "MetabolicClockProgram": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "status": {
+          "default": "not_defined",
+          "enum": [
+            "not_defined",
+            "proposed",
+            "simulated",
+            "tested",
+            "validated"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "clock_axes": {
+          "items": {
+            "$ref": "#/$defs/ClockAxisState"
+          },
+          "title": "Clock Axes",
+          "type": "array"
+        },
+        "interventions": {
+          "items": {
+            "$ref": "#/$defs/TemporalInterventionSpec"
+          },
+          "title": "Interventions",
+          "type": "array"
+        },
+        "temporal_schedule": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Temporal Schedule",
+          "type": "array"
+        },
+        "reporter_trajectory_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reporter Trajectory Ref"
+        },
+        "rhythm_decomposition_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rhythm Decomposition Ref"
+        },
+        "prospective_prediction_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prospective Prediction Ref"
+        },
+        "resilience_window": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Resilience Window",
+          "type": "object"
+        }
+      },
+      "title": "MetabolicClockProgram",
+      "type": "object"
+    },
+    "MolecularIntervention": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "intervention_id": {
+          "title": "Intervention Id",
+          "type": "string"
+        },
+        "modality": {
+          "enum": [
+            "small_molecule",
+            "protein",
+            "peptide",
+            "genetic",
+            "cytokine",
+            "other"
+          ],
+          "title": "Modality",
+          "type": "string"
+        },
+        "target": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target"
+        },
+        "design_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Design Ref"
+        },
+        "dose": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dose"
+        },
+        "dose_unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dose Unit"
+        },
+        "timing": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Timing"
+        }
+      },
+      "required": [
+        "intervention_id",
+        "modality"
+      ],
+      "title": "MolecularIntervention",
+      "type": "object"
+    },
+    "PerturbationComponentSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "component_id": {
+          "title": "Component Id",
+          "type": "string"
+        },
+        "modality": {
+          "enum": [
+            "crispri",
+            "crispra",
+            "pharmacology"
+          ],
+          "title": "Modality",
+          "type": "string"
+        },
+        "target": {
+          "title": "Target",
+          "type": "string"
+        },
+        "direction": {
+          "enum": [
+            "inhibit",
+            "activate"
+          ],
+          "title": "Direction",
+          "type": "string"
+        },
+        "dose": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dose"
+        },
+        "dose_unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dose Unit"
+        },
+        "start_h": {
+          "default": 0.0,
+          "title": "Start H",
+          "type": "number"
+        },
+        "duration_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Duration H"
+        },
+        "schedule_type": {
+          "default": "continuous",
+          "enum": [
+            "continuous",
+            "pulsed",
+            "sinusoidal",
+            "custom"
+          ],
+          "title": "Schedule Type",
+          "type": "string"
+        },
+        "period_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Period H"
+        },
+        "pulse_width_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pulse Width H"
+        },
+        "phase_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Phase H"
+        }
+      },
+      "required": [
+        "component_id",
+        "modality",
+        "target",
+        "direction"
+      ],
+      "title": "PerturbationComponentSpec",
+      "type": "object"
+    },
+    "PlatformValidationStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "release": {
+          "default": "1.0.0",
+          "title": "Release",
+          "type": "string"
+        },
+        "strict_gate": {
+          "default": true,
+          "title": "Strict Gate",
+          "type": "boolean"
+        },
+        "status": {
+          "default": "NOT_VALIDATED",
+          "enum": [
+            "NOT_VALIDATED",
+            "VALIDATED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "label_allowed": {
+          "default": "research platform / validation candidate only",
+          "title": "Label Allowed",
+          "type": "string"
+        },
+        "gate_report_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gate Report Ref"
+        },
+        "criteria": {
+          "items": {
+            "$ref": "#/$defs/ValidationCriterionStatus"
+          },
+          "title": "Criteria",
+          "type": "array"
+        }
+      },
+      "title": "PlatformValidationStatus",
+      "type": "object"
+    },
+    "ProspectiveExperiment": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "experiment_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Experiment Id"
+        },
+        "preregistration_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Preregistration Ref"
+        },
+        "model_freeze_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Freeze Ref"
+        },
+        "status": {
+          "default": "not_planned",
+          "enum": [
+            "not_planned",
+            "planned",
+            "running",
+            "completed",
+            "failed"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "outcomes_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Outcomes Ref"
+        }
+      },
+      "title": "ProspectiveExperiment",
+      "type": "object"
+    },
+    "RealWorldDataLink": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "asset_id": {
+          "title": "Asset Id",
+          "type": "string"
+        },
+        "domain": {
+          "title": "Domain",
+          "type": "string"
+        },
+        "source_type": {
+          "title": "Source Type",
+          "type": "string"
+        },
+        "synthetic": {
+          "default": false,
+          "title": "Synthetic",
+          "type": "boolean"
+        },
+        "local_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Local Path"
+        },
+        "accession": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Accession"
+        },
+        "doi": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Doi"
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sha256"
+        },
+        "status": {
+          "default": "metadata_only",
+          "enum": [
+            "metadata_only",
+            "available",
+            "ingested",
+            "validated",
+            "unavailable"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "asset_id",
+        "domain",
+        "source_type"
+      ],
+      "title": "RealWorldDataLink",
+      "type": "object"
+    },
+    "RhythmComponent": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "period_h": {
+          "title": "Period H",
+          "type": "number"
+        },
+        "amplitude": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amplitude"
+        },
+        "phase_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Phase H"
+        },
+        "harmonic_r2": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Harmonic R2"
+        }
+      },
+      "required": [
+        "period_h"
+      ],
+      "title": "RhythmComponent",
+      "type": "object"
+    },
+    "SafetyProgram": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "persistence_strategy": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Persistence Strategy"
+        },
+        "elimination_switch": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Elimination Switch"
+        },
+        "genomic_stability_constraints": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Genomic Stability Constraints",
+          "type": "array"
+        },
+        "off_target_constraints": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Off Target Constraints",
+          "type": "array"
+        }
+      },
+      "title": "SafetyProgram",
+      "type": "object"
+    },
+    "SpatialTumorPrediction": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "context_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context Id"
+        },
+        "spatial_model_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Spatial Model Id"
+        },
+        "spatial_model_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Spatial Model Version"
+        },
+        "cell_graph_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cell Graph Ref"
+        },
+        "gradient_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gradient Ref"
+        },
+        "spatial_features_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Spatial Features Ref"
+        },
+        "migration_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Migration Ref"
+        },
+        "host_apc_interaction_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Host Apc Interaction Ref"
+        },
+        "prospective_prediction_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prospective Prediction Ref"
+        },
+        "spatial_vs_intrinsic_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Spatial Vs Intrinsic Ref"
+        },
+        "predicted_outcomes": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Predicted Outcomes",
+          "type": "object"
+        },
+        "model_freeze_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Freeze Sha256"
+        },
+        "synthetic_spatial_model": {
+          "default": true,
+          "title": "Synthetic Spatial Model",
+          "type": "boolean"
+        }
+      },
+      "title": "SpatialTumorPrediction",
+      "type": "object"
+    },
+    "TemporalInterventionSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "intervention_id": {
+          "title": "Intervention Id",
+          "type": "string"
+        },
+        "target_axis": {
+          "title": "Target Axis",
+          "type": "string"
+        },
+        "schedule_type": {
+          "enum": [
+            "none",
+            "continuous",
+            "pulsed",
+            "sinusoidal",
+            "custom"
+          ],
+          "title": "Schedule Type",
+          "type": "string"
+        },
+        "amplitude": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amplitude"
+        },
+        "period_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Period H"
+        },
+        "pulse_width_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pulse Width H"
+        },
+        "phase_h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Phase H"
+        },
+        "schedule_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Schedule Ref"
+        }
+      },
+      "required": [
+        "intervention_id",
+        "target_axis",
+        "schedule_type"
+      ],
+      "title": "TemporalInterventionSpec",
+      "type": "object"
+    },
+    "ValidationCriterionStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "criterion": {
+          "title": "Criterion",
+          "type": "string"
+        },
+        "passed": {
+          "title": "Passed",
+          "type": "boolean"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notes"
+        }
+      },
+      "required": [
+        "criterion",
+        "passed"
+      ],
+      "title": "ValidationCriterionStatus",
+      "type": "object"
+    },
+    "VirtualCellPrediction": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "0.5.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "model_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Id"
+        },
+        "model_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Version"
+        },
+        "dynamics_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dynamics Type"
+        },
+        "latent_state_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Latent State Ref"
+        },
+        "donor_latent_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Donor Latent Ref"
+        },
+        "lineage_history_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lineage History Ref"
+        },
+        "predicted_state_trajectory": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Predicted State Trajectory",
+          "type": "array"
+        },
+        "predicted_outcomes": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Predicted Outcomes",
+          "type": "object"
+        },
+        "counterfactual_rollouts_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Counterfactual Rollouts Ref"
+        },
+        "resilience_window_prediction_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Resilience Window Prediction Ref"
+        },
+        "uncertainty_calibration_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Uncertainty Calibration Ref"
+        },
+        "uncertainty": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Uncertainty",
+          "type": "object"
+        },
+        "distribution_shift_flags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Distribution Shift Flags",
+          "type": "array"
+        }
+      },
+      "title": "VirtualCellPrediction",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Stable top-level object intended to survive all future CausaMyelo releases.",
+  "properties": {
+    "schema_version": {
+      "default": "0.5.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "candidate_id": {
+      "title": "Candidate Id",
+      "type": "string"
+    },
+    "name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Name"
+    },
+    "indication": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Indication"
+    },
+    "development_status": {
+      "default": "concept",
+      "enum": [
+        "concept",
+        "generated",
+        "simulated",
+        "in_vitro",
+        "in_vivo",
+        "prospective",
+        "replicated"
+      ],
+      "title": "Development Status",
+      "type": "string"
+    },
+    "gmp_state": {
+      "$ref": "#/$defs/GMPState"
+    },
+    "gmp_reference": {
+      "$ref": "#/$defs/GMPReferenceStateLink"
+    },
+    "metabolic_clock": {
+      "$ref": "#/$defs/MetabolicClockProgram"
+    },
+    "car": {
+      "$ref": "#/$defs/CARDesign"
+    },
+    "car_fc": {
+      "$ref": "#/$defs/CARFcDesign"
+    },
+    "molecular_interventions": {
+      "items": {
+        "$ref": "#/$defs/MolecularIntervention"
+      },
+      "title": "Molecular Interventions",
+      "type": "array"
+    },
+    "virtual_cell": {
+      "$ref": "#/$defs/VirtualCellPrediction"
+    },
+    "perturbation_programs": {
+      "items": {
+        "$ref": "#/$defs/CausalPerturbationProgram"
+      },
+      "title": "Perturbation Programs",
+      "type": "array"
+    },
+    "generated_metabolic_clock_programs": {
+      "items": {
+        "$ref": "#/$defs/GeneratedMetabolicClockProgram"
+      },
+      "title": "Generated Metabolic Clock Programs",
+      "type": "array"
+    },
+    "generated_car_gmp_candidates": {
+      "items": {
+        "$ref": "#/$defs/GeneratedCARGMPCandidate"
+      },
+      "title": "Generated Car Gmp Candidates",
+      "type": "array"
+    },
+    "generated_car_fc_candidates": {
+      "items": {
+        "$ref": "#/$defs/GeneratedCARFcCandidate"
+      },
+      "title": "Generated Car Fc Candidates",
+      "type": "array"
+    },
+    "generated_therapeutic_candidates": {
+      "items": {
+        "$ref": "#/$defs/GeneratedTherapeuticCandidate"
+      },
+      "title": "Generated Therapeutic Candidates",
+      "type": "array"
+    },
+    "digital_tumor": {
+      "$ref": "#/$defs/SpatialTumorPrediction"
+    },
+    "closed_loop_experiments": {
+      "items": {
+        "$ref": "#/$defs/ClosedLoopExperimentRecord"
+      },
+      "title": "Closed Loop Experiments",
+      "type": "array"
+    },
+    "real_world_data": {
+      "items": {
+        "$ref": "#/$defs/RealWorldDataLink"
+      },
+      "title": "Real World Data",
+      "type": "array"
+    },
+    "validation_status": {
+      "$ref": "#/$defs/PlatformValidationStatus"
+    },
+    "genai_runs": {
+      "items": {
+        "$ref": "#/$defs/GenAIExecutionRecord"
+      },
+      "title": "Genai Runs",
+      "type": "array"
+    },
+    "integrated_design": {
+      "$ref": "#/$defs/IntegratedDesignSnapshot"
+    },
+    "prospective_experiment": {
+      "$ref": "#/$defs/ProspectiveExperiment"
+    },
+    "safety": {
+      "$ref": "#/$defs/SafetyProgram"
+    },
+    "evidence_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Evidence Ids",
+      "type": "array"
+    },
+    "tags": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Tags",
+      "type": "array"
+    }
+  },
+  "required": [
+    "candidate_id"
+  ],
+  "title": "TherapeuticCandidate",
+  "type": "object"
+}

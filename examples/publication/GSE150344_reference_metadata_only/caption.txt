@@ -1,0 +1,1 @@
+GSE150344 real GMP-state reference/transfer layer. Fresh HSC, GMP, MEP, CMP and CLP populations define the reference; SCF/2i-expanded cells are reserved as a held-out transfer query. GSE150344 is cross-sectional and does not constitute longitudinal, donor-holdout, prospective CAR-GMP or therapeutic validation.

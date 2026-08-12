@@ -1,0 +1,13 @@
+{
+  "release": "0.8.0",
+  "name": "Generative Therapeutics",
+  "parent_release": "0.7.0",
+  "generative_modalities": ["small_molecule", "protein", "regulatory_element"],
+  "combination_design": true,
+  "schedule_generation": true,
+  "conditioning": ["CAR-GMP", "CAR-Fc", "metabolic_clock", "donor_context"],
+  "efficacy_objective": "complete_virtual_gmp_therapeutic_state",
+  "molecular_property_scores_as_efficacy_objective": false,
+  "hard_filters": ["synthesizability", "protein_manufacturability", "regulatory_manufacturability", "schedule_feasibility", "combination_complexity", "safety"],
+  "truth_boundary": "Bundled generators create abstract design descriptors only; no real chemical structures, protein sequences, or regulatory DNA sequences are generated or biologically validated."
+}

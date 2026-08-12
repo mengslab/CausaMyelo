@@ -1,0 +1,170 @@
+{
+  "release": "0.6.0",
+  "dataset_id": "causamyelo_demo_v0.6.0",
+  "synthetic_demo": true,
+  "prediction_task": "Jointly generate/prioritize modular CAR architectures and frozen v0.5 metabolic-clock states, then evaluate manufacturing fitness and differentiated myeloid function on unseen synthetic donors against predefined receptor baselines.",
+  "generative_search": {
+    "population": 150,
+    "generations": 5,
+    "elite": 30,
+    "selected_for_freeze": 8,
+    "freeze_sha256": "463eb4af890843c8d25f28946394697727685d8ae9b715dc433cbe96258845a5",
+    "selected_signaling_architectures": [
+      "SIG-CD3z",
+      "SIG-DAP12",
+      "SIG-FcRgamma",
+      "SIG-FcRgamma-PI3K"
+    ],
+    "selected_metabolic_clock_programs": [
+      "CLOCK-GEN-00385",
+      "CLOCK-GEN-00471"
+    ]
+  },
+  "surrogate_retrospective_diagnostic": {
+    "manufacturing_fitness": {
+      "r2": 0.9927626931035199,
+      "mae": 0.002768915756808473
+    },
+    "differentiated_function": {
+      "r2": 0.9988493264625837,
+      "mae": 0.0011669883318712955
+    }
+  },
+  "prospective_prediction_concordance": {
+    "manufacturing_fitness": {
+      "r2": 0.2710006309261347,
+      "mae": 0.0058318382010439625
+    },
+    "differentiated_function": {
+      "r2": 0.9307415583411409,
+      "mae": 0.005654263732722602
+    }
+  },
+  "thresholds": {
+    "minimum_manufacturing_gain": 0.025,
+    "minimum_function_gain": 0.025,
+    "minimum_joint_donor_fraction": 0.67,
+    "minimum_selected_candidates": 4,
+    "minimum_top3_portfolio_gain": 0.015,
+    "minimum_clock_ablation_drop": 0.008
+  },
+  "gate_checks": {
+    "enough_frozen_candidates": true,
+    "at_least_one_joint_winner": true,
+    "top3_portfolio_beats_baselines": true,
+    "metabolic_state_conditioning_demonstrated": true,
+    "prospective_split_clean": true
+  },
+  "metabolic_conditioning_ablation": {
+    "mean_manufacturing_clock_benefit": 0.03124424837127508,
+    "mean_function_clock_benefit": 0.02390137213050303,
+    "mean_min_axis_clock_benefit": 0.023731543704170816
+  },
+  "prospective_winners": [
+    {
+      "car_id": "CAR-GEN-00525",
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "manufacturing_fitness": 0.7777928928687631,
+      "differentiated_function": 0.8031305236143064,
+      "manufacturing_gain_vs_best_baseline": 0.09133727525389189,
+      "function_gain_vs_best_baseline": 0.03355995832325633,
+      "joint_gain_vs_best_baseline": 0.10741944816964287,
+      "joint_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_joint_gate": true
+    },
+    {
+      "car_id": "CAR-GEN-00592",
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "manufacturing_fitness": 0.7761218673504643,
+      "differentiated_function": 0.8033563937903446,
+      "manufacturing_gain_vs_best_baseline": 0.08966624973559316,
+      "function_gain_vs_best_baseline": 0.03378582849929451,
+      "joint_gain_vs_best_baseline": 0.10561835867054066,
+      "joint_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_joint_gate": true
+    },
+    {
+      "car_id": "CAR-GEN-00512",
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "manufacturing_fitness": 0.7743573924166133,
+      "differentiated_function": 0.8000697503871074,
+      "manufacturing_gain_vs_best_baseline": 0.08790177480174206,
+      "function_gain_vs_best_baseline": 0.030499185096057407,
+      "joint_gain_vs_best_baseline": 0.10339928308635161,
+      "joint_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_joint_gate": true
+    },
+    {
+      "car_id": "CAR-GEN-00500",
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "manufacturing_fitness": 0.7738554650119905,
+      "differentiated_function": 0.7997383604910144,
+      "manufacturing_gain_vs_best_baseline": 0.08739984739711944,
+      "function_gain_vs_best_baseline": 0.03016779519996432,
+      "joint_gain_vs_best_baseline": 0.1028223571246646,
+      "joint_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_joint_gate": true
+    },
+    {
+      "car_id": "CAR-GEN-00469",
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "manufacturing_fitness": 0.7688582533771063,
+      "differentiated_function": 0.8116822350953331,
+      "manufacturing_gain_vs_best_baseline": 0.08240263576223517,
+      "function_gain_vs_best_baseline": 0.04211166980428301,
+      "joint_gain_vs_best_baseline": 0.0984503451570294,
+      "joint_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_joint_gate": true
+    },
+    {
+      "car_id": "CAR-GEN-00345",
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "manufacturing_fitness": 0.7693904669789271,
+      "differentiated_function": 0.7981693580441891,
+      "manufacturing_gain_vs_best_baseline": 0.08293484936405598,
+      "function_gain_vs_best_baseline": 0.028598792753139018,
+      "joint_gain_vs_best_baseline": 0.09781429904841114,
+      "joint_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_joint_gate": true
+    },
+    {
+      "car_id": "CAR-GEN-00577",
+      "metabolic_program_id": "CLOCK-GEN-00385",
+      "manufacturing_fitness": 0.7568303371708053,
+      "differentiated_function": 0.8604213359695536,
+      "manufacturing_gain_vs_best_baseline": 0.07037471955593412,
+      "function_gain_vs_best_baseline": 0.0908507706785036,
+      "joint_gain_vs_best_baseline": 0.08972643557084113,
+      "joint_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_joint_gate": true
+    }
+  ],
+  "top3_portfolio_min_axis_gain_vs_best_baselines": 0.03261499063953609,
+  "leakage_audit": {
+    "retrospective_prospective_donor_overlap": [],
+    "prospective_outcomes_used_for_generation": false,
+    "oracle_called_before_freeze": false,
+    "predefined_baseline_outcomes_used_for_generation": false,
+    "passed": true
+  },
+  "exit_criterion_passed": true,
+  "model_artifacts": {
+    "car_gmp_surrogate": "models/artifacts/v060_car_gmp_surrogate.joblib"
+  },
+  "output_files": {
+    "archive": "reports/generated_car_gmp_archive.csv",
+    "freeze": "reports/generated_car_gmp_frozen.json",
+    "prospective_validation": "reports/prospective_car_gmp_validation.csv",
+    "summary": "reports/generated_car_gmp_prospective_summary.csv",
+    "baselines": "reports/prospective_predefined_receptor_baselines.csv",
+    "clock_ablation": "reports/metabolic_conditioning_ablation.csv"
+  },
+  "interpretation": "All outcomes and structure scores are deterministic synthetic software-validation results. The bundled structure module is a proxy, not a protein 3D structure predictor; external protein/binder/structure adapters are contracts only and are not bundled. No CAR sequence, biological efficacy, safety, manufacturing, or clinical claim is made."
+}

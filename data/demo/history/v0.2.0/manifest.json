@@ -1,0 +1,39 @@
+{
+  "dataset_id": "causamyelo_demo_v0.2.0",
+  "release": "0.2.0",
+  "seed": 23,
+  "synthetic": true,
+  "time_unit": "hour",
+  "sampling_interval_h": 3,
+  "tables": {
+    "donors": "donors.csv",
+    "experiments": "experiments.csv",
+    "samples": "samples.csv",
+    "metadata": "metadata.csv",
+    "rna": "rna.csv",
+    "atac": "atac.csv",
+    "protein": "protein.csv",
+    "metabolomics": "metabolomics.csv",
+    "lipidomics": "lipidomics.csv",
+    "functional": "functional.csv",
+    "temporal_state": "temporal_state.csv",
+    "reporters": "reporters.csv",
+    "sample_summary": "sample_summary.csv"
+  },
+  "sample_level_tables": [
+    "donors",
+    "experiments",
+    "samples",
+    "temporal_state",
+    "reporters",
+    "sample_summary"
+  ],
+  "conditions": [
+    "control",
+    "MPOi_continuous",
+    "MPOi_pulsed",
+    "XBP1_continuous",
+    "XBP1_pulsed"
+  ],
+  "note": "Deterministic synthetic software-validation dataset. It is not biological or therapeutic evidence."
+}

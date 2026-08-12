@@ -1,0 +1,302 @@
+{
+  "application_framework_status": "STABLE",
+  "biological_platform_status": "NOT_VALIDATED",
+  "checks": [
+    {
+      "details": {
+        "application_framework_status": "STABLE",
+        "frontend_build": "1.1.0",
+        "ok": true,
+        "platform_validation_status": "NOT_VALIDATED",
+        "release": "1.1.0",
+        "studio": "GitHub Research Platform",
+        "ui": "React/FastAPI"
+      },
+      "name": "stable_health",
+      "passed": true
+    },
+    {
+      "details": {
+        "assets": {
+          "app_asset": {
+            "bytes": 57687,
+            "exists": true,
+            "path": "app-stable-a7173afc4254.js"
+          },
+          "react_asset": {
+            "bytes": 6588,
+            "exists": true,
+            "path": "vendor/react-16.0.0-stable-de59b0d4504a.min.js"
+          },
+          "react_dom_asset": {
+            "bytes": 102890,
+            "exists": true,
+            "path": "vendor/react-dom-16.0.1-stable-c7a65157caeb.min.js"
+          }
+        },
+        "build": "1.1.0",
+        "cache_policy": "no-store",
+        "manifest": {
+          "app_asset": "app-stable-a7173afc4254.js",
+          "build": "1.1.0",
+          "react_asset": "vendor/react-16.0.0-stable-de59b0d4504a.min.js",
+          "react_dom_asset": "vendor/react-dom-16.0.1-stable-c7a65157caeb.min.js",
+          "styles_asset": "styles.css"
+        }
+      },
+      "name": "self_contained_cache_safe_frontend",
+      "passed": true
+    },
+    {
+      "details": {
+        "releases": 15
+      },
+      "name": "all_previous_modules_integrated",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "historical_synthetic_release_gates_retained",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "synthetic_real_gpu_separation",
+      "passed": true
+    },
+    {
+      "details": {
+        "data_class": "REAL_PUBLIC_REFERENCE",
+        "dataset_id": "GSE150344",
+        "design": "CROSS_SECTIONAL",
+        "local_present": false,
+        "longitudinal": false,
+        "modality": "scRNA-seq",
+        "name": "Single-cell RNA sequencing facilitates quantitative analysis of mouse hematopoietic stem/progenitor cells and SCF/2i expanded cells",
+        "platform_validation": false,
+        "prospective": false,
+        "reference_model_built": false,
+        "release": "1.0.0-ref",
+        "role": "GMP_STATE_REFERENCE",
+        "source": "NCBI GEO",
+        "species": "Mus musculus"
+      },
+      "name": "real_data_representation",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "production_dashboards",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "integrated_no_code_design_studio",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "publication_studio_and_gallery",
+      "passed": true
+    },
+    {
+      "details": {
+        "pngs": 4
+      },
+      "name": "publication_grade_plotting",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "documented_model_adapters",
+      "passed": true
+    },
+    {
+      "details": {
+        "backends": {
+          "na_mpnn": {
+            "archive_found": true,
+            "archive_path": "/mnt/data/NA-MPNN-main.zip",
+            "archive_sha256": "de517ae5338be0da280ae7f1b32ef255887c0c7b302cbd7f88dcc938d271aad4",
+            "checkpoints": [
+              {
+                "bytes": 27667482,
+                "exists": true,
+                "path": "models/design_model/s_19137.pt",
+                "sha256": "5fb12951a0ad3ee44b91f33b7dd19114e755b49eb577d9eb1be71b24b7e49e4c"
+              },
+              {
+                "bytes": 27667482,
+                "exists": true,
+                "path": "models/specificity_model/s_70114.pt",
+                "sha256": "dcce4199a4b1dd00c592c1a73f4eeb51642123e2c850fc71e11b7f49c3695965"
+              }
+            ],
+            "entrypoint": "inference/run.py",
+            "entrypoint_exists": true,
+            "entrypoint_smoke": {
+              "elapsed_s": 2.131,
+              "output_tail": "                        limit to only nucleic acid chains (default: 0)\n  --k_neighbors K_NEIGHBORS\n                        If None, use number of nearest neighbors based on the\n                        model, otherwise override number of nearest neighbors\n                        with provided value (default: None)\n  --catch_failed_inferences CATCH_FAILED_INFERENCES\n                        1 - catch exceptions raised during inference, saved\n                        failed inferences in separate folder, 0 - do not catch\n                        exceptions, do not save failed inferences (default: 0)\n  --output_pdbs OUTPUT_PDBS\n                        1 - to output pdbs, 0 - do not output pdbs (default:\n                        1)\n  --output_sequences OUTPUT_SEQUENCES\n                        1 - output sequences, 0 - do not output sequences\n                        (default: 1)\n  --output_specificity OUTPUT_SPECIFICITY\n                        1 - output specificity scores, 0 - do not output\n                        specificity scores (default: 0)\n  --load_residues_with_missing_atoms LOAD_RESIDUES_WITH_MISSING_ATOMS\n                        1 - load residues with missing atoms, 0 - do not load\n                        residues with missing atoms (default: 0)\n  --mode MODE           Mode for NA-MPNN, choose from: design, specificity,\n                        None; if None, the user must provide\n                        --checkpoint_na_mpnn, --batch_size, and --temperature\n                        (default: None)",
+              "returncode": 0
+            },
+            "full_inference_executed": false,
+            "smoke_executed": true,
+            "source_root_name": "NA-MPNN-main",
+            "status": "ENTRYPOINT_SMOKE_PASS"
+          },
+          "placer": {
+            "archive_found": true,
+            "archive_path": "/mnt/data/PLACER-main.zip",
+            "archive_sha256": "e39c25e38c7ec274d73ad103eb53436386a8c4adad917f4c33cb56f39efd2fa3",
+            "checkpoints": [
+              {
+                "bytes": 61131458,
+                "exists": true,
+                "path": "weights/PLACER_model_1.pt",
+                "sha256": "544272798e29863ad1c185ceb12be6008f6ad2f7f5898700b748f8a7374b568a"
+              }
+            ],
+            "entrypoint": "run_PLACER.py",
+            "entrypoint_exists": true,
+            "entrypoint_smoke": {
+              "elapsed_s": 1.973,
+              "output_tail": "Traceback (most recent call last):\n  File \"/tmp/causamyelo-smoke-sqhpnw6c/placer/PLACER-main/run_PLACER.py\", line 13, in <module>\n    from openbabel import openbabel\nModuleNotFoundError: No module named 'openbabel'",
+              "returncode": 1
+            },
+            "full_inference_executed": false,
+            "smoke_executed": true,
+            "source_root_name": "PLACER-main",
+            "status": "ENTRYPOINT_REACHED_ENVIRONMENT_BLOCKED"
+          }
+        },
+        "definition": "Real backend smoke means actual supplied upstream source/checkpoint discovery plus invocation of its upstream entrypoint where possible. It is not full neural inference unless explicitly stated.",
+        "full_inference_executed": false,
+        "harness_passed": true,
+        "release": "1.1.0",
+        "truthfulness": "A passing smoke harness establishes integration/runtime diagnostics, not biological validity or full GPU inference."
+      },
+      "name": "real_backend_smoke_tests",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "backend_smoke_truthfulness",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "github_ci",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "docker_profile",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "slurm_profiles",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "complete_readme",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "architecture_docs",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "tutorials",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "screenshots",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "example_projects",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "api_documentation",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "contribution_security_guides",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "license_notices",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "reproducibility_manifest",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "historical_reports_available",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "baker_sources_not_redistributed",
+      "passed": true
+    },
+    {
+      "details": {
+        "console_errors": [],
+        "engine": "system-chromium",
+        "errors": [],
+        "passed": true,
+        "release": "1.1.0-rc",
+        "screenshot": "reports/v1.1/rc/browser_e2e_design_studio.png",
+        "steps": [
+          "UI shell rendered",
+          "Design Studio opened",
+          "one-button no-code session launched",
+          "Pareto evaluation completed",
+          "candidate frozen",
+          "figure gallery rendered",
+          "evidence viewer rendered",
+          "provenance rendered"
+        ],
+        "url": "http://127.0.0.1:8879/?build=1.1.0-rc"
+      },
+      "name": "end_to_end_browser_validation_retained",
+      "passed": true
+    },
+    {
+      "details": null,
+      "name": "biological_validation_boundary",
+      "passed": true
+    },
+    {
+      "details": {
+        "passed": 117,
+        "total": 117
+      },
+      "name": "regression_suite",
+      "passed": true
+    }
+  ],
+  "checks_passed": 30,
+  "checks_total": 30,
+  "component": "Stable GitHub Research Platform",
+  "exit_criterion": "All prior modules and evidence classes are integrated into a reproducible, documented, UI-first GitHub research platform with publication graphics and external-backend smoke diagnostics.",
+  "exit_criterion_passed": true,
+  "release": "1.1.0",
+  "tests_passed": 117,
+  "tests_total": 117,
+  "truthfulness": "Stable validates the research-platform/software contract. Historical v0.x values remain synthetic, GSE150344 remains cross-sectional real/public reference data, external backend smoke tests are not full neural inference, and the biological platform remains NOT_VALIDATED."
+}

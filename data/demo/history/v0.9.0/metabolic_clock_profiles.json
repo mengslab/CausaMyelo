@@ -1,0 +1,78 @@
+{
+  "CLOCK-BASELINE": {
+    "program_id": "CLOCK-BASELINE",
+    "source": "v0.5.0-baseline",
+    "resilience": 0.61,
+    "adaptive_upr": 0.54,
+    "terminal_upr": 0.3,
+    "mitochondrial_reserve": 0.6,
+    "lipid_stress": 0.35,
+    "clock_coherence": 0.58
+  },
+  "CLOCK-GEN-00491": {
+    "program_id": "CLOCK-GEN-00491",
+    "source_program_id": "GEN-00491",
+    "source": "v0.5.0-frozen-generated",
+    "resilience": 0.7066291291134735,
+    "adaptive_upr": 0.6199766298738912,
+    "terminal_upr": 0.2837208362411436,
+    "mitochondrial_reserve": 0.6,
+    "lipid_stress": 0.32374464989766494,
+    "clock_coherence": 0.6190769401851575
+  },
+  "CLOCK-GEN-00483": {
+    "program_id": "CLOCK-GEN-00483",
+    "source_program_id": "GEN-00483",
+    "source": "v0.5.0-frozen-generated",
+    "resilience": 0.7537469275845915,
+    "adaptive_upr": 0.6640866083834125,
+    "terminal_upr": 0.2717346903355122,
+    "mitochondrial_reserve": 0.6,
+    "lipid_stress": 0.336053640535261,
+    "clock_coherence": 0.6390661178286422
+  },
+  "CLOCK-GEN-00467": {
+    "program_id": "CLOCK-GEN-00467",
+    "source_program_id": "GEN-00467",
+    "source": "v0.5.0-frozen-generated",
+    "resilience": 0.7536016530068339,
+    "adaptive_upr": 0.6640866083834125,
+    "terminal_upr": 0.2717346903355122,
+    "mitochondrial_reserve": 0.6,
+    "lipid_stress": 0.3363441896907764,
+    "clock_coherence": 0.6390661178286422
+  },
+  "CLOCK-GEN-00496": {
+    "program_id": "CLOCK-GEN-00496",
+    "source_program_id": "GEN-00496",
+    "source": "v0.5.0-frozen-generated",
+    "resilience": 0.7085648143309934,
+    "adaptive_upr": 0.6342815882920843,
+    "terminal_upr": 0.2842197776375173,
+    "mitochondrial_reserve": 0.6,
+    "lipid_stress": 0.33337275900246804,
+    "clock_coherence": 0.6219029281298152
+  },
+  "CLOCK-GEN-00385": {
+    "program_id": "CLOCK-GEN-00385",
+    "source_program_id": "GEN-00385",
+    "source": "v0.5.0-frozen-generated",
+    "resilience": 0.7066315623306663,
+    "adaptive_upr": 0.6308017346914955,
+    "terminal_upr": 0.2842197776375173,
+    "mitochondrial_reserve": 0.6,
+    "lipid_stress": 0.33337275900246804,
+    "clock_coherence": 0.6203563265295535
+  },
+  "CLOCK-GEN-00471": {
+    "program_id": "CLOCK-GEN-00471",
+    "source_program_id": "GEN-00471",
+    "source": "v0.5.0-frozen-generated",
+    "resilience": 0.7066315623306663,
+    "adaptive_upr": 0.6308017346914955,
+    "terminal_upr": 0.2842197776375173,
+    "mitochondrial_reserve": 0.6,
+    "lipid_stress": 0.33337275900246804,
+    "clock_coherence": 0.6203563265295535
+  }
+}

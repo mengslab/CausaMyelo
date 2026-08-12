@@ -1,0 +1,793 @@
+{
+  "schema_version": "0.5.0",
+  "created_at": "2026-08-12T17:20:58.719227Z",
+  "candidate_id": "CM-DEMO-0001",
+  "name": "Synthetic Generative Therapeutics candidate",
+  "indication": null,
+  "development_status": "simulated",
+  "gmp_state": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:20:58.719185Z",
+    "source_type": "synthetic_multi_source",
+    "state_label": "dynamic_virtual_gmp",
+    "state_vector": {},
+    "embedding_ref": null,
+    "donor_id": null,
+    "sample_id": null,
+    "lineage_history_ref": null,
+    "donor_latent_ref": null
+  },
+  "metabolic_clock": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:20:58.719194Z",
+    "status": "simulated",
+    "clock_axes": [],
+    "interventions": [],
+    "temporal_schedule": [],
+    "reporter_trajectory_ref": null,
+    "rhythm_decomposition_ref": null,
+    "prospective_prediction_ref": "data/demo/metabolic_clock_profiles_v080.json",
+    "resilience_window": {}
+  },
+  "car": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:20:58.719038Z",
+    "status": "simulated",
+    "antigen": "synthetic_demo_antigen",
+    "binder": {
+      "id": "BND-B"
+    },
+    "hinge": {
+      "id": "H-long"
+    },
+    "transmembrane": {
+      "id": "TM-CD28like"
+    },
+    "signaling": [
+      {
+        "id": "SIG-FcRgamma-PI3K"
+      }
+    ],
+    "expression_control": {
+      "promoter_id": "EXP-high",
+      "expression_scale": 0.6703146087590206
+    }
+  },
+  "car_fc": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:20:58.719171Z",
+    "status": "simulated",
+    "fc_subclass": "FC-ActBias-A",
+    "fc_receptor_profile": {},
+    "linker_geometry": {
+      "id": "FCL-medium"
+    },
+    "glyco_state": {
+      "id": "GLY-activating-like",
+      "receptor_density": 0.6671917574237203
+    }
+  },
+  "molecular_interventions": [],
+  "virtual_cell": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:20:58.719207Z",
+    "model_id": "generative-therapeutics-surrogate",
+    "model_version": "0.8.0",
+    "dynamics_type": "dynamic_virtual_gmp_plus_causal_clock_plus_car_fc_plus_generative_therapeutics",
+    "latent_state_ref": null,
+    "donor_latent_ref": null,
+    "lineage_history_ref": null,
+    "predicted_state_trajectory": [],
+    "predicted_outcomes": {
+      "prospective_cell_state_winner_count": 2.0,
+      "whole_cell_advantage_vs_property_only": 0.02343682033498197
+    },
+    "counterfactual_rollouts_ref": null,
+    "resilience_window_prediction_ref": null,
+    "uncertainty_calibration_ref": null,
+    "uncertainty": {},
+    "distribution_shift_flags": []
+  },
+  "perturbation_programs": [],
+  "generated_metabolic_clock_programs": [],
+  "generated_car_gmp_candidates": [],
+  "generated_car_fc_candidates": [],
+  "generated_therapeutic_candidates": [
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:20:58.715942Z",
+      "therapy_id": "THER-GEN-00392",
+      "status": "simulated",
+      "parent_car_fc_id": "CARFC-GEN-00607",
+      "metabolic_program_id": "CLOCK-GEN-00491",
+      "components": [
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.715858Z",
+          "component_id": "TC-00121-0",
+          "modality": "regulatory_element",
+          "variant_id": "REG-stress-responsive",
+          "target_axis": "NRF2",
+          "direction": "inhibit",
+          "strength": 0.4957682668321838,
+          "start_h": 24.0,
+          "duration_h": 24.0,
+          "schedule_type": "pulsed",
+          "period_h": 24.0,
+          "pulse_width_h": 3.0,
+          "phase_h": 6.0
+        },
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.715878Z",
+          "component_id": "TC-00121-1",
+          "modality": "protein",
+          "variant_id": "PROT-domain",
+          "target_axis": "IRE1A_XBP1",
+          "direction": "activate",
+          "strength": 0.8590413197192075,
+          "start_h": 36.0,
+          "duration_h": 18.0,
+          "schedule_type": "pulsed",
+          "period_h": 12.0,
+          "pulse_width_h": 9.0,
+          "phase_h": 3.0
+        }
+      ],
+      "quality": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T17:20:58.715920Z",
+        "aggregate_property_score": 0.7956514843161456,
+        "aggregate_manufacturability": 0.67,
+        "synthesizability_score": 1.0,
+        "protein_manufacturability_score": 0.67,
+        "regulatory_manufacturability_score": 0.77,
+        "schedule_feasibility_score": 0.871,
+        "filter_passed": true,
+        "biological_molecular_prediction": false
+      },
+      "selection_objective": "whole_cell_state",
+      "predicted_cell_state": {
+        "expansion": 0.7448686529600467,
+        "lineage_fidelity": 0.769319734735526,
+        "differentiated_function": 0.8675959770597474,
+        "antigen_routing_score": 0.696970912891132,
+        "resilience": 0.8210307520574686,
+        "manufacturing_fitness": 0.7011901176506617,
+        "inflammatory_liability": 0.3289429082791027,
+        "off_target_liability": 0.19073609674633338,
+        "therapeutic_state_score": 0.7675986579856692
+      },
+      "prospective_cell_state": {
+        "antigen_routing_score": 0.7007025138072223,
+        "inflammatory_liability": 0.3464017112809248,
+        "off_target_liability": 0.1975364082795824
+      },
+      "prospective_state_gains": {
+        "expansion_gain": 0.0139847143816393,
+        "lineage_gain": 0.0103548081609457,
+        "function_gain": 0.0265965666211486,
+        "routing_gain": 0.0110874736003378,
+        "resilience_gain": 0.0307072908722535,
+        "manufacturing_gain": 0.005449625232949,
+        "therapeutic_state_gain": 0.0140131907662636
+      },
+      "safe_donor_fraction": 1.0,
+      "model_freeze_sha256": "fe7b57d98daeb8f673d422f011702c2ad953194de939fb4d4339e54f2121f4bf",
+      "design_ref": "reports/generated_therapeutics_frozen.json",
+      "prospective_validation_ref": "reports/prospective_therapeutics_validation.csv",
+      "schedule_ref": "reports/generated_therapeutic_schedules.csv",
+      "evidence_ids": [
+        "EV-v080-FREEZE-001",
+        "EV-v080-STATE-001",
+        "EV-v080-PROPERTY-001",
+        "EV-v080-TRUTH-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:20:58.716221Z",
+      "therapy_id": "THER-GEN-00627",
+      "status": "simulated",
+      "parent_car_fc_id": "CARFC-GEN-00607",
+      "metabolic_program_id": "CLOCK-GEN-00467",
+      "components": [
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.716177Z",
+          "component_id": "TC-00086-0",
+          "modality": "regulatory_element",
+          "variant_id": "REG-clock-gated",
+          "target_axis": "IRE1A_XBP1",
+          "direction": "activate",
+          "strength": 0.7063059182766845,
+          "start_h": 36.0,
+          "duration_h": 60.0,
+          "schedule_type": "continuous",
+          "period_h": null,
+          "pulse_width_h": null,
+          "phase_h": null
+        },
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.716185Z",
+          "component_id": "TC-00086-1",
+          "modality": "small_molecule",
+          "variant_id": "SM-B",
+          "target_axis": "SAFETY_GATE",
+          "direction": "inhibit",
+          "strength": 0.6062882515808605,
+          "start_h": 24.0,
+          "duration_h": 36.0,
+          "schedule_type": "sinusoidal",
+          "period_h": 12.0,
+          "pulse_width_h": null,
+          "phase_h": 3.0
+        }
+      ],
+      "quality": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T17:20:58.716211Z",
+        "aggregate_property_score": 0.7799054237094948,
+        "aggregate_manufacturability": 0.66,
+        "synthesizability_score": 0.88,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_manufacturability_score": 0.66,
+        "schedule_feasibility_score": 0.8959999999999999,
+        "filter_passed": true,
+        "biological_molecular_prediction": false
+      },
+      "selection_objective": "whole_cell_state",
+      "predicted_cell_state": {
+        "expansion": 0.7324979972157913,
+        "lineage_fidelity": 0.7715213669758506,
+        "differentiated_function": 0.874647225061015,
+        "antigen_routing_score": 0.701690214189346,
+        "resilience": 0.8194109912795176,
+        "manufacturing_fitness": 0.6977329117796436,
+        "inflammatory_liability": 0.336397854503153,
+        "off_target_liability": 0.19513737186964553,
+        "therapeutic_state_score": 0.7661837656381678
+      },
+      "prospective_cell_state": {
+        "antigen_routing_score": 0.705253985168382,
+        "inflammatory_liability": 0.3389908488590731,
+        "off_target_liability": 0.2000863858942659
+      },
+      "prospective_state_gains": {
+        "expansion_gain": 0.011740588105851,
+        "lineage_gain": 0.0059149238815709,
+        "function_gain": 0.020475329937476,
+        "routing_gain": 0.0095834400696026,
+        "resilience_gain": 0.0280528157100778,
+        "manufacturing_gain": 0.0048672465014791,
+        "therapeutic_state_gain": 0.0115125339034915
+      },
+      "safe_donor_fraction": 1.0,
+      "model_freeze_sha256": "fe7b57d98daeb8f673d422f011702c2ad953194de939fb4d4339e54f2121f4bf",
+      "design_ref": "reports/generated_therapeutics_frozen.json",
+      "prospective_validation_ref": "reports/prospective_therapeutics_validation.csv",
+      "schedule_ref": "reports/generated_therapeutic_schedules.csv",
+      "evidence_ids": [
+        "EV-v080-FREEZE-001",
+        "EV-v080-STATE-001",
+        "EV-v080-PROPERTY-001",
+        "EV-v080-TRUTH-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:20:58.716462Z",
+      "therapy_id": "THER-GEN-00450",
+      "status": "simulated",
+      "parent_car_fc_id": "CARFC-GEN-00607",
+      "metabolic_program_id": "CLOCK-GEN-00491",
+      "components": [
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.716421Z",
+          "component_id": "TC-00450-41",
+          "modality": "protein",
+          "variant_id": "PEP-cyclic",
+          "target_axis": "PERK_ATF4_CHOP",
+          "direction": "inhibit",
+          "strength": 0.5718394050007771,
+          "start_h": 24.0,
+          "duration_h": 18.0,
+          "schedule_type": "pulsed",
+          "period_h": 24.0,
+          "pulse_width_h": 6.0,
+          "phase_h": 9.0
+        },
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.716428Z",
+          "component_id": "TC-00121-1",
+          "modality": "protein",
+          "variant_id": "PROT-domain",
+          "target_axis": "IRE1A_XBP1",
+          "direction": "activate",
+          "strength": 0.794620605817689,
+          "start_h": 36.0,
+          "duration_h": 18.0,
+          "schedule_type": "pulsed",
+          "period_h": 12.0,
+          "pulse_width_h": 9.0,
+          "phase_h": 3.0
+        }
+      ],
+      "quality": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T17:20:58.716453Z",
+        "aggregate_property_score": 0.7436538132415974,
+        "aggregate_manufacturability": 0.67,
+        "synthesizability_score": 1.0,
+        "protein_manufacturability_score": 0.67,
+        "regulatory_manufacturability_score": 1.0,
+        "schedule_feasibility_score": 0.871,
+        "filter_passed": true,
+        "biological_molecular_prediction": false
+      },
+      "selection_objective": "whole_cell_state",
+      "predicted_cell_state": {
+        "expansion": 0.7444387416572175,
+        "lineage_fidelity": 0.7685860906012459,
+        "differentiated_function": 0.8659197199469313,
+        "antigen_routing_score": 0.6956820452360857,
+        "resilience": 0.8204310549895948,
+        "manufacturing_fitness": 0.700800179306914,
+        "inflammatory_liability": 0.32619202203197756,
+        "off_target_liability": 0.18733046022367672,
+        "therapeutic_state_score": 0.7671807104639295
+      },
+      "prospective_cell_state": {
+        "antigen_routing_score": 0.7041675581846318,
+        "inflammatory_liability": 0.3356507372960394,
+        "off_target_liability": 0.1936513623845307
+      },
+      "prospective_state_gains": {
+        "expansion_gain": 0.0350969174857873,
+        "lineage_gain": 0.0173162050362541,
+        "function_gain": 0.046207098327495,
+        "routing_gain": 0.0145525179777474,
+        "resilience_gain": 0.0583975025897715,
+        "manufacturing_gain": 0.0167385668175179,
+        "therapeutic_state_gain": 0.0314215688353274
+      },
+      "safe_donor_fraction": 1.0,
+      "model_freeze_sha256": "fe7b57d98daeb8f673d422f011702c2ad953194de939fb4d4339e54f2121f4bf",
+      "design_ref": "reports/generated_therapeutics_frozen.json",
+      "prospective_validation_ref": "reports/prospective_therapeutics_validation.csv",
+      "schedule_ref": "reports/generated_therapeutic_schedules.csv",
+      "evidence_ids": [
+        "EV-v080-FREEZE-001",
+        "EV-v080-STATE-001",
+        "EV-v080-PROPERTY-001",
+        "EV-v080-TRUTH-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:20:58.716834Z",
+      "therapy_id": "THER-GEN-00500",
+      "status": "simulated",
+      "parent_car_fc_id": "CARFC-GEN-00607",
+      "metabolic_program_id": "CLOCK-GEN-00491",
+      "components": [
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.716794Z",
+          "component_id": "TC-00030-0",
+          "modality": "regulatory_element",
+          "variant_id": "REG-clock-gated",
+          "target_axis": "IRE1A_XBP1",
+          "direction": "activate",
+          "strength": 0.9693746895947839,
+          "start_h": 36.0,
+          "duration_h": 36.0,
+          "schedule_type": "pulsed",
+          "period_h": 24.0,
+          "pulse_width_h": 6.0,
+          "phase_h": 3.0
+        }
+      ],
+      "quality": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T17:20:58.716824Z",
+        "aggregate_property_score": 0.7544940822452894,
+        "aggregate_manufacturability": 0.66,
+        "synthesizability_score": 1.0,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_manufacturability_score": 0.66,
+        "schedule_feasibility_score": 0.88,
+        "filter_passed": true,
+        "biological_molecular_prediction": false
+      },
+      "selection_objective": "whole_cell_state",
+      "predicted_cell_state": {
+        "expansion": 0.7309345895249497,
+        "lineage_fidelity": 0.7745917253804985,
+        "differentiated_function": 0.881108806811644,
+        "antigen_routing_score": 0.7044913741079736,
+        "resilience": 0.8187323468714433,
+        "manufacturing_fitness": 0.6979273253028647,
+        "inflammatory_liability": 0.3287781732544128,
+        "off_target_liability": 0.19179570431239357,
+        "therapeutic_state_score": 0.769747260061199
+      },
+      "prospective_cell_state": {
+        "antigen_routing_score": 0.701734297473709,
+        "inflammatory_liability": 0.3340952351626947,
+        "off_target_liability": 0.1912068192191981
+      },
+      "prospective_state_gains": {
+        "expansion_gain": 0.0169192190959078,
+        "lineage_gain": 0.0120347817528962,
+        "function_gain": 0.035917661061793,
+        "routing_gain": 0.0121192572668246,
+        "resilience_gain": 0.043655812010734,
+        "manufacturing_gain": 0.0087064206818479,
+        "therapeutic_state_gain": 0.0219275114104083
+      },
+      "safe_donor_fraction": 1.0,
+      "model_freeze_sha256": "fe7b57d98daeb8f673d422f011702c2ad953194de939fb4d4339e54f2121f4bf",
+      "design_ref": "reports/generated_therapeutics_frozen.json",
+      "prospective_validation_ref": "reports/prospective_therapeutics_validation.csv",
+      "schedule_ref": "reports/generated_therapeutic_schedules.csv",
+      "evidence_ids": [
+        "EV-v080-FREEZE-001",
+        "EV-v080-STATE-001",
+        "EV-v080-PROPERTY-001",
+        "EV-v080-TRUTH-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:20:58.717186Z",
+      "therapy_id": "THER-GEN-00520",
+      "status": "simulated",
+      "parent_car_fc_id": "CARFC-GEN-00607",
+      "metabolic_program_id": "CLOCK-GEN-00467",
+      "components": [
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.717036Z",
+          "component_id": "TC-00030-0",
+          "modality": "regulatory_element",
+          "variant_id": "REG-clock-gated",
+          "target_axis": "IRE1A_XBP1",
+          "direction": "activate",
+          "strength": 1.08,
+          "start_h": 12.0,
+          "duration_h": 36.0,
+          "schedule_type": "sinusoidal",
+          "period_h": 24.0,
+          "pulse_width_h": null,
+          "phase_h": 6.0
+        },
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.717042Z",
+          "component_id": "TC-00030-1",
+          "modality": "regulatory_element",
+          "variant_id": "REG-GMP-state",
+          "target_axis": "MITO_QC",
+          "direction": "inhibit",
+          "strength": 0.7589084682001905,
+          "start_h": 36.0,
+          "duration_h": 72.0,
+          "schedule_type": "sinusoidal",
+          "period_h": 12.0,
+          "pulse_width_h": null,
+          "phase_h": 3.0
+        }
+      ],
+      "quality": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T17:20:58.717173Z",
+        "aggregate_property_score": 0.7538390477894007,
+        "aggregate_manufacturability": 0.66,
+        "synthesizability_score": 1.0,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_manufacturability_score": 0.66,
+        "schedule_feasibility_score": 0.862,
+        "filter_passed": true,
+        "biological_molecular_prediction": false
+      },
+      "selection_objective": "whole_cell_state",
+      "predicted_cell_state": {
+        "expansion": 0.733998243063044,
+        "lineage_fidelity": 0.7725568478358023,
+        "differentiated_function": 0.8753850847204449,
+        "antigen_routing_score": 0.7020652162688971,
+        "resilience": 0.8177917385605148,
+        "manufacturing_fitness": 0.6999450081724596,
+        "inflammatory_liability": 0.3286045676271097,
+        "off_target_liability": 0.19159620384076462,
+        "therapeutic_state_score": 0.7683870594470892
+      },
+      "prospective_cell_state": {
+        "antigen_routing_score": 0.703646015949882,
+        "inflammatory_liability": 0.3385257557911267,
+        "off_target_liability": 0.1967530183096693
+      },
+      "prospective_state_gains": {
+        "expansion_gain": 0.0105254714094991,
+        "lineage_gain": 0.0085150685894904,
+        "function_gain": 0.0184692801921996,
+        "routing_gain": 0.0079754708511027,
+        "resilience_gain": 0.0214428761300102,
+        "manufacturing_gain": 0.0011227333412519,
+        "therapeutic_state_gain": 0.0095260131049212
+      },
+      "safe_donor_fraction": 1.0,
+      "model_freeze_sha256": "fe7b57d98daeb8f673d422f011702c2ad953194de939fb4d4339e54f2121f4bf",
+      "design_ref": "reports/generated_therapeutics_frozen.json",
+      "prospective_validation_ref": "reports/prospective_therapeutics_validation.csv",
+      "schedule_ref": "reports/generated_therapeutic_schedules.csv",
+      "evidence_ids": [
+        "EV-v080-FREEZE-001",
+        "EV-v080-STATE-001",
+        "EV-v080-PROPERTY-001",
+        "EV-v080-TRUTH-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:20:58.717693Z",
+      "therapy_id": "THER-GEN-00428",
+      "status": "simulated",
+      "parent_car_fc_id": "CARFC-GEN-00607",
+      "metabolic_program_id": "CLOCK-GEN-00467",
+      "components": [
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.717468Z",
+          "component_id": "TC-00053-0",
+          "modality": "regulatory_element",
+          "variant_id": "REG-constitutive",
+          "target_axis": "MTOR",
+          "direction": "inhibit",
+          "strength": 0.8840333324116441,
+          "start_h": 24.0,
+          "duration_h": 18.0,
+          "schedule_type": "sinusoidal",
+          "period_h": 24.0,
+          "pulse_width_h": null,
+          "phase_h": 12.0
+        }
+      ],
+      "quality": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T17:20:58.717676Z",
+        "aggregate_property_score": 0.6659572813958086,
+        "aggregate_manufacturability": 0.88,
+        "synthesizability_score": 1.0,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_manufacturability_score": 0.9,
+        "schedule_feasibility_score": 0.88,
+        "filter_passed": true,
+        "biological_molecular_prediction": false
+      },
+      "selection_objective": "whole_cell_state",
+      "predicted_cell_state": {
+        "expansion": 0.7329503142730859,
+        "lineage_fidelity": 0.772144095016024,
+        "differentiated_function": 0.8756328023617291,
+        "antigen_routing_score": 0.7019794385024002,
+        "resilience": 0.8181614726721135,
+        "manufacturing_fitness": 0.6995084480486601,
+        "inflammatory_liability": 0.3274571447215886,
+        "off_target_liability": 0.19125143808234088,
+        "therapeutic_state_score": 0.7684245715946654
+      },
+      "prospective_cell_state": {
+        "antigen_routing_score": 0.6986361848209035,
+        "inflammatory_liability": 0.3234966448679566,
+        "off_target_liability": 0.1877473813726447
+      },
+      "prospective_state_gains": {
+        "expansion_gain": 0.0184860213718849,
+        "lineage_gain": 0.0067262006749565,
+        "function_gain": 0.0182005906487875,
+        "routing_gain": 0.0029656397221241,
+        "resilience_gain": 0.0178019149303977,
+        "manufacturing_gain": 0.0138211219056646,
+        "therapeutic_state_gain": 0.0136445485150258
+      },
+      "safe_donor_fraction": 1.0,
+      "model_freeze_sha256": "fe7b57d98daeb8f673d422f011702c2ad953194de939fb4d4339e54f2121f4bf",
+      "design_ref": "reports/generated_therapeutics_frozen.json",
+      "prospective_validation_ref": "reports/prospective_therapeutics_validation.csv",
+      "schedule_ref": "reports/generated_therapeutic_schedules.csv",
+      "evidence_ids": [
+        "EV-v080-FREEZE-001",
+        "EV-v080-STATE-001",
+        "EV-v080-PROPERTY-001",
+        "EV-v080-TRUTH-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:20:58.718046Z",
+      "therapy_id": "THER-GEN-00623",
+      "status": "simulated",
+      "parent_car_fc_id": "CARFC-GEN-00607",
+      "metabolic_program_id": "CLOCK-GEN-00467",
+      "components": [
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.718008Z",
+          "component_id": "TC-00053-0",
+          "modality": "regulatory_element",
+          "variant_id": "REG-constitutive",
+          "target_axis": "MTOR",
+          "direction": "inhibit",
+          "strength": 0.9605189612748666,
+          "start_h": 24.0,
+          "duration_h": 18.0,
+          "schedule_type": "sinusoidal",
+          "period_h": 24.0,
+          "pulse_width_h": null,
+          "phase_h": 12.0
+        }
+      ],
+      "quality": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T17:20:58.718036Z",
+        "aggregate_property_score": 0.6659572813958086,
+        "aggregate_manufacturability": 0.88,
+        "synthesizability_score": 1.0,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_manufacturability_score": 0.9,
+        "schedule_feasibility_score": 0.88,
+        "filter_passed": true,
+        "biological_molecular_prediction": false
+      },
+      "selection_objective": "whole_cell_state",
+      "predicted_cell_state": {
+        "expansion": 0.7329503142730859,
+        "lineage_fidelity": 0.772144095016024,
+        "differentiated_function": 0.8756328023617291,
+        "antigen_routing_score": 0.7019794385024002,
+        "resilience": 0.8181614726721135,
+        "manufacturing_fitness": 0.6995084480486601,
+        "inflammatory_liability": 0.3274571447215886,
+        "off_target_liability": 0.19125143808234088,
+        "therapeutic_state_score": 0.7684245715946654
+      },
+      "prospective_cell_state": {
+        "antigen_routing_score": 0.6984116391935519,
+        "inflammatory_liability": 0.3228346578208849,
+        "off_target_liability": 0.1872354980270938
+      },
+      "prospective_state_gains": {
+        "expansion_gain": 0.0182241992946206,
+        "lineage_gain": 0.006634562947914,
+        "function_gain": 0.0201882185683928,
+        "routing_gain": 0.0027410940947725,
+        "resilience_gain": 0.0184000004817885,
+        "manufacturing_gain": 0.0140869377062828,
+        "therapeutic_state_gain": 0.0142484184047142
+      },
+      "safe_donor_fraction": 1.0,
+      "model_freeze_sha256": "fe7b57d98daeb8f673d422f011702c2ad953194de939fb4d4339e54f2121f4bf",
+      "design_ref": "reports/generated_therapeutics_frozen.json",
+      "prospective_validation_ref": "reports/prospective_therapeutics_validation.csv",
+      "schedule_ref": "reports/generated_therapeutic_schedules.csv",
+      "evidence_ids": [
+        "EV-v080-FREEZE-001",
+        "EV-v080-STATE-001",
+        "EV-v080-PROPERTY-001",
+        "EV-v080-TRUTH-001"
+      ]
+    },
+    {
+      "schema_version": "0.5.0",
+      "created_at": "2026-08-12T17:20:58.719014Z",
+      "therapy_id": "THER-GEN-00535",
+      "status": "simulated",
+      "parent_car_fc_id": "CARFC-GEN-00607",
+      "metabolic_program_id": "CLOCK-GEN-00467",
+      "components": [
+        {
+          "schema_version": "0.5.0",
+          "created_at": "2026-08-12T17:20:58.718654Z",
+          "component_id": "TC-00053-0",
+          "modality": "regulatory_element",
+          "variant_id": "REG-constitutive",
+          "target_axis": "MTOR",
+          "direction": "inhibit",
+          "strength": 0.9655442553608735,
+          "start_h": 24.0,
+          "duration_h": 18.0,
+          "schedule_type": "sinusoidal",
+          "period_h": 24.0,
+          "pulse_width_h": null,
+          "phase_h": 12.0
+        }
+      ],
+      "quality": {
+        "schema_version": "0.5.0",
+        "created_at": "2026-08-12T17:20:58.718999Z",
+        "aggregate_property_score": 0.6659572813958086,
+        "aggregate_manufacturability": 0.88,
+        "synthesizability_score": 1.0,
+        "protein_manufacturability_score": 1.0,
+        "regulatory_manufacturability_score": 0.9,
+        "schedule_feasibility_score": 0.88,
+        "filter_passed": true,
+        "biological_molecular_prediction": false
+      },
+      "selection_objective": "whole_cell_state",
+      "predicted_cell_state": {
+        "expansion": 0.7329503142730859,
+        "lineage_fidelity": 0.772144095016024,
+        "differentiated_function": 0.8756328023617291,
+        "antigen_routing_score": 0.7019794385024002,
+        "resilience": 0.8181614726721135,
+        "manufacturing_fitness": 0.6995084480486601,
+        "inflammatory_liability": 0.3274571447215886,
+        "off_target_liability": 0.19125143808234088,
+        "therapeutic_state_score": 0.7684245715946654
+      },
+      "prospective_cell_state": {
+        "antigen_routing_score": 0.6986634755052026,
+        "inflammatory_liability": 0.3234180199346901,
+        "off_target_liability": 0.1877242462748562
+      },
+      "prospective_state_gains": {
+        "expansion_gain": 0.0192733549880194,
+        "lineage_gain": 0.0070017674406035,
+        "function_gain": 0.01999890320076,
+        "routing_gain": 0.0029929304064232,
+        "resilience_gain": 0.018919157296463,
+        "manufacturing_gain": 0.0143176740683603,
+        "therapeutic_state_gain": 0.0144714335394364
+      },
+      "safe_donor_fraction": 1.0,
+      "model_freeze_sha256": "fe7b57d98daeb8f673d422f011702c2ad953194de939fb4d4339e54f2121f4bf",
+      "design_ref": "reports/generated_therapeutics_frozen.json",
+      "prospective_validation_ref": "reports/prospective_therapeutics_validation.csv",
+      "schedule_ref": "reports/generated_therapeutic_schedules.csv",
+      "evidence_ids": [
+        "EV-v080-FREEZE-001",
+        "EV-v080-STATE-001",
+        "EV-v080-PROPERTY-001",
+        "EV-v080-TRUTH-001"
+      ]
+    }
+  ],
+  "prospective_experiment": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:20:58.719239Z",
+    "experiment_id": null,
+    "preregistration_ref": null,
+    "model_freeze_ref": null,
+    "status": "not_planned",
+    "outcomes_ref": null
+  },
+  "safety": {
+    "schema_version": "0.5.0",
+    "created_at": "2026-08-12T17:20:58.719219Z",
+    "persistence_strategy": {
+      "parent_module": "v0.7.0 persistence_program"
+    },
+    "elimination_switch": null,
+    "genomic_stability_constraints": [],
+    "off_target_constraints": [
+      "prospective synthetic off-target liability <= 0.27"
+    ]
+  },
+  "evidence_ids": [
+    "EV-v080-FREEZE-001",
+    "EV-v080-STATE-001",
+    "EV-v080-PROPERTY-001",
+    "EV-v080-TRUTH-001"
+  ],
+  "tags": [
+    "synthetic-demo",
+    "v0.8.0",
+    "generative-therapeutics"
+  ]
+}

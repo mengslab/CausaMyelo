@@ -1,0 +1,654 @@
+{
+  "release": "0.5.0",
+  "dataset_id": "causamyelo_demo_v0.5.0",
+  "surrogate_artifact": "models/artifacts/v050_program_surrogate.joblib",
+  "prospective_donors": [
+    "D15",
+    "D03",
+    "D22",
+    "D13",
+    "D08",
+    "D17"
+  ],
+  "selected_programs": [
+    {
+      "program": {
+        "program_id": "GEN-00491",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "GEN-00328",
+        "components": [
+          {
+            "component_id": "XBP1a-2",
+            "action": "XBP1a",
+            "dose": 0.592419480547342,
+            "start_h": 0.0,
+            "duration_h": 60.0,
+            "schedule_type": "continuous",
+            "period_h": 24.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 6.0,
+            "domain": "upr",
+            "target": "XBP1",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "MTORi-3",
+            "action": "MTORi",
+            "dose": 0.6837330755816411,
+            "start_h": 12.0,
+            "duration_h": 36.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0,
+            "domain": "metabolic",
+            "target": "MTOR",
+            "direction": -1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "NRF2a-1",
+            "action": "NRF2a",
+            "dose": 0.46182024847819586,
+            "start_h": 18.0,
+            "duration_h": 54.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 0.0,
+            "domain": "redox",
+            "target": "NRF2",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "IL3-4",
+            "action": "IL3",
+            "dose": 0.3344480447269835,
+            "start_h": 36.0,
+            "duration_h": 36.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 24.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "cytokine",
+            "target": "CYTOKINE_IL3",
+            "direction": 1.0,
+            "modality": "cytokine"
+          }
+        ]
+      },
+      "predicted": {
+        "expansion_gain": 2.5212407608682943,
+        "lineage_fidelity_gain": 0.03963005600520612,
+        "functional_fitness_gain": 0.11263427153569906
+      },
+      "score": 3.999435456055413
+    },
+    {
+      "program": {
+        "program_id": "GEN-00483",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "GEN-00337",
+        "components": [
+          {
+            "component_id": "NRF2a-2",
+            "action": "NRF2a",
+            "dose": 0.7066327416121956,
+            "start_h": 0.0,
+            "duration_h": 60.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 24.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 1.5,
+            "domain": "redox",
+            "target": "NRF2",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "MUT-2",
+            "action": "XBP1a",
+            "dose": 0.5027013674604932,
+            "start_h": 0.0,
+            "duration_h": 48.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "upr",
+            "target": "XBP1",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "IL3-3",
+            "action": "IL3",
+            "dose": 0.33997518252441433,
+            "start_h": 12.0,
+            "duration_h": 36.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "cytokine",
+            "target": "CYTOKINE_IL3",
+            "direction": 1.0,
+            "modality": "cytokine"
+          },
+          {
+            "component_id": "MTORi-1",
+            "action": "MTORi",
+            "dose": 0.5447796665913667,
+            "start_h": 12.0,
+            "duration_h": 24.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0,
+            "domain": "metabolic",
+            "target": "MTOR",
+            "direction": -1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "XBP1a-4",
+            "action": "XBP1a",
+            "dose": 0.4919941688900715,
+            "start_h": 12.0,
+            "duration_h": 60.0,
+            "schedule_type": "continuous",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "upr",
+            "target": "XBP1",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          }
+        ]
+      },
+      "predicted": {
+        "expansion_gain": 2.519810160397411,
+        "lineage_fidelity_gain": 0.03954105950882938,
+        "functional_fitness_gain": 0.11173772693031164
+      },
+      "score": 3.9913744902187736
+    },
+    {
+      "program": {
+        "program_id": "GEN-00467",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "GEN-00337",
+        "components": [
+          {
+            "component_id": "NRF2a-2",
+            "action": "NRF2a",
+            "dose": 0.7066327416121956,
+            "start_h": 0.0,
+            "duration_h": 60.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 24.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 1.5,
+            "domain": "redox",
+            "target": "NRF2",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "MUT-2",
+            "action": "XBP1a",
+            "dose": 0.5027013674604932,
+            "start_h": 0.0,
+            "duration_h": 48.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "upr",
+            "target": "XBP1",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "IL3-3",
+            "action": "IL3",
+            "dose": 0.33997518252441433,
+            "start_h": 12.0,
+            "duration_h": 36.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "cytokine",
+            "target": "CYTOKINE_IL3",
+            "direction": 1.0,
+            "modality": "cytokine"
+          },
+          {
+            "component_id": "XBP1a-4",
+            "action": "XBP1a",
+            "dose": 0.4919941688900715,
+            "start_h": 12.0,
+            "duration_h": 60.0,
+            "schedule_type": "continuous",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "upr",
+            "target": "XBP1",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "MTORi-1",
+            "action": "MTORi",
+            "dose": 0.5447796665913667,
+            "start_h": 18.0,
+            "duration_h": 24.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0,
+            "domain": "metabolic",
+            "target": "MTOR",
+            "direction": -1.0,
+            "modality": "pharmacology"
+          }
+        ]
+      },
+      "predicted": {
+        "expansion_gain": 2.519810160397411,
+        "lineage_fidelity_gain": 0.03954105950882938,
+        "functional_fitness_gain": 0.11173772693031164
+      },
+      "score": 3.9913744902187736
+    },
+    {
+      "program": {
+        "program_id": "GEN-00496",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "GEN-00385",
+        "components": [
+          {
+            "component_id": "MUT-1",
+            "action": "NRF2a",
+            "dose": 0.4138256443847346,
+            "start_h": 0.0,
+            "duration_h": 24.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0,
+            "domain": "redox",
+            "target": "NRF2",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "XBP1a-3",
+            "action": "XBP1a",
+            "dose": 0.6983821354969203,
+            "start_h": 0.0,
+            "duration_h": 60.0,
+            "schedule_type": "continuous",
+            "period_h": 24.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "upr",
+            "target": "XBP1",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "NRF2a-4",
+            "action": "NRF2a",
+            "dose": 0.6042944414560385,
+            "start_h": 6.0,
+            "duration_h": 24.0,
+            "schedule_type": "continuous",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "redox",
+            "target": "NRF2",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "MTORi-2",
+            "action": "MTORi",
+            "dose": 0.48111229738229006,
+            "start_h": 12.0,
+            "duration_h": 36.0,
+            "schedule_type": "continuous",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0,
+            "domain": "metabolic",
+            "target": "MTOR",
+            "direction": -1.0,
+            "modality": "pharmacology"
+          }
+        ]
+      },
+      "predicted": {
+        "expansion_gain": 2.4753883119208386,
+        "lineage_fidelity_gain": 0.03910582950690133,
+        "functional_fitness_gain": 0.10971249485248824
+      },
+      "score": 3.936403762259408
+    },
+    {
+      "program": {
+        "program_id": "GEN-00385",
+        "origin": "generated",
+        "generation": 3,
+        "parent_id": "GEN-00275",
+        "components": [
+          {
+            "component_id": "MUT-1",
+            "action": "NRF2a",
+            "dose": 0.4138256443847346,
+            "start_h": 0.0,
+            "duration_h": 24.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0,
+            "domain": "redox",
+            "target": "NRF2",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "XBP1a-3",
+            "action": "XBP1a",
+            "dose": 0.6726054421592254,
+            "start_h": 0.0,
+            "duration_h": 60.0,
+            "schedule_type": "continuous",
+            "period_h": 24.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "upr",
+            "target": "XBP1",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "NRF2a-4",
+            "action": "NRF2a",
+            "dose": 0.6042944414560385,
+            "start_h": 6.0,
+            "duration_h": 24.0,
+            "schedule_type": "continuous",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "redox",
+            "target": "NRF2",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "MTORi-2",
+            "action": "MTORi",
+            "dose": 0.48111229738229006,
+            "start_h": 12.0,
+            "duration_h": 36.0,
+            "schedule_type": "continuous",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0,
+            "domain": "metabolic",
+            "target": "MTOR",
+            "direction": -1.0,
+            "modality": "pharmacology"
+          }
+        ]
+      },
+      "predicted": {
+        "expansion_gain": 2.4587314031842245,
+        "lineage_fidelity_gain": 0.038937972859662696,
+        "functional_fitness_gain": 0.10934808514443824
+      },
+      "score": 3.9163930641440734
+    },
+    {
+      "program": {
+        "program_id": "GEN-00471",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "GEN-00385",
+        "components": [
+          {
+            "component_id": "MUT-1",
+            "action": "NRF2a",
+            "dose": 0.4138256443847346,
+            "start_h": 0.0,
+            "duration_h": 24.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0,
+            "domain": "redox",
+            "target": "NRF2",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "XBP1a-3",
+            "action": "XBP1a",
+            "dose": 0.6726054421592254,
+            "start_h": 0.0,
+            "duration_h": 60.0,
+            "schedule_type": "continuous",
+            "period_h": 24.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 1.5,
+            "domain": "upr",
+            "target": "XBP1",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "NRF2a-4",
+            "action": "NRF2a",
+            "dose": 0.6042944414560385,
+            "start_h": 6.0,
+            "duration_h": 24.0,
+            "schedule_type": "continuous",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "redox",
+            "target": "NRF2",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "MTORi-2",
+            "action": "MTORi",
+            "dose": 0.48111229738229006,
+            "start_h": 12.0,
+            "duration_h": 36.0,
+            "schedule_type": "continuous",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0,
+            "domain": "metabolic",
+            "target": "MTOR",
+            "direction": -1.0,
+            "modality": "pharmacology"
+          }
+        ]
+      },
+      "predicted": {
+        "expansion_gain": 2.4587314031842245,
+        "lineage_fidelity_gain": 0.038937972859662696,
+        "functional_fitness_gain": 0.10934808514443824
+      },
+      "score": 3.9163930641440734
+    },
+    {
+      "program": {
+        "program_id": "GEN-00328",
+        "origin": "generated",
+        "generation": 3,
+        "parent_id": "GEN-00243",
+        "components": [
+          {
+            "component_id": "XBP1a-2",
+            "action": "XBP1a",
+            "dose": 0.5376102018073213,
+            "start_h": 0.0,
+            "duration_h": 60.0,
+            "schedule_type": "continuous",
+            "period_h": 24.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 6.0,
+            "domain": "upr",
+            "target": "XBP1",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "MTORi-3",
+            "action": "MTORi",
+            "dose": 0.6837330755816411,
+            "start_h": 12.0,
+            "duration_h": 36.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0,
+            "domain": "metabolic",
+            "target": "MTOR",
+            "direction": -1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "NRF2a-1",
+            "action": "NRF2a",
+            "dose": 0.46182024847819586,
+            "start_h": 18.0,
+            "duration_h": 54.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 0.0,
+            "domain": "redox",
+            "target": "NRF2",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "IL3-4",
+            "action": "IL3",
+            "dose": 0.3344480447269835,
+            "start_h": 36.0,
+            "duration_h": 36.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 24.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "cytokine",
+            "target": "CYTOKINE_IL3",
+            "direction": 1.0,
+            "modality": "cytokine"
+          }
+        ]
+      },
+      "predicted": {
+        "expansion_gain": 2.4323342834809334,
+        "lineage_fidelity_gain": 0.038851862818722833,
+        "functional_fitness_gain": 0.11106740602984282
+      },
+      "score": 3.900445893480041
+    },
+    {
+      "program": {
+        "program_id": "GEN-00461",
+        "origin": "generated",
+        "generation": 4,
+        "parent_id": "GEN-00328",
+        "components": [
+          {
+            "component_id": "XBP1a-2",
+            "action": "XBP1a",
+            "dose": 0.5376102018073213,
+            "start_h": 0.0,
+            "duration_h": 60.0,
+            "schedule_type": "continuous",
+            "period_h": 24.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 6.0,
+            "domain": "upr",
+            "target": "XBP1",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "MTORi-3",
+            "action": "MTORi",
+            "dose": 0.5514789825920823,
+            "start_h": 12.0,
+            "duration_h": 36.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 6.0,
+            "phase_h": 3.0,
+            "domain": "metabolic",
+            "target": "MTOR",
+            "direction": -1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "NRF2a-1",
+            "action": "NRF2a",
+            "dose": 0.46182024847819586,
+            "start_h": 18.0,
+            "duration_h": 54.0,
+            "schedule_type": "pulsed",
+            "period_h": 12.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 0.0,
+            "domain": "redox",
+            "target": "NRF2",
+            "direction": 1.0,
+            "modality": "pharmacology"
+          },
+          {
+            "component_id": "IL3-4",
+            "action": "IL3",
+            "dose": 0.3344480447269835,
+            "start_h": 36.0,
+            "duration_h": 36.0,
+            "schedule_type": "sinusoidal",
+            "period_h": 24.0,
+            "pulse_width_h": 3.0,
+            "phase_h": 6.0,
+            "domain": "cytokine",
+            "target": "CYTOKINE_IL3",
+            "direction": 1.0,
+            "modality": "cytokine"
+          }
+        ]
+      },
+      "predicted": {
+        "expansion_gain": 2.412788862054122,
+        "lineage_fidelity_gain": 0.03878774843485753,
+        "functional_fitness_gain": 0.11083333757710757
+      },
+      "score": 3.88526780300779
+    }
+  ],
+  "freeze_sha256": "d95b81f3fb61034656b7700e63ab22d9fc7161f6213e3a7ad7dacfd6d82ae589"
+}

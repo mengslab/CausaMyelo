@@ -1,0 +1,268 @@
+{
+  "release": "0.3.0",
+  "dataset_id": "causamyelo_demo_v0.3.0",
+  "synthetic_demo": true,
+  "prediction_task": "Irregular-time latent GMP state dynamics with lineage history and baseline-derived donor latents; predict held-out donor trajectories and counterfactual temporal interventions.",
+  "split_provenance": {
+    "seed": 31,
+    "train_donors": [
+      "D07",
+      "D11",
+      "D17",
+      "D15",
+      "D19",
+      "D16",
+      "D04",
+      "D06",
+      "D02",
+      "D00",
+      "D12",
+      "D01"
+    ],
+    "calibration_donors": [
+      "D03",
+      "D09",
+      "D10",
+      "D05"
+    ],
+    "test_donors": [
+      "D13",
+      "D18",
+      "D08",
+      "D14"
+    ],
+    "heldout_intervention": "MPOi_XBP1_phase_pulsed"
+  },
+  "latent_state": {
+    "state_dimension": 30,
+    "latent_dimension": 16,
+    "state_columns": [
+      "mpo_activity",
+      "ros",
+      "redox_balance",
+      "ire1a",
+      "xbp1s",
+      "perk",
+      "atf4",
+      "chop",
+      "atf6",
+      "nrf2",
+      "ampk",
+      "mtor",
+      "mito_potential",
+      "ocr_reserve",
+      "lipid_stress",
+      "phospholipid_balance",
+      "adaptive_upr",
+      "terminal_upr",
+      "mitochondrial_state",
+      "clock_coherence",
+      "resilience_index",
+      "expansion_fold",
+      "differentiation_score",
+      "lineage_fidelity",
+      "colony_capacity",
+      "clone_entropy",
+      "effective_clone_count",
+      "top_clone_fraction",
+      "lineage_mono_bias",
+      "lineage_gran_bias"
+    ],
+    "donor_latent_dimension": 5,
+    "donor_latent_columns": [
+      "donor_z0",
+      "donor_z1",
+      "donor_z2",
+      "donor_z3",
+      "donor_z4"
+    ],
+    "explained_variance": 0.9814976795445067
+  },
+  "metrics": {
+    "heldout_one_step": {
+      "expansion_fold": {
+        "r2": 0.9934308335729007,
+        "mae": 0.017398092521695874,
+        "n": 408
+      },
+      "differentiation_score": {
+        "r2": 0.9738852628025999,
+        "mae": 0.009699298342292394,
+        "n": 408
+      },
+      "resilience_index": {
+        "r2": 0.8899694973363331,
+        "mae": 0.0294606217673994,
+        "n": 408
+      },
+      "lineage_fidelity": {
+        "r2": 0.5253876665200848,
+        "mae": 0.020563375880728565,
+        "n": 408
+      }
+    },
+    "static_endpoint_baseline": {
+      "expansion_fold": {
+        "r2": 0.9770465919277185,
+        "mae": 0.03295405125506391,
+        "n": 408
+      },
+      "differentiation_score": {
+        "r2": 0.9444107560602242,
+        "mae": 0.015128339679113161,
+        "n": 408
+      }
+    },
+    "heldout_multistep_rollout": {
+      "expansion_fold": {
+        "r2": 0.833491603290122,
+        "mae": 0.08504042350013138,
+        "n": 428
+      },
+      "differentiation_score": {
+        "r2": 0.8012829882400344,
+        "mae": 0.027926436230228918,
+        "n": 428
+      },
+      "resilience_index": {
+        "r2": 0.7918548844007862,
+        "mae": 0.039903928079035436,
+        "n": 428
+      },
+      "lineage_fidelity": {
+        "r2": 0.4752932949158132,
+        "mae": 0.0222517629541035,
+        "n": 428
+      }
+    },
+    "heldout_donor_response_effect_diagnostic": {
+      "expansion_response": {
+        "r2": 0.06385949357989729,
+        "mae": 0.17328099045593762,
+        "n": 16
+      },
+      "differentiation_response": {
+        "r2": 0.28396657835549566,
+        "mae": 0.07850559855825293,
+        "n": 16
+      }
+    },
+    "heldout_donor_response_profile": {
+      "expansion_profile_mean_correlation": 0.8779872717022486,
+      "differentiation_profile_mean_correlation": 0.5551226384949576,
+      "expansion_profile_mean_mae": 0.17707090446070933,
+      "differentiation_profile_mean_mae": 0.043368893800647665,
+      "n_donors": 4
+    },
+    "unseen_intervention_one_step": {
+      "expansion_fold": {
+        "r2": 0.9911900018872385,
+        "mae": 0.031899758125946864,
+        "n": 84
+      },
+      "differentiation_score": {
+        "r2": 0.9538096543063154,
+        "mae": 0.01022788553876074,
+        "n": 84
+      },
+      "resilience_index": {
+        "r2": 0.8651733813173041,
+        "mae": 0.03459541631146488,
+        "n": 84
+      },
+      "lineage_fidelity": {
+        "r2": 0.11289062403925243,
+        "mae": 0.02514065541578419,
+        "n": 84
+      }
+    },
+    "unseen_intervention_rollout": {
+      "expansion_fold": {
+        "r2": 0.7409433245662154,
+        "mae": 0.15271171465622094,
+        "n": 88
+      },
+      "differentiation_score": {
+        "r2": 0.8452030082089054,
+        "mae": 0.022668231389511972,
+        "n": 88
+      },
+      "resilience_index": {
+        "r2": 0.5584089370148138,
+        "mae": 0.050475589162957905,
+        "n": 88
+      },
+      "lineage_fidelity": {
+        "r2": 0.45925293170676373,
+        "mae": 0.022383121849441055,
+        "n": 88
+      }
+    },
+    "resilience_window": {
+      "r2": 0.3302238805970149,
+      "mae": 4.625,
+      "n": 4
+    },
+    "uncertainty": {
+      "nominal_coverage": 0.9,
+      "empirical_coverage": {
+        "expansion_fold": 0.9509803921568627,
+        "differentiation_score": 0.9019607843137255,
+        "resilience_index": 0.9362745098039216,
+        "lineage_fidelity": 0.9215686274509803
+      },
+      "absolute_residual_quantiles": {
+        "expansion_fold": 0.04998662066168125,
+        "differentiation_score": 0.021269684113198628,
+        "resilience_index": 0.07402900115867966,
+        "lineage_fidelity": 0.04594099040977939
+      }
+    }
+  },
+  "thresholds": {
+    "one_step_r2": 0.72,
+    "rollout_r2": 0.62,
+    "donor_expansion_profile_correlation": 0.75,
+    "donor_differentiation_profile_correlation": 0.5,
+    "unseen_rollout_r2": 0.45,
+    "resilience_window_max_mae_h": 6.0,
+    "min_coverage": 0.8,
+    "max_coverage": 1.0
+  },
+  "gate_checks": {
+    "heldout_one_step_expansion": true,
+    "heldout_one_step_differentiation": true,
+    "heldout_rollout_expansion": true,
+    "heldout_rollout_differentiation": true,
+    "heldout_donor_expansion_response_profile": true,
+    "heldout_donor_differentiation_response_profile": true,
+    "unseen_intervention_expansion_rollout": true,
+    "unseen_intervention_differentiation_rollout": true,
+    "resilience_window_prediction": true,
+    "calibrated_uncertainty": true
+  },
+  "leakage_audit": {
+    "train_cal_overlap": [],
+    "train_test_overlap": [],
+    "cal_test_overlap": [],
+    "unseen_intervention_excluded_from_training": true,
+    "donor_id_used_as_model_feature": false,
+    "forward_only": true,
+    "passed": true
+  },
+  "exit_criterion_passed": true,
+  "model_artifacts": {
+    "dynamic_virtual_gmp": "models/artifacts/v030_dynamic_virtual_gmp.joblib",
+    "donor_latent_encoder": "models/artifacts/v030_donor_latent_encoder.joblib",
+    "conformal_intervals": "models/artifacts/v030_conformal_intervals.joblib"
+  },
+  "output_files": {
+    "one_step_predictions": "reports/heldout_next_state_predictions.csv",
+    "multistep_rollouts": "reports/heldout_multistep_rollouts.csv",
+    "donor_responses": "reports/heldout_donor_responses.csv",
+    "donor_response_profiles": "reports/heldout_donor_response_profiles.csv",
+    "counterfactual_rollouts": "reports/unseen_intervention_counterfactual_rollouts.csv",
+    "resilience_windows": "reports/unseen_intervention_resilience_windows.csv"
+  },
+  "interpretation": "Synthetic software-validation only. Passing the release gate does not constitute biological, clinical, or therapeutic validation."
+}

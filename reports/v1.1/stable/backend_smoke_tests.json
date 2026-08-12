@@ -1,0 +1,63 @@
+{
+  "release": "1.1.0",
+  "definition": "Real backend smoke means actual supplied upstream source/checkpoint discovery plus invocation of its upstream entrypoint where possible. It is not full neural inference unless explicitly stated.",
+  "full_inference_executed": false,
+  "backends": {
+    "na_mpnn": {
+      "archive_found": true,
+      "archive_path": "/mnt/data/NA-MPNN-main.zip",
+      "archive_sha256": "de517ae5338be0da280ae7f1b32ef255887c0c7b302cbd7f88dcc938d271aad4",
+      "source_root_name": "NA-MPNN-main",
+      "entrypoint": "inference/run.py",
+      "entrypoint_exists": true,
+      "checkpoints": [
+        {
+          "path": "models/design_model/s_19137.pt",
+          "exists": true,
+          "bytes": 27667482,
+          "sha256": "5fb12951a0ad3ee44b91f33b7dd19114e755b49eb577d9eb1be71b24b7e49e4c"
+        },
+        {
+          "path": "models/specificity_model/s_70114.pt",
+          "exists": true,
+          "bytes": 27667482,
+          "sha256": "dcce4199a4b1dd00c592c1a73f4eeb51642123e2c850fc71e11b7f49c3695965"
+        }
+      ],
+      "entrypoint_smoke": {
+        "returncode": 0,
+        "elapsed_s": 2.131,
+        "output_tail": "                        limit to only nucleic acid chains (default: 0)\n  --k_neighbors K_NEIGHBORS\n                        If None, use number of nearest neighbors based on the\n                        model, otherwise override number of nearest neighbors\n                        with provided value (default: None)\n  --catch_failed_inferences CATCH_FAILED_INFERENCES\n                        1 - catch exceptions raised during inference, saved\n                        failed inferences in separate folder, 0 - do not catch\n                        exceptions, do not save failed inferences (default: 0)\n  --output_pdbs OUTPUT_PDBS\n                        1 - to output pdbs, 0 - do not output pdbs (default:\n                        1)\n  --output_sequences OUTPUT_SEQUENCES\n                        1 - output sequences, 0 - do not output sequences\n                        (default: 1)\n  --output_specificity OUTPUT_SPECIFICITY\n                        1 - output specificity scores, 0 - do not output\n                        specificity scores (default: 0)\n  --load_residues_with_missing_atoms LOAD_RESIDUES_WITH_MISSING_ATOMS\n                        1 - load residues with missing atoms, 0 - do not load\n                        residues with missing atoms (default: 0)\n  --mode MODE           Mode for NA-MPNN, choose from: design, specificity,\n                        None; if None, the user must provide\n                        --checkpoint_na_mpnn, --batch_size, and --temperature\n                        (default: None)"
+      },
+      "smoke_executed": true,
+      "status": "ENTRYPOINT_SMOKE_PASS",
+      "full_inference_executed": false
+    },
+    "placer": {
+      "archive_found": true,
+      "archive_path": "/mnt/data/PLACER-main.zip",
+      "archive_sha256": "e39c25e38c7ec274d73ad103eb53436386a8c4adad917f4c33cb56f39efd2fa3",
+      "source_root_name": "PLACER-main",
+      "entrypoint": "run_PLACER.py",
+      "entrypoint_exists": true,
+      "checkpoints": [
+        {
+          "path": "weights/PLACER_model_1.pt",
+          "exists": true,
+          "bytes": 61131458,
+          "sha256": "544272798e29863ad1c185ceb12be6008f6ad2f7f5898700b748f8a7374b568a"
+        }
+      ],
+      "entrypoint_smoke": {
+        "returncode": 1,
+        "elapsed_s": 1.973,
+        "output_tail": "Traceback (most recent call last):\n  File \"/tmp/causamyelo-smoke-sqhpnw6c/placer/PLACER-main/run_PLACER.py\", line 13, in <module>\n    from openbabel import openbabel\nModuleNotFoundError: No module named 'openbabel'"
+      },
+      "smoke_executed": true,
+      "status": "ENTRYPOINT_REACHED_ENVIRONMENT_BLOCKED",
+      "full_inference_executed": false
+    }
+  },
+  "truthfulness": "A passing smoke harness establishes integration/runtime diagnostics, not biological validity or full GPU inference.",
+  "harness_passed": true
+}

@@ -1,0 +1,19 @@
+{
+  "console_errors": [],
+  "engine": "system-chromium",
+  "errors": [],
+  "passed": true,
+  "release": "1.1.0-rc",
+  "screenshot": "reports/v1.1/rc/browser_e2e_design_studio.png",
+  "steps": [
+    "UI shell rendered",
+    "Design Studio opened",
+    "one-button no-code session launched",
+    "Pareto evaluation completed",
+    "candidate frozen",
+    "figure gallery rendered",
+    "evidence viewer rendered",
+    "provenance rendered"
+  ],
+  "url": "http://127.0.0.1:8879/?build=1.1.0-rc"
+}

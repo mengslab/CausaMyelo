@@ -1,0 +1,41 @@
+{
+  "accession": "GSE150344",
+  "status": "public",
+  "public_since": "2021-01-01",
+  "title": "Single-cell RNA sequencing facilitates quantitative analysis of mouse hematopoietic stem/progenitor cells and SCF/2i expanded cells",
+  "organism": "Mus musculus",
+  "experiment_type": "Expression profiling by high throughput sequencing",
+  "overall_design": "Comparison of SCF/2i expanded cells with freshly sorted mouse bone-marrow HSPC populations by 10x single-cell RNA-seq.",
+  "samples": [
+    {
+      "gsm": "GSM4547269",
+      "label": "HSC"
+    },
+    {
+      "gsm": "GSM4547270",
+      "label": "GMP"
+    },
+    {
+      "gsm": "GSM4547271",
+      "label": "MEP"
+    },
+    {
+      "gsm": "GSM4547272",
+      "label": "CMP"
+    },
+    {
+      "gsm": "GSM4547273",
+      "label": "CLP"
+    },
+    {
+      "gsm": "GSM4547274",
+      "label": "SCF/2i expanded bone marrow cell"
+    }
+  ],
+  "bioproject": "PRJNA631793",
+  "sra": "SRP261173",
+  "processed_file": "GSE150344_filtered_gene_bc_matrices_h5.h5",
+  "processed_file_size_mb_approx": 282.8,
+  "cycle1_role": "real GMP-state anchor; not longitudinal and not prospective CausaMyelo evidence",
+  "source_verified": "NCBI GEO accession page"
+}

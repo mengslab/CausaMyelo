@@ -1,0 +1,55 @@
+{
+  "release": "0.9.0",
+  "parent_release": "0.8.0",
+  "dataset_id": "causamyelo_demo_v0.9.0",
+  "synthetic_demo": true,
+  "retrospective_contexts": [
+    "TCTX-21",
+    "TCTX-22",
+    "TCTX-24",
+    "TCTX-12",
+    "TCTX-04",
+    "TCTX-11",
+    "TCTX-09",
+    "TCTX-25",
+    "TCTX-06",
+    "TCTX-13",
+    "TCTX-08",
+    "TCTX-00",
+    "TCTX-26",
+    "TCTX-15",
+    "TCTX-19",
+    "TCTX-27",
+    "TCTX-16",
+    "TCTX-01"
+  ],
+  "prospective_validation_contexts": [
+    "TCTX-07",
+    "TCTX-17",
+    "TCTX-23",
+    "TCTX-05",
+    "TCTX-03",
+    "TCTX-18"
+  ],
+  "closed_loop_pool_contexts": [
+    "TCTX-02",
+    "TCTX-10",
+    "TCTX-14",
+    "TCTX-20"
+  ],
+  "therapy_ids": [
+    "THER-GEN-00392",
+    "THER-GEN-00627",
+    "THER-GEN-00450",
+    "THER-GEN-00500",
+    "THER-GEN-00520",
+    "THER-GEN-00428",
+    "THER-GEN-00623",
+    "THER-GEN-00535"
+  ],
+  "n_cells_per_context": 150,
+  "cell_cell_graph": "kNN_k6",
+  "prospective_outcomes_hidden_until_model_freeze": true,
+  "closed_loop_outcomes_hidden_until_experiment_freeze": true,
+  "truth_boundary": "All tumor contexts, gradients, cell-cell graphs, migration/APC interactions, therapeutic outcomes, active-learning results and LIMS/ELN records are deterministic synthetic software-validation artifacts. No biological efficacy, safety, spatial mechanism, laboratory integration, or clinical claim is made."
+}

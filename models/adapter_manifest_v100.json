@@ -1,0 +1,11 @@
+{
+  "release": "1.0.0",
+  "truthful_mode": true,
+  "adapters": [
+    {"name":"LocalRealDataAdapter","bundled":true,"operational":true,"purpose":"hash and register local real-data assets"},
+    {"name":"PublicReferenceAdapter.zenodo_record","bundled":true,"operational":"network_on_demand","purpose":"discover public Zenodo metadata; never used automatically by the release gate"},
+    {"name":"PublicReferenceAdapter.geo_quick","bundled":true,"operational":"network_on_demand","purpose":"resolve a user-supplied GEO accession; exact accession is never guessed"},
+    {"name":"ExternalLIMSAdapter","bundled":false,"operational":false,"purpose":"site-specific future integration"},
+    {"name":"ExternalELNAdapter","bundled":false,"operational":false,"purpose":"site-specific future integration"}
+  ]
+}

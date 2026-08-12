@@ -1,0 +1,27 @@
+{
+  "accession": "GSE150344",
+  "status": "public",
+  "public_since": "2021-01-01",
+  "title": "Single-cell RNA sequencing facilitates quantitative analysis of mouse hematopoietic stem/progenitor cells and SCF/2i expanded cells",
+  "organism": "Mus musculus",
+  "experiment_type": "Expression profiling by high throughput sequencing",
+  "overall_design": "Comparison of SCF/2i expanded cells with freshly sorted mouse bone-marrow HSPC populations by 10x single-cell RNA-seq.",
+  "samples": [
+    {"gem_group": 1, "gsm": "GSM4547269", "label": "HSC"},
+    {"gem_group": 2, "gsm": "GSM4547270", "label": "GMP"},
+    {"gem_group": 3, "gsm": "GSM4547271", "label": "MEP"},
+    {"gem_group": 4, "gsm": "GSM4547272", "label": "CMP"},
+    {"gem_group": 5, "gsm": "GSM4547273", "label": "CLP"},
+    {"gem_group": 6, "gsm": "GSM4547274", "label": "SCF/2i expanded bone marrow cell"}
+  ],
+  "bioproject": "PRJNA631793",
+  "sra": "SRP261173",
+  "processed_file": "GSE150344_filtered_gene_bc_matrices_h5.h5",
+  "processed_file_size_mb_approx": 282.8,
+  "processed_download_url": "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE150344&file=GSE150344_filtered_gene_bc_matrices_h5.h5&format=file",
+  "reference_role": "real GMP-state reference and transfer anchor",
+  "not_longitudinal": true,
+  "not_prospective_causamyelo_validation": true,
+  "source_verified": "NCBI GEO accession page",
+  "sample_map_caveat": "The bundled gem_group 1-6 mapping follows GEO sample listing order and is treated as an explicit reproducibility assumption for Cell Ranger aggr barcode suffixes. Builders must confirm this mapping or provide a custom sample map."
+}

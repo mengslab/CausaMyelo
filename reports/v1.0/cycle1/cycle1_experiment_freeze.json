@@ -1,0 +1,10 @@
+{
+  "cycle_id": "CYCLE1",
+  "experiment_batch_id": "C1-BATCH-001",
+  "preregistration_ref": "reports/v1.0/cycle1/cycle1_preregistration.json",
+  "lims_ref": "integrations/cycle1/cycle1_lims_experiment_contract.csv",
+  "eln_ref": "integrations/cycle1/cycle1_eln_manifest.json",
+  "experiment_freeze_sha256": null,
+  "draft_sha256": "efb588b3c43c97a3f0fd1b9495c52a1d06430fb62a8035dcb200cdfa7f2161db",
+  "frozen_before_results": false
+}

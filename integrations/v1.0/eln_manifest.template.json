@@ -1,0 +1,9 @@
+{
+  "cycle_id": "REAL-CYCLE-001",
+  "experiment_freeze_sha256": null,
+  "model_freeze_sha256": null,
+  "preregistration_ref": null,
+  "protocol_refs": [],
+  "deviations": [],
+  "negative_and_failed_results_must_be_recorded": true
+}

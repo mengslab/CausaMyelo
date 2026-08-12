@@ -1,0 +1,199 @@
+{
+  "release": "0.7.0",
+  "dataset_id": "causamyelo_demo_v0.7.0",
+  "synthetic_demo": true,
+  "prediction_task": "Generate CAR-Fc designs jointly across CAR architecture, Fc architecture/FcR profile, linker geometry, receptor density, glyco-state, metabolic-clock context and persistence; prospectively test host antigen routing under hard inflammatory/off-target constraints.",
+  "generative_search": {
+    "population": 160,
+    "generations": 5,
+    "elite": 32,
+    "selected_for_freeze": 8,
+    "freeze_sha256": "fc71c79042f3f658998769eca783eec56c5cb32d0f2e5eb269b031f7dee758a2"
+  },
+  "retrospective_surrogate_diagnostic": {
+    "direct_phagocytosis": {
+      "r2": 0.986557528657499,
+      "mae": 0.001985671122582089
+    },
+    "host_phagocyte_recruitment": {
+      "r2": 0.9987784630836382,
+      "mae": 0.001857266462271787
+    },
+    "antigen_acquisition": {
+      "r2": 0.9990869266864236,
+      "mae": 0.0009646955599801984
+    },
+    "cross_presentation": {
+      "r2": 0.9934630938509705,
+      "mae": 0.0016330334147064763
+    },
+    "endogenous_tcell_activation": {
+      "r2": 0.9759975675397132,
+      "mae": 0.002408352681299872
+    },
+    "persistence_score": {
+      "r2": 0.9988596329155107,
+      "mae": 0.0012089769997346983
+    },
+    "inflammatory_liability": {
+      "r2": 0.9988312539225498,
+      "mae": 0.0013616699142996404
+    },
+    "off_target_liability": {
+      "r2": 0.994309776532108,
+      "mae": 0.0015235248858399275
+    },
+    "antigen_routing_score": {
+      "r2": 0.9963528427166163,
+      "mae": 0.001095469937430578
+    }
+  },
+  "prospective_prediction_concordance": {
+    "direct_phagocytosis": {
+      "r2": 0.31086708674827634,
+      "mae": 0.01656078596468116
+    },
+    "host_phagocyte_recruitment": {
+      "r2": 0.3166502504682802,
+      "mae": 0.01202889111090869
+    },
+    "antigen_acquisition": {
+      "r2": -0.13985396978458242,
+      "mae": 0.00988416478098296
+    },
+    "cross_presentation": {
+      "r2": 0.020146275318587592,
+      "mae": 0.010959568024604951
+    },
+    "endogenous_tcell_activation": {
+      "r2": -0.15782934790932468,
+      "mae": 0.01692913816310921
+    },
+    "persistence_score": {
+      "r2": 0.7837401038505782,
+      "mae": 0.007110331600573727
+    },
+    "inflammatory_liability": {
+      "r2": -0.7387406739326061,
+      "mae": 0.027434709297443155
+    },
+    "off_target_liability": {
+      "r2": 0.48250849965312737,
+      "mae": 0.013660822008875468
+    },
+    "antigen_routing_score": {
+      "r2": -0.120945298947567,
+      "mae": 0.010460975129822948
+    }
+  },
+  "thresholds": {
+    "minimum_routing_gain": 0.025,
+    "minimum_host_gain": 0.01,
+    "minimum_cross_presentation_gain": 0.01,
+    "minimum_safe_donor_fraction": 0.8,
+    "maximum_inflammatory_liability": 0.34,
+    "maximum_off_target_liability": 0.24,
+    "minimum_selected_candidates": 4,
+    "minimum_top3_routing_gain": 0.018
+  },
+  "gate_checks": {
+    "enough_frozen_candidates": true,
+    "at_least_one_safe_routing_winner": true,
+    "top3_routing_portfolio_beats_baseline": true,
+    "prospective_split_clean": true,
+    "no_winner_exceeds_mean_safety_ceilings": true
+  },
+  "top3_mean_routing_gain_vs_best_baseline": 0.0388798141830389,
+  "prospective_winners": [
+    {
+      "car_fc_id": "CARFC-GEN-00607",
+      "fc_architecture": "FC-ActBias-A",
+      "persistence_program": "PERS-switchable",
+      "metabolic_program_id": "CLOCK-GEN-00491",
+      "antigen_routing_score": 0.6837919689133781,
+      "routing_gain_vs_best_baseline": 0.04247068831095063,
+      "host_gain_vs_best_baseline": 0.05440060568953479,
+      "cross_presentation_gain_vs_best_baseline": 0.03494747583649368,
+      "tcell_gain_vs_best_baseline": 0.036320673026448626,
+      "inflammatory_liability": 0.3285706792351349,
+      "off_target_liability": 0.18629255712649825,
+      "safe_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_routing_safety_gate": true
+    },
+    {
+      "car_fc_id": "CARFC-GEN-00546",
+      "fc_architecture": "FC-ActBias-A",
+      "persistence_program": "PERS-switchable",
+      "metabolic_program_id": "CLOCK-GEN-00491",
+      "antigen_routing_score": 0.6817023254718014,
+      "routing_gain_vs_best_baseline": 0.040381044869373994,
+      "host_gain_vs_best_baseline": 0.04497898151970899,
+      "cross_presentation_gain_vs_best_baseline": 0.03035223376509849,
+      "tcell_gain_vs_best_baseline": 0.032201448984958504,
+      "inflammatory_liability": 0.30739641398610007,
+      "off_target_liability": 0.1668253999061419,
+      "safe_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_routing_safety_gate": true
+    },
+    {
+      "car_fc_id": "CARFC-GEN-00561",
+      "fc_architecture": "FC-ActBias-A",
+      "persistence_program": "PERS-switchable",
+      "metabolic_program_id": "CLOCK-GEN-00471",
+      "antigen_routing_score": 0.6751089899712195,
+      "routing_gain_vs_best_baseline": 0.033787709368792086,
+      "host_gain_vs_best_baseline": 0.057837012211067095,
+      "cross_presentation_gain_vs_best_baseline": 0.02793432075053892,
+      "tcell_gain_vs_best_baseline": 0.0300771412293665,
+      "inflammatory_liability": 0.32712836318949196,
+      "off_target_liability": 0.19851452411288353,
+      "safe_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_routing_safety_gate": true
+    },
+    {
+      "car_fc_id": "CARFC-GEN-00443",
+      "fc_architecture": "FC-Balanced-B",
+      "persistence_program": "PERS-balanced",
+      "metabolic_program_id": "CLOCK-GEN-00491",
+      "antigen_routing_score": 0.6744015977628739,
+      "routing_gain_vs_best_baseline": 0.03308031716044646,
+      "host_gain_vs_best_baseline": 0.01713456588773893,
+      "cross_presentation_gain_vs_best_baseline": 0.022013373913661576,
+      "tcell_gain_vs_best_baseline": 0.030119936479802156,
+      "inflammatory_liability": 0.28136123372266336,
+      "off_target_liability": 0.17736620700754582,
+      "safe_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_routing_safety_gate": true
+    },
+    {
+      "car_fc_id": "CARFC-GEN-00473",
+      "fc_architecture": "FC-ActBias-A",
+      "persistence_program": "PERS-balanced",
+      "metabolic_program_id": "CLOCK-GEN-00491",
+      "antigen_routing_score": 0.6735468784124459,
+      "routing_gain_vs_best_baseline": 0.032225597810018526,
+      "host_gain_vs_best_baseline": 0.04429269371869671,
+      "cross_presentation_gain_vs_best_baseline": 0.024781126272898246,
+      "tcell_gain_vs_best_baseline": 0.026505573502509816,
+      "inflammatory_liability": 0.3018893496708284,
+      "off_target_liability": 0.16116054638802704,
+      "safe_donor_fraction": 1.0,
+      "n_donors": 6,
+      "passes_routing_safety_gate": true
+    }
+  ],
+  "leakage_audit": {
+    "retrospective_prospective_donor_overlap": [],
+    "prospective_outcomes_used_for_generation": false,
+    "prospective_safety_outcomes_used_for_generation": false,
+    "oracle_called_before_freeze": false,
+    "baseline_outcomes_used_for_generation": false,
+    "passed": true
+  },
+  "exit_criterion_passed": true,
+  "interpretation": "Synthetic software-validation release gate only. No biological CAR-Fc efficacy, FcR binding, APC cross-presentation, T-cell activation, persistence, inflammatory safety, off-target safety, or clinical claim."
+}

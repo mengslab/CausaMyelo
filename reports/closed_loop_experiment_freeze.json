@@ -1,0 +1,19 @@
+{
+  "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+  "selected_experiment_ids": [
+    "EXP-TCTX-02-THER-GEN-00450",
+    "EXP-TCTX-02-THER-GEN-00392",
+    "EXP-TCTX-20-THER-GEN-00500",
+    "EXP-TCTX-10-THER-GEN-00500",
+    "EXP-TCTX-02-THER-GEN-00520",
+    "EXP-TCTX-02-THER-GEN-00428",
+    "EXP-TCTX-02-THER-GEN-00623",
+    "EXP-TCTX-02-THER-GEN-00535",
+    "EXP-TCTX-02-THER-GEN-00627",
+    "EXP-TCTX-20-THER-GEN-00428",
+    "EXP-TCTX-02-THER-GEN-00500",
+    "EXP-TCTX-10-THER-GEN-00450"
+  ],
+  "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+  "outcomes_revealed_before_freeze": false
+}

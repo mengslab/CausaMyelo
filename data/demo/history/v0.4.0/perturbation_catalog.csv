@@ -1,0 +1,19 @@
+intervention_id,held_out,n_components,description
+CTRL,False,0,No perturbation
+CRISPRi_MPO,False,1,MPO CRISPRi
+CRISPRa_XBP1,False,1,pulsed XBP1 CRISPRa
+CRISPRi_PERK,False,1,PERK CRISPRi
+CRISPRa_NRF2,False,1,NRF2 CRISPRa
+CRISPRa_ATF6,False,1,ATF6 CRISPRa
+Drug_MPOi_low,False,1,low-dose MPO inhibitor
+Drug_MPOi_high,False,1,high-dose MPO inhibitor
+Drug_AMPKa,False,1,pulsed AMPK activator
+Drug_MTORi,False,1,mTOR inhibitor
+Drug_PERKi,False,1,delayed PERK inhibitor
+Combo_MPOi_XBP1a,False,2,MPO inhibition + XBP1 activation
+Combo_PERKi_NRF2a,False,2,PERK inhibition + NRF2 activation
+Combo_AMPKa_MTORi,False,2,AMPK activation + mTOR inhibition
+U_SINGLE_CRISPRi_MPO_delayed,True,1,unseen delayed/high-dose single CRISPRi
+U_SINGLE_Drug_XBP1a_pulsed,True,1,unseen modality/dose/timing single
+U_COMBO_PERKi_AMPKa,True,2,unseen genetic+drug combination
+U_COMBO_NRF2a_MTORi_delayed,True,2,unseen combination and delayed timing

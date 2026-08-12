@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use CausaMyelo, please cite the software release and the primary datasets/models used by your analysis."
+title: "CausaMyelo: AI-Guided Engineering of Renewable Myeloid Cell Therapies"
+version: "1.1.0"
+date-released: "2026-08-12"
+type: software
+authors:
+  - name: "CausaMyelo Project"

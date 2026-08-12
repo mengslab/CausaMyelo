@@ -1,0 +1,13 @@
+{
+  "release": "1.1.0-rc",
+  "component": "Integrated Therapeutic Design Studio",
+  "inherits": ["v1.1.0-beta Baker GenAI Studio", "v1.1.0-alpha UX", "v1.0 GSE150344 GMP-state reference"],
+  "interfaces": {
+    "design_studio": "causamyelo.design_studio.IntegratedDesignStudio",
+    "genai": "causamyelo.genai.base.GenAIAdapter",
+    "candidate_schema": "causamyelo.schemas.candidate.TherapeuticCandidate"
+  },
+  "baker_backends": ["NA-MPNN", "PLACER", "CA_RFDiffusion", "RFdiffusion_All_Atom", "RoseTTAFold_All_Atom"],
+  "real_data_anchor": "GSE150344",
+  "biological_platform_status": "NOT_VALIDATED"
+}

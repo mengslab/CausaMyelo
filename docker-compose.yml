@@ -1,0 +1,11 @@
+services:
+  causamyelo:
+    build: .
+    ports:
+      - "8765:8765"
+    volumes:
+      - ./workspace:/opt/causamyelo/workspace
+      - ./data/real:/opt/causamyelo/data/real
+    environment:
+      - CAUSAMYELO_ROOT=/opt/causamyelo
+      - CAUSAMYELO_WORKSPACE=/opt/causamyelo/workspace

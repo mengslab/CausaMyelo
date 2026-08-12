@@ -1,0 +1,16 @@
+{
+  "release": "0.9.0",
+  "bundled": [
+    {"adapter": "local-knn-cell-graph", "operational": true, "biological_spatial_model": false},
+    {"adapter": "local-gradient-field-generator", "operational": true, "biological_spatial_model": false},
+    {"adapter": "local-spatial-response-model", "operational": true, "biological_spatial_model": false},
+    {"adapter": "file-lims-interchange", "operational": true, "external_connection": false},
+    {"adapter": "file-eln-interchange", "operational": true, "external_connection": false}
+  ],
+  "external_not_bundled": [
+    {"adapter": "spatial-foundation-model", "connected": false},
+    {"adapter": "mechanistic-tissue-simulator", "connected": false},
+    {"adapter": "production-lims-api", "connected": false},
+    {"adapter": "production-eln-api", "connected": false}
+  ]
+}

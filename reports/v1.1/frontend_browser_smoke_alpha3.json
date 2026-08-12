@@ -1,0 +1,12 @@
+{
+  "shell_count": 1,
+  "title": "CausaMyelo v1.1.0-alpha.3",
+  "markers": {
+    "bundle": "1.1.0-alpha.3",
+    "rendered": true,
+    "react": true,
+    "reactDOM": true
+  },
+  "errors": [],
+  "sidebar_text": "CM\nCausaMyelo\nv1.1.0-alpha.3 \u00b7 UX\n\u2302\nHome\n\u25a3\nProjects\n\u25eb\nData Explorer\n\u25ce\nGSE150344\n\u25c9\nGMP State\n\u25c7\nModel Registry\n\u21bb\nJobs\n\u2726\nPublication Studio\nApplication: ALPHA\nBiological platform: NOT"
+}

@@ -1,0 +1,9 @@
+{
+  "release": "0.9.0",
+  "name": "Digital Tumor / Closed Loop",
+  "exit_criterion": "Spatial context provides measurable prospective predictive benefit over cell-intrinsic models.",
+  "synthetic_demo": true,
+  "spatial": {"knn_k": 6, "cells_per_context": 150},
+  "splits": {"retrospective_contexts": 18, "prospective_validation_contexts": 6, "closed_loop_pool_contexts": 4},
+  "closed_loop": {"selected_experiments": 12}
+}

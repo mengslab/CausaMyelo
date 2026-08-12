@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-08-12T20:46:40.346569+00:00",
+  "files": [
+    {
+      "bytes": 30556,
+      "name": "GSE150344_GMP_state_reference.pdf",
+      "sha256": "b3f218bffcd9575ecada1425cd9acb0a4c6e3d770100e6e2f61035bce12997e0"
+    },
+    {
+      "bytes": 142389,
+      "name": "GSE150344_GMP_state_reference.svg",
+      "sha256": "73daa24d9475a6ed941c4fc79d12b0bbffb83c7170eca334a6519af2ba1b7206"
+    },
+    {
+      "bytes": 804350,
+      "name": "GSE150344_GMP_state_reference_600dpi.png",
+      "sha256": "a5532a2d1c1fb8a8a8a4bd36c41ffe58bc290cb46a3d68c958e3643ac8aa9941"
+    },
+    {
+      "bytes": 312,
+      "name": "caption.txt",
+      "sha256": "67187b9de88d623271a702db357e194a91eaed5fefa0f6fb6f8de05435172490"
+    },
+    {
+      "bytes": 1070,
+      "name": "figure_spec.json",
+      "sha256": "84ad97d0ecc9de2921ef89640381f2a0a9801f389acbb32ac5818942919a2eca"
+    },
+    {
+      "bytes": 1798,
+      "name": "provenance.json",
+      "sha256": "ad76f4f9d17c014757321034201db2adc4332fb16484847753358fdd028759dd"
+    },
+    {
+      "bytes": 552,
+      "name": "source_data.csv",
+      "sha256": "4ad986a686df602e98915eea80b062097028aa92402c534a5d32d094c1e0fe12"
+    }
+  ]
+}

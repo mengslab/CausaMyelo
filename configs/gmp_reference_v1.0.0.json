@@ -1,0 +1,16 @@
+{
+  "release": "1.0.0",
+  "component": "stable_gmp_state_reference_transfer_layer",
+  "accession": "GSE150344",
+  "fresh_reference_labels": ["HSC", "GMP", "MEP", "CMP", "CLP"],
+  "heldout_transfer_label": "SCF/2i expanded bone marrow cell",
+  "normalization": "library_size_1e4_log1p",
+  "n_hvg": 1500,
+  "latent_components": 30,
+  "fresh_holdout_fraction": 0.2,
+  "minimum_balanced_accuracy": 0.7,
+  "minimum_expanded_top1_gmp_fraction": 0.5,
+  "longitudinal_model_enabled": false,
+  "cycle1_model_freeze_enabled": false,
+  "platform_validation_status": "NOT_VALIDATED"
+}

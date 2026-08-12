@@ -1,0 +1,80 @@
+{
+  "contract_version": "0.9.0",
+  "synthetic_demo": true,
+  "model_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+  "experiments": [
+    {
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00450",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00450",
+      "acquisition_score": 1.1096061403741206
+    },
+    {
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00392",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00392",
+      "acquisition_score": 0.9198765679765142
+    },
+    {
+      "experiment_id": "EXP-TCTX-20-THER-GEN-00500",
+      "context_id": "TCTX-20",
+      "therapy_id": "THER-GEN-00500",
+      "acquisition_score": 0.7611913045284067
+    },
+    {
+      "experiment_id": "EXP-TCTX-10-THER-GEN-00500",
+      "context_id": "TCTX-10",
+      "therapy_id": "THER-GEN-00500",
+      "acquisition_score": 0.6759180736859984
+    },
+    {
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00520",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00520",
+      "acquisition_score": 0.6302521873282784
+    },
+    {
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00428",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00428",
+      "acquisition_score": 0.5993402066267828
+    },
+    {
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00623",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00623",
+      "acquisition_score": 0.5843402066267829
+    },
+    {
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00535",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00535",
+      "acquisition_score": 0.5743402066267829
+    },
+    {
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00627",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00627",
+      "acquisition_score": 0.5629347933903416
+    },
+    {
+      "experiment_id": "EXP-TCTX-20-THER-GEN-00428",
+      "context_id": "TCTX-20",
+      "therapy_id": "THER-GEN-00428",
+      "acquisition_score": 0.5073170717602379
+    },
+    {
+      "experiment_id": "EXP-TCTX-02-THER-GEN-00500",
+      "context_id": "TCTX-02",
+      "therapy_id": "THER-GEN-00500",
+      "acquisition_score": 0.5026996389624332
+    },
+    {
+      "experiment_id": "EXP-TCTX-10-THER-GEN-00450",
+      "context_id": "TCTX-10",
+      "therapy_id": "THER-GEN-00450",
+      "acquisition_score": 0.48805672932069066
+    }
+  ],
+  "truth_boundary": "Interchange contract only; no external LIMS/ELN connection is bundled."
+}

@@ -1,0 +1,89 @@
+{
+  "dpi": 600,
+  "figures": [
+    {
+      "bytes": 49838,
+      "path": "workspace/figures/DESIGN-49b809e32a/01_pareto_landscape.svg",
+      "sha256": "f893b7bbb1756704f432c5822d089efe6b1725b51a1eb68bab422b2efb5326cf"
+    },
+    {
+      "bytes": 16296,
+      "path": "workspace/figures/DESIGN-49b809e32a/01_pareto_landscape.pdf",
+      "sha256": "87595841b648ad98b5c4289a22f38d1d7523ad9f375c7483d2d018dfb3c10c8a"
+    },
+    {
+      "bytes": 302222,
+      "path": "workspace/figures/DESIGN-49b809e32a/01_pareto_landscape_600dpi.png",
+      "sha256": "878623e534c44f18f03c225c9ff7bd166427f620b3d3ebfc14fd526b99e93c47"
+    },
+    {
+      "bytes": 44108,
+      "path": "workspace/figures/DESIGN-49b809e32a/02_objective_matrix.svg",
+      "sha256": "a46669b4df4b04df90f1be951269324421d4799f51fcbd4d18bf69018123788c"
+    },
+    {
+      "bytes": 17829,
+      "path": "workspace/figures/DESIGN-49b809e32a/02_objective_matrix.pdf",
+      "sha256": "f4f8dab202f52803c0d117ba50fc60c1c6a7ebd48bba6fc121fb754d3aec693c"
+    },
+    {
+      "bytes": 235252,
+      "path": "workspace/figures/DESIGN-49b809e32a/02_objective_matrix_600dpi.png",
+      "sha256": "9fa852800b6d0af3aeb1550499f8d24bd65141667ff669914ff438606e74cc3c"
+    },
+    {
+      "bytes": 29992,
+      "path": "workspace/figures/DESIGN-49b809e32a/03_candidate_comparison.svg",
+      "sha256": "02b6e5d504315b8160c178f490a6e7e86fdd94aa58567ac47c104c2a5dd48b60"
+    },
+    {
+      "bytes": 13497,
+      "path": "workspace/figures/DESIGN-49b809e32a/03_candidate_comparison.pdf",
+      "sha256": "8efc8ad203976043e0c3df9b4de670a8a7e211b6ab4f0ab95bfbb6ebde4251b2"
+    },
+    {
+      "bytes": 211832,
+      "path": "workspace/figures/DESIGN-49b809e32a/03_candidate_comparison_600dpi.png",
+      "sha256": "189ae5ae13a65399dfee5508730e1b09f742d4a4f5d83243bddbe3a4ff014165"
+    },
+    {
+      "bytes": 32310,
+      "path": "workspace/figures/DESIGN-49b809e32a/04_benefit_liability.svg",
+      "sha256": "b0a666929f2f15dcb068f878ca8519ef2802534bcb1ccddf43625babc701eaf8"
+    },
+    {
+      "bytes": 13569,
+      "path": "workspace/figures/DESIGN-49b809e32a/04_benefit_liability.pdf",
+      "sha256": "0898f756394510a8aadb41155590beaefc52a26e9f4013b8845bd7432c94b3c2"
+    },
+    {
+      "bytes": 200620,
+      "path": "workspace/figures/DESIGN-49b809e32a/04_benefit_liability_600dpi.png",
+      "sha256": "db550c88e3e913c4a1a98a57c331f283b0f2a2dae772ca57a3b8cc5ec00de3f9"
+    },
+    {
+      "bytes": 43123,
+      "path": "workspace/figures/DESIGN-49b809e32a/05_workflow_provenance.svg",
+      "sha256": "90b54d5a2906a03d520ba60eaf175654c5fa011fa414bee462be763d9c512d00"
+    },
+    {
+      "bytes": 16783,
+      "path": "workspace/figures/DESIGN-49b809e32a/05_workflow_provenance.pdf",
+      "sha256": "0d71a60d8ba4d352e75b3f10069506c36ecce406e542869d2285c20d5f0cb10a"
+    },
+    {
+      "bytes": 224208,
+      "path": "workspace/figures/DESIGN-49b809e32a/05_workflow_provenance_600dpi.png",
+      "sha256": "b88c7090b01612de81886caa88cb8e7e0ee75b52f6543410801accb45abd9075"
+    }
+  ],
+  "formats": [
+    "SVG",
+    "PDF",
+    "PNG"
+  ],
+  "release": "1.1.0-rc",
+  "session_id": "DESIGN-49b809e32a",
+  "source": "session evaluation values",
+  "truthfulness": "Figures visualize computational/reference data and do not imply biological validation."
+}

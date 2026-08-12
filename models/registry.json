@@ -1,0 +1,541 @@
+{
+  "registry_version": "1.1.0",
+  "release": "1.1.0",
+  "models": [
+    {
+      "model_id": "gmp-population-baseline",
+      "model_version": "0.1.0",
+      "task": "cell_state_classification",
+      "artifact_path": "models/artifacts/gmp_population_baseline.joblib",
+      "training_manifest_sha256": "258628eebe888c3840a103eabf8cba7a33da9db5d6778c6e44bcb9f9f121fd20",
+      "metrics": {
+        "balanced_accuracy": 1.0
+      },
+      "registered_at": "2026-08-12T14:36:30.306462+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.1.0"
+    },
+    {
+      "model_id": "gmp-expansion-baseline",
+      "model_version": "0.1.0",
+      "task": "expansion_trajectory",
+      "artifact_path": "models/artifacts/gmp_expansion_baseline.joblib",
+      "training_manifest_sha256": "258628eebe888c3840a103eabf8cba7a33da9db5d6778c6e44bcb9f9f121fd20",
+      "metrics": {
+        "heldout_donor_R2": 0.844294788673851
+      },
+      "registered_at": "2026-08-12T14:36:30.306644+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.1.0"
+    },
+    {
+      "model_id": "gmp-expansion-static",
+      "model_version": "0.2.0",
+      "task": "future_expansion_t_plus_6h",
+      "artifact_path": "models/artifacts/v020_expansion_static.joblib",
+      "training_manifest_sha256": "93179e751c908ea1a90453248b587879cc1d77d74d9161a1668dabd4efe75306",
+      "metrics": {
+        "r2": 0.1872290703911893,
+        "mae": 0.03253184790584759,
+        "n_test": 550
+      },
+      "registered_at": "2026-08-12T14:52:06.393226+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.2.0"
+    },
+    {
+      "model_id": "gmp-expansion-dynamic",
+      "model_version": "0.2.0",
+      "task": "future_expansion_t_plus_6h",
+      "artifact_path": "models/artifacts/v020_expansion_dynamic.joblib",
+      "training_manifest_sha256": "93179e751c908ea1a90453248b587879cc1d77d74d9161a1668dabd4efe75306",
+      "metrics": {
+        "r2": 0.8905018976388291,
+        "mae": 0.011417528405450657,
+        "n_test": 550,
+        "r2_gain_vs_static": 0.7032728272476398,
+        "mae_improvement_vs_static": 0.02111431950039693
+      },
+      "registered_at": "2026-08-12T14:52:06.393439+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.2.0"
+    },
+    {
+      "model_id": "gmp-differentiation-static",
+      "model_version": "0.2.0",
+      "task": "future_differentiation_t_plus_6h",
+      "artifact_path": "models/artifacts/v020_differentiation_static.joblib",
+      "training_manifest_sha256": "93179e751c908ea1a90453248b587879cc1d77d74d9161a1668dabd4efe75306",
+      "metrics": {
+        "r2": 0.3146340656656843,
+        "mae": 0.02424239069530147,
+        "n_test": 550
+      },
+      "registered_at": "2026-08-12T14:52:06.393758+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.2.0"
+    },
+    {
+      "model_id": "gmp-differentiation-dynamic",
+      "model_version": "0.2.0",
+      "task": "future_differentiation_t_plus_6h",
+      "artifact_path": "models/artifacts/v020_differentiation_dynamic.joblib",
+      "training_manifest_sha256": "93179e751c908ea1a90453248b587879cc1d77d74d9161a1668dabd4efe75306",
+      "metrics": {
+        "r2": 0.8666122849823951,
+        "mae": 0.010882786833562693,
+        "n_test": 550,
+        "r2_gain_vs_static": 0.5519782193167108,
+        "mae_improvement_vs_static": 0.013359603861738779
+      },
+      "registered_at": "2026-08-12T14:52:06.393967+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.2.0"
+    },
+    {
+      "model_id": "dynamic-virtual-gmp",
+      "model_version": "0.3.0",
+      "task": "irregular_time_full_state_dynamics",
+      "artifact_path": "models/artifacts/v030_dynamic_virtual_gmp.joblib",
+      "training_manifest_sha256": "59a402afadcdffeaa025131ea338386be489ea446fdbe937aa8a6e5a1280eb21",
+      "metrics": {
+        "expansion_fold": {
+          "r2": 0.833491603290122,
+          "mae": 0.08504042350013138,
+          "n": 428
+        },
+        "differentiation_score": {
+          "r2": 0.8012829882400344,
+          "mae": 0.027926436230228918,
+          "n": 428
+        },
+        "resilience_index": {
+          "r2": 0.7918548844007862,
+          "mae": 0.039903928079035436,
+          "n": 428
+        },
+        "lineage_fidelity": {
+          "r2": 0.4752932949158132,
+          "mae": 0.0222517629541035,
+          "n": 428
+        }
+      },
+      "registered_at": "2026-08-12T15:16:54.662888+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.3.0"
+    },
+    {
+      "model_id": "donor-latent-encoder",
+      "model_version": "0.3.0",
+      "task": "baseline_to_donor_latent",
+      "artifact_path": "models/artifacts/v030_donor_latent_encoder.joblib",
+      "training_manifest_sha256": "b3c0d500b686f5e76c0839a2a619bb61dd083cc5d66f777dab8706465cf23aa1",
+      "metrics": {
+        "latent_dimension": 5
+      },
+      "registered_at": "2026-08-12T15:16:54.663205+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.3.0"
+    },
+    {
+      "model_id": "causal-perturbation-engine",
+      "model_version": "0.4.0",
+      "task": "graph_conditioned_intervention_response",
+      "artifact_path": "models/artifacts/v040_causal_perturbation_engine.joblib",
+      "training_manifest_sha256": "30d575b645c9fee7d5f9d0b311f31973f30b6e7ac0653e621c2b600094e2bc36",
+      "metrics": {
+        "mpo_activity": {
+          "r2": 0.6939477310980444,
+          "mae": 0.012261542342418023,
+          "n": 346
+        },
+        "ros": {
+          "r2": 0.6828240980664811,
+          "mae": 0.007087634584138617,
+          "n": 346
+        },
+        "redox_balance": {
+          "r2": 0.41895912763743914,
+          "mae": 0.00543059174303868,
+          "n": 346
+        },
+        "xbp1s": {
+          "r2": -0.17120116880340697,
+          "mae": 0.007479761868255274,
+          "n": 346
+        },
+        "perk": {
+          "r2": 0.5595560830596198,
+          "mae": 0.010791716286056284,
+          "n": 346
+        },
+        "chop": {
+          "r2": -0.002818885058477605,
+          "mae": 0.005182654451858902,
+          "n": 346
+        },
+        "atf6": {
+          "r2": -0.34676837479915856,
+          "mae": 0.005187102780472991,
+          "n": 346
+        },
+        "nrf2": {
+          "r2": 0.08036110378342043,
+          "mae": 0.008490295618019596,
+          "n": 346
+        },
+        "ampk": {
+          "r2": -0.0843563988737428,
+          "mae": 0.01200220795764424,
+          "n": 346
+        },
+        "mtor": {
+          "r2": 0.4546908521959786,
+          "mae": 0.010303487542556753,
+          "n": 346
+        },
+        "mitochondrial_state": {
+          "r2": -0.02613565408156293,
+          "mae": 0.0054649120864906685,
+          "n": 346
+        },
+        "lipid_stress": {
+          "r2": 0.1934599167280664,
+          "mae": 0.0051649160517041335,
+          "n": 346
+        },
+        "resilience_index": {
+          "r2": 0.417686342682017,
+          "mae": 0.007758524013210217,
+          "n": 346
+        },
+        "expansion_fold": {
+          "r2": 0.9018685196164979,
+          "mae": 0.05425715211890437,
+          "n": 346
+        },
+        "differentiation_score": {
+          "r2": 0.8350125474752143,
+          "mae": 0.0131197566991221,
+          "n": 346
+        },
+        "lineage_fidelity": {
+          "r2": 0.16144750361177485,
+          "mae": 0.0036458637443731643,
+          "n": 346
+        },
+        "primary_mean_r2": 0.718189136591243,
+        "primary_mean_mae": 0.025045144277078893
+      },
+      "registered_at": "2026-08-12T15:32:51.559237+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.4.0"
+    },
+    {
+      "model_id": "expression-matching-baseline",
+      "model_version": "0.4.0",
+      "task": "state_nearest_response",
+      "artifact_path": "models/artifacts/v040_expression_matching_baseline.joblib",
+      "training_manifest_sha256": "27280c22888dd94c1256f1075604391674b9c4c453edfcadb9666d0b58d917c0",
+      "metrics": {
+        "mpo_activity": {
+          "r2": 0.24235137512384575,
+          "mae": 0.015581841719694152,
+          "n": 346
+        },
+        "ros": {
+          "r2": 0.3195367260604949,
+          "mae": 0.01000405174616437,
+          "n": 346
+        },
+        "redox_balance": {
+          "r2": -0.20516512868576342,
+          "mae": 0.007825562616821938,
+          "n": 346
+        },
+        "xbp1s": {
+          "r2": -0.27115230361183595,
+          "mae": 0.008292061578367085,
+          "n": 346
+        },
+        "perk": {
+          "r2": -0.01682811237351256,
+          "mae": 0.013573122944896073,
+          "n": 346
+        },
+        "chop": {
+          "r2": -0.6564735991480992,
+          "mae": 0.00673181897747831,
+          "n": 346
+        },
+        "atf6": {
+          "r2": -0.835489690935348,
+          "mae": 0.0063659214647492236,
+          "n": 346
+        },
+        "nrf2": {
+          "r2": -0.6172885262983079,
+          "mae": 0.010614869020475004,
+          "n": 346
+        },
+        "ampk": {
+          "r2": -0.7600692395195556,
+          "mae": 0.014291257158362183,
+          "n": 346
+        },
+        "mtor": {
+          "r2": -0.17755411426271306,
+          "mae": 0.014003667403731953,
+          "n": 346
+        },
+        "mitochondrial_state": {
+          "r2": -1.0726176469241597,
+          "mae": 0.008068282036934667,
+          "n": 346
+        },
+        "lipid_stress": {
+          "r2": -0.5787895940838406,
+          "mae": 0.007238053937789919,
+          "n": 346
+        },
+        "resilience_index": {
+          "r2": -0.317438045229804,
+          "mae": 0.011696197442649091,
+          "n": 346
+        },
+        "expansion_fold": {
+          "r2": 0.3550387831478875,
+          "mae": 0.16536807086598254,
+          "n": 346
+        },
+        "differentiation_score": {
+          "r2": -0.520309993954666,
+          "mae": 0.04337180460694571,
+          "n": 346
+        },
+        "lineage_fidelity": {
+          "r2": -0.3637136186955827,
+          "mae": 0.004528724058414576,
+          "n": 346
+        },
+        "primary_mean_r2": -0.16090308534552752,
+        "primary_mean_mae": 0.07347869097185912
+      },
+      "registered_at": "2026-08-12T15:32:51.598819+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.4.0"
+    },
+    {
+      "model_id": "nearest-neighbor-baseline",
+      "model_version": "0.4.0",
+      "task": "state_plus_direct_intervention_nearest_response",
+      "artifact_path": "models/artifacts/v040_nearest_neighbor_baseline.joblib",
+      "training_manifest_sha256": "27280c22888dd94c1256f1075604391674b9c4c453edfcadb9666d0b58d917c0",
+      "metrics": {
+        "mpo_activity": {
+          "r2": 0.7223362093812757,
+          "mae": 0.009215113261609927,
+          "n": 346
+        },
+        "ros": {
+          "r2": 0.7393363098931791,
+          "mae": 0.006341384471715544,
+          "n": 346
+        },
+        "redox_balance": {
+          "r2": 0.30497057031680996,
+          "mae": 0.005987961311086452,
+          "n": 346
+        },
+        "xbp1s": {
+          "r2": -0.11419737439004884,
+          "mae": 0.007339115755631739,
+          "n": 346
+        },
+        "perk": {
+          "r2": 0.7145253933771265,
+          "mae": 0.0074769542349032506,
+          "n": 346
+        },
+        "chop": {
+          "r2": -0.0916957068468287,
+          "mae": 0.005509348777339817,
+          "n": 346
+        },
+        "atf6": {
+          "r2": -0.27689722405240946,
+          "mae": 0.005387941339779604,
+          "n": 346
+        },
+        "nrf2": {
+          "r2": -0.19623364052301295,
+          "mae": 0.009685392717298267,
+          "n": 346
+        },
+        "ampk": {
+          "r2": -0.06407576503688928,
+          "mae": 0.010458392902351244,
+          "n": 346
+        },
+        "mtor": {
+          "r2": 0.3436562266261639,
+          "mae": 0.009548906330829016,
+          "n": 346
+        },
+        "mitochondrial_state": {
+          "r2": -0.22990740546384592,
+          "mae": 0.0061662160701065685,
+          "n": 346
+        },
+        "lipid_stress": {
+          "r2": 0.028715116014717768,
+          "mae": 0.005610208128056715,
+          "n": 346
+        },
+        "resilience_index": {
+          "r2": -0.14876190231889042,
+          "mae": 0.010759752200393324,
+          "n": 346
+        },
+        "expansion_fold": {
+          "r2": 0.38552141619679503,
+          "mae": 0.15030937836273978,
+          "n": 346
+        },
+        "differentiation_score": {
+          "r2": -0.05677164946089963,
+          "mae": 0.03718194017049038,
+          "n": 346
+        },
+        "lineage_fidelity": {
+          "r2": -0.026443473295081343,
+          "mae": 0.003923627297743642,
+          "n": 346
+        },
+        "primary_mean_r2": 0.05999595480566833,
+        "primary_mean_mae": 0.06608369024454115
+      },
+      "registered_at": "2026-08-12T15:32:51.599237+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.4.0"
+    },
+    {
+      "model_id": "generative-metabolic-clock-surrogate",
+      "model_version": "0.5.0",
+      "task": "program_to_multitrait_outcome",
+      "artifact_path": "models/artifacts/v050_program_surrogate.joblib",
+      "training_manifest_sha256": "ec3c4cbfeadaf1fd44c9e2a7cde003bd03da4afa466fb52ba3bb86a505b57951",
+      "metrics": {
+        "prospective_winner_count": 8,
+        "exit_criterion_passed": true
+      },
+      "registered_at": "2026-08-12T15:56:38.567263+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.5.0"
+    },
+    {
+      "model_id": "generative-car-gmp-surrogate",
+      "model_version": "0.6.0",
+      "task": "metabolic_state_conditioned_car_gmp_multitrait",
+      "artifact_path": "models/artifacts/v060_car_gmp_surrogate.joblib",
+      "training_manifest_sha256": "5d226a019de82165d3c4411cf25f33615bc0116a1b7032e5bbfac12ea7da8db0",
+      "metrics": {
+        "winner_count": 7,
+        "exit_criterion_passed": true
+      },
+      "registered_at": "2026-08-12T16:12:26.944631+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.6.0"
+    },
+    {
+      "model_id": "generative-car-fc-surrogate",
+      "model_version": "0.7.0",
+      "task": "metabolic_state_conditioned_car_fc_antigen_routing",
+      "artifact_path": "models/artifacts/v070_car_fc_surrogate.joblib",
+      "training_manifest_sha256": "1a67c2651d077521d1d78954bda8a01566e9fb34a7ecaf1667c16eddca38fdee",
+      "metrics": {
+        "winner_count": 5,
+        "exit_criterion_passed": true
+      },
+      "registered_at": "2026-08-12T16:33:51.880552+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.7.0"
+    },
+    {
+      "model_id": "generative-therapeutics-surrogate",
+      "model_version": "0.8.0",
+      "task": "car_fc_and_metabolic_clock_conditioned_virtual_gmp_therapeutic_state",
+      "artifact_path": "models/artifacts/v080_therapeutics_surrogate.joblib",
+      "training_manifest_sha256": "b8f4f98a0d5640dc567f9d3eb076635c963092a6494f2fa33064acb1a90aa146",
+      "metrics": {
+        "winner_count": 2,
+        "exit_criterion_passed": true,
+        "whole_cell_advantage_vs_property_only": 0.02343682033498197
+      },
+      "registered_at": "2026-08-12T17:20:58.711877+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.8.0"
+    },
+    {
+      "model_id": "cell-intrinsic-tumor-response",
+      "model_version": "0.9.0",
+      "task": "cell_intrinsic_and_bulk_context_baseline",
+      "artifact_path": "models/artifacts/v090_cell_intrinsic_model.joblib",
+      "training_manifest_sha256": "1c164ce0fdcb44e51b289b9e4039f8d9ac28a6173667ad7c405f59bee5a77ff9",
+      "metrics": {
+        "mean_r2": 0.6262600058490351,
+        "mean_mae": 0.006602211372156098
+      },
+      "registered_at": "2026-08-12T17:32:52.846506+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.9.0"
+    },
+    {
+      "model_id": "digital-tumor-spatial",
+      "model_version": "0.9.0",
+      "task": "cell_graph_gradient_migration_apc_conditioned_response",
+      "artifact_path": "models/artifacts/v090_spatial_tumor_model.joblib",
+      "training_manifest_sha256": "cb32f43fb4bb1624575c6b3f928ac3c73128bf63e5d633cb5c6c4e009a5b48de",
+      "metrics": {
+        "mean_r2": 0.8976383337806089,
+        "mean_r2_gain_vs_intrinsic": 0.2713783279315738,
+        "exit_criterion_passed": true
+      },
+      "registered_at": "2026-08-12T17:32:52.846641+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.9.0"
+    },
+    {
+      "model_id": "digital-tumor-spatial-posterior",
+      "model_version": "0.9.0",
+      "task": "posterior_update_after_selected_closed_loop_results",
+      "artifact_path": "models/artifacts/v090_spatial_tumor_model_posterior.joblib",
+      "training_manifest_sha256": "93809ac41cd922ac90b54aa39718cbaccf0ee765a99df7e50ecea6720f5c7d24",
+      "metrics": {
+        "post_update_mean_r2": 0.9352646570586778
+      },
+      "registered_at": "2026-08-12T17:32:52.846833+00:00",
+      "evidence_class": "SYNTHETIC_SOFTWARE_VALIDATION",
+      "biological_validation": false,
+      "source_release": "0.9.0"
+    }
+  ],
+  "truthfulness": "Historical v0.x model metrics and artifacts are synthetic software-validation assets. GSE150344 and external GenAI adapters are represented separately by the application registry."
+}

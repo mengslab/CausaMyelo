@@ -1,0 +1,7 @@
+{
+  "release": "1.0.0",
+  "assets": 5,
+  "metadata_only": 4,
+  "ingested_real_assets": 0,
+  "truthfulness_rule": "Metadata-only public references and non-longitudinal state references do not count as the Cycle 1 longitudinal measurement matrix or prospective validation."
+}

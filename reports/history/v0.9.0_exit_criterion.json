@@ -1,0 +1,162 @@
+{
+  "release": "0.9.0",
+  "dataset_id": "causamyelo_demo_v0.9.0",
+  "synthetic_demo": true,
+  "prediction_task": "Predict therapy response in held-out spatial tumor contexts using cell-cell topology, microenvironment gradients, GMP migration and host APC interaction features; compare against a cell-intrinsic/bulk-context model, then execute a separate active-learning closed loop with LIMS/ELN interchange contracts and posterior update.",
+  "model_freeze_sha256": "dd49161a9fd50961b5803b3000d92fd874731a7555db3bdbc843497d76d83f90",
+  "experiment_freeze_sha256": "863f6ce8e25cf9cf19deb28742f163611289b316c3228fc38448316ee83db3f5",
+  "retrospective_contexts": [
+    "TCTX-21",
+    "TCTX-22",
+    "TCTX-24",
+    "TCTX-12",
+    "TCTX-04",
+    "TCTX-11",
+    "TCTX-09",
+    "TCTX-25",
+    "TCTX-06",
+    "TCTX-13",
+    "TCTX-08",
+    "TCTX-00",
+    "TCTX-26",
+    "TCTX-15",
+    "TCTX-19",
+    "TCTX-27",
+    "TCTX-16",
+    "TCTX-01"
+  ],
+  "prospective_validation_contexts": [
+    "TCTX-07",
+    "TCTX-17",
+    "TCTX-23",
+    "TCTX-05",
+    "TCTX-03",
+    "TCTX-18"
+  ],
+  "closed_loop_pool_contexts": [
+    "TCTX-02",
+    "TCTX-10",
+    "TCTX-14",
+    "TCTX-20"
+  ],
+  "metrics": {
+    "cell_intrinsic": {
+      "gmp_infiltration": {
+        "r2": 0.7262899050779741,
+        "mae": 0.009124247690781441
+      },
+      "host_apc_activation": {
+        "r2": 0.092071400394801,
+        "mae": 0.007535816103078345
+      },
+      "tumor_control": {
+        "r2": 0.8524188342222239,
+        "mae": 0.005616511588476624
+      },
+      "spatial_therapeutic_score": {
+        "r2": 0.8342598837011412,
+        "mae": 0.004132270106287983
+      },
+      "mean_r2": 0.6262600058490351,
+      "mean_mae": 0.006602211372156098
+    },
+    "spatial": {
+      "gmp_infiltration": {
+        "r2": 0.9239376424325384,
+        "mae": 0.004897920552280367
+      },
+      "host_apc_activation": {
+        "r2": 0.8237422178180059,
+        "mae": 0.0030622547907642786
+      },
+      "tumor_control": {
+        "r2": 0.9238712197446152,
+        "mae": 0.003981671894516044
+      },
+      "spatial_therapeutic_score": {
+        "r2": 0.9190022551272758,
+        "mae": 0.003022550946077058
+      },
+      "mean_r2": 0.8976383337806089,
+      "mean_mae": 0.003741099545909437
+    },
+    "mean_r2_gain_vs_intrinsic": 0.2713783279315738,
+    "mean_mae_improvement_vs_intrinsic": 0.002861111826246661
+  },
+  "closed_loop": {
+    "selected_experiments": 12,
+    "ingested_results": 12,
+    "pre_update_remaining_pool_metrics": {
+      "gmp_infiltration": {
+        "r2": 0.9641528240047076,
+        "mae": 0.0031976070599001984
+      },
+      "host_apc_activation": {
+        "r2": 0.8865218065082212,
+        "mae": 0.004470871422230965
+      },
+      "tumor_control": {
+        "r2": 0.9119782979920399,
+        "mae": 0.004187113481866039
+      },
+      "spatial_therapeutic_score": {
+        "r2": 0.9418184969963896,
+        "mae": 0.0025933252740497513
+      },
+      "mean_r2": 0.9261178563753396,
+      "mean_mae": 0.003612229309511739
+    },
+    "post_update_remaining_pool_metrics": {
+      "gmp_infiltration": {
+        "r2": 0.9653806218123574,
+        "mae": 0.003147022037734376
+      },
+      "host_apc_activation": {
+        "r2": 0.8990017856730075,
+        "mae": 0.004166985858711026
+      },
+      "tumor_control": {
+        "r2": 0.9202007371976354,
+        "mae": 0.003982100688888085
+      },
+      "spatial_therapeutic_score": {
+        "r2": 0.9564754835517111,
+        "mae": 0.0023579679839018488
+      },
+      "mean_r2": 0.9352646570586778,
+      "mean_mae": 0.0034135191423088334
+    },
+    "lims_contract_ref": "integrations/lims_experiment_contract.csv",
+    "eln_manifest_ref": "integrations/eln_experiment_manifest.json",
+    "lims_results_ref": "integrations/lims_results_ingested.csv"
+  },
+  "thresholds": {
+    "minimum_spatial_mean_r2": 0.7,
+    "minimum_mean_r2_gain_vs_intrinsic": 0.12,
+    "minimum_outcomes_with_positive_r2_gain": 3,
+    "require_lower_mean_mae": true,
+    "minimum_active_learning_experiments": 8
+  },
+  "gate_checks": {
+    "spatial_model_reaches_accuracy_floor": true,
+    "spatial_mean_r2_gain_is_measurable": true,
+    "spatial_benefit_across_multiple_outcomes": true,
+    "spatial_model_has_lower_mean_mae": true,
+    "closed_loop_selection_operational": true,
+    "lims_contract_operational": true,
+    "eln_manifest_operational": true,
+    "posterior_update_operational": true,
+    "split_and_freeze_audit_clean": true
+  },
+  "leakage_audit": {
+    "retrospective_prospective_context_overlap": [],
+    "prospective_closed_loop_context_overlap": [],
+    "prospective_outcomes_used_before_model_freeze": false,
+    "closed_loop_outcomes_used_before_experiment_freeze": false,
+    "selected_results_only_used_for_posterior_update": true,
+    "context_id_used_as_predictive_feature": false,
+    "passed": true
+  },
+  "exit_criterion_passed": true,
+  "interpretation": "Synthetic software-validation release gate only. Spatial contexts, cell-cell graphs, gradients, migration/APC interactions, prospective outcomes, active-learning selections, LIMS/ELN records and posterior updates are synthetic. No biological efficacy, spatial mechanism, laboratory integration, safety, or clinical validation is claimed."
+}

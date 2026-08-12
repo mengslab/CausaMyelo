@@ -1,0 +1,15 @@
+{
+  "catalog_cache": {
+    "hits": 0,
+    "misses": 4
+  },
+  "claim": "Performance diagnostics describe application execution only, not biological model performance.",
+  "context_build_ms": 2.2826589993201196,
+  "optimization": [
+    "immutable catalog cache",
+    "single-pass weighted reward",
+    "small-catalog Pareto audit",
+    "atomic JSON persistence"
+  ],
+  "release": "1.1.0-rc"
+}

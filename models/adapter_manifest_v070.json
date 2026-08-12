@@ -1,0 +1,10 @@
+{
+  "release": "0.7.0",
+  "adapters": [
+    {"name":"local-fcr-interaction-proxy","bundled":true,"operational":true,"biological_binding_prediction":false},
+    {"name":"local-host-apc-proxy","bundled":true,"operational":true,"biological_antigen_presentation_prediction":false},
+    {"name":"external-fcr-affinity-backend","bundled":false,"operational":false,"contract_only":true},
+    {"name":"external-immune-synapse-structure-backend","bundled":false,"operational":false,"contract_only":true}
+  ],
+  "truth_boundary":"Bundled FcR/APC modules are deterministic software-validation proxies. External mechanistic/structure backends are not bundled."
+}
